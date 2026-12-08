@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T17:41:02.238834+00:00",
+  "generated_at": "2026-12-08T17:18:08.075630+00:00",
   "categories": {
     "world": [
       {
@@ -476,10 +476,10 @@
     "local_weather": [
       {
         "title": "Weather in Melissa, Texas",
-        "summary": "Clear sky, 49°F (feels like 46°F). Today's range: 47°F to 51°F. Humidity 60%, wind 6 mph.",
+        "summary": "Broken clouds, 54°F (feels like 52°F). Today's range: 52°F to 56°F. Humidity 49%, wind 5 mph.",
         "url": "",
         "source": "OpenWeatherMap",
-        "published_at": "2026-12-07T17:40:12.016526+00:00",
+        "published_at": "2026-12-08T17:17:33.626251+00:00",
         "image": "",
         "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/local_weather/0.mp3"
       }
