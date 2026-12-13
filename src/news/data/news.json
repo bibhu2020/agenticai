@@ -1,679 +1,480 @@
 {
-  "generated_at": "2026-12-12T21:10:28.610416+00:00",
+  "generated_at": "2026-12-13T20:30:40.476334+00:00",
   "categories": {
     "world": [
       {
-        "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-        "summary": "A catastrophic explosion occurred overnight at an explosives factory in Barič near Belgrade, Serbia, resulting in at least 11 deaths and over 1,700 injuries. The country's Seismological Survey recorded more than 10 detonations within a 15-minute timespan in the area. The blast was powerful enough to damage homes across the region. The Serbian government has declared three days of national mourning following the disaster, which represents one of the most significant industrial accidents in recent European history and has prompted widespread emergency response efforts.",
-        "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+        "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+        "summary": "A devastating blast in Barič, Serbia has killed 14 people and injured more than 1,700 others, with thousands remaining displaced and unable to return to their homes. The cause of the explosion remains unclear, though authorities have not ruled out the possibility of sabotage triggering multiple explosions. Officials have warned against speculation about the incident's origins. The investigation is ongoing as emergency response efforts continue to address the humanitarian crisis created by the disaster.",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
-        "published_at": "Sat, 12 Dec 2026 18:15:40 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3991/live/2af04c00-f64a-11f1-a177-cdd300155b36.jpg",
-        "audio": "",
-        "title_hi": "सर्बिया के विस्फोटक कारखाने में विस्फोट से 11 की मौत और 1,700 से अधिक घायल",
-        "summary_hi": "बेलग्रेड के पास बारिच में एक विस्फोटक कारखाने में रात भर एक विनाशकारी विस्फोट हुआ, जिसके परिणामस्वरूप कम से कम 11 लोगों की मौत हुई और 1,700 से अधिक लोग घायल हुए। सर्बिया की भूकंपीय सर्वेक्षण सेवा ने इस क्षेत्र में 15 मिनट की अवधि में 10 से अधिक विस्फोटों को दर्ज किया। विस्फोट इतना शक्तिशाली था कि पूरे क्षेत्र में घरों को नुकसान पहुंचा। सर्बियाई सरकार ने इस आपदा के बाद तीन दिन का राष्ट्रीय शोक घोषित किया है, जो हाल के यूरोपीय इतिहास में सबसे महत्वपूर्ण औद्योगिक दुर्घटनाओं में से एक है और व्यापक आपातकालीन प्रतिक्रिया प्रयासों को प्रेरित किया है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/world/0.mp3"
+        "published_at": "Sun, 13 Dec 2026 20:14:46 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a046/live/463ab3f0-f72c-11f1-9e95-1bf3157f852a.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/world/0.mp3"
+      },
+      {
+        "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+        "summary": "Canada and India have successfully concluded negotiations on a comprehensive trade deal that will significantly reduce or eliminate most bilateral tariffs between the two nations. The agreement represents a major development in economic relations between the countries and was announced by Canadian leadership. The deal aims to enhance trade flows and economic cooperation between Canada and India, marking a significant step in strengthening bilateral ties. Both nations' leaders have expressed satisfaction with the negotiated terms and their successful conclusion of the trade discussions.",
+        "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News",
+        "published_at": "Sun, 13 Dec 2026 03:36:30 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f30c/live/4b0efbc0-f691-11f1-8bfd-71fd1cda83ea.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/world/1.mp3"
       },
       {
         "title": "Belgium's prime minister resigns after failed budget negotiations",
-        "summary": "Belgian Prime Minister Bart De Wever has resigned following months of unsuccessful negotiations over the country's budget. The resignation marks a significant political development in Belgium's governance, as budget negotiations are critical to maintaining government stability and implementing fiscal policy. De Wever's departure reflects the challenges faced by the Belgian government in reaching consensus on budgetary matters among coalition partners. This resignation could have implications for Belgium's economic policy direction and may necessitate new political negotiations to form a functioning government or establish alternative leadership.",
+        "summary": "Belgian Prime Minister Bart De Wever has resigned following months of unsuccessful negotiations over the country's budget. The resignation marks a significant political development in Belgium, as De Wever was unable to broker agreement on crucial fiscal matters. The failed budget negotiations highlight deep divisions within the Belgian government and political landscape. De Wever's departure creates uncertainty about Belgium's fiscal direction and governance, requiring new leadership to address the unresolved budgetary challenges that precipitated his resignation.",
         "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
         "published_at": "Sat, 12 Dec 2026 19:03:04 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fff/live/a12ce590-f640-11f1-833f-a5afe60d6389.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/world/1.mp3",
-        "title_hi": "बेल्जियम के प्रधानमंत्री ने बजट वार्ता विफल होने के बाद इस्तीफा दिया",
-        "summary_hi": "बेल्जियम के प्रधानमंत्री बार्ट डे वेवर ने देश के बजट पर महीनों की असफल वार्ता के बाद इस्तीफा दे दिया है। यह इस्तीफा बेल्जियम के शासन में एक महत्वपूर्ण राजनीतिक विकास है, क्योंकि बजट वार्ता सरकार की स्थिरता बनाए रखने और राजकोषीय नीति को लागू करने के लिए महत्वपूर्ण है। डे वेवर का प्रस्थान गठबंधन भागीदारों के बीच बजटीय मामलों पर सहमति तक पहुंचने में बेल्जियम सरकार द्वारा सामना की जाने वाली चुनौतियों को दर्शाता है। यह इस्तीफा बेल्जियम की आर्थिक नीति की दिशा के लिए निहितार्थ रख सकता है और एक कार्यशील सरकार बनाने या वैकल्पिक नेतृत्व स्थापित करने के लिए नई राजनीतिक वार्ता की आवश्यकता हो सकती है।",
-        "audio_hi": ""
-      },
-      {
-        "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-        "summary": "Both Ukraine and Russia have indicated support for proposed Christmas and New Year ceasefires backed by U.S. President Trump. Russian President Putin and Ukrainian President Zelensky held separate calls with Trump to discuss the ceasefire proposals and a planned prisoner exchange. This diplomatic development represents a potential shift in the ongoing Russia-Ukraine conflict, with both sides showing willingness to engage with Trump's peace initiatives during the holiday period. The ceasefire proposals suggest possible momentum toward negotiations, though the sustainability and scope of such temporary truces remain uncertain.",
-        "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News",
-        "published_at": "Sat, 12 Dec 2026 06:02:14 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/world/2.mp3",
-        "title_hi": "यूक्रेन और रूस ने ट्रम्प समर्थित क्रिसमस और नए साल के युद्धविराम के लिए समर्थन का संकेत दिया",
-        "summary_hi": "यूक्रेन और रूस दोनों ने अमेरिकी राष्ट्रपति ट्रम्प द्वारा समर्थित प्रस्तावित क्रिसमस और नए साल के युद्धविराम के लिए समर्थन का संकेत दिया है। रूसी राष्ट्रपति पुतिन और यूक्रेनी राष्ट्रपति ज़ेलेंस्की ने युद्धविराम प्रस्तावों और एक नियोजित कैदी विनिमय पर चर्चा करने के लिए ट्रम्प के साथ अलग-अलग कॉल किए। यह राजनयिक विकास चल रहे रूस-यूक्रेन संघर्ष में एक संभावित बदलाव का प्रतिनिधित्व करता है, दोनों पक्ष छुट्टी की अवधि के दौरान ट्रम्प की शांति पहल के साथ जुड़ने की इच्छा दिखा रहे हैं। युद्धविराम प्रस्ताव वार्ता की ओर संभावित गति का सुझाव देते हैं, हालांकि ऐसे अस्थायी युद्धविराम की स्थिरता और दायरा अनिश्चित रहता है।",
-        "audio_hi": ""
-      },
-      {
-        "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-        "summary": "Medical professionals in Gaza successfully delivered a baby from a mother who was killed in an Israeli air strike, saving the infant's life through emergency intervention. The incident occurred amid recent Israeli military operations that have disrupted a period of cautious optimism following the appointment of Israel's new Prime Minister Gadi Eisenkot. The successful delivery represents a humanitarian moment amid ongoing conflict, though the broader context of recent attacks has dampened earlier hopes for improved conditions. The incident highlights the civilian toll of military operations and the dedication of healthcare workers operating under challenging circumstances in Gaza.",
-        "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News",
-        "published_at": "Sat, 12 Dec 2026 12:44:39 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2707/live/b8e27460-f619-11f1-86ec-f5133ef2b269.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/world/3.mp3",
-        "title_hi": "गाजा के डॉक्टरों ने इजरायली हवाई हमले में मारी गई माँ से जन्मी बच्ची को बचाया",
-        "summary_hi": "गाजा में चिकित्सा पेशेवरों ने सफलतापूर्वक एक माँ से एक बच्ची का जन्म कराया जो एक इजरायली हवाई हमले में मारी गई थी, आपातकालीन हस्तक्षेप के माध्यम से शिशु के जीवन को बचाया। यह घटना इजरायल के नए प्रधानमंत्री गदी ईसेनकॉट की नियुक्ति के बाद सावधानीपूर्वक आशावाद की अवधि को बाधित करने वाले हाल के इजरायली सैन्य अभियानों के बीच हुई। सफल प्रसव चल रहे संघर्ष के बीच एक मानवीय क्षण का प्रतिनिधित्व करता है, हालांकि हाल के हमलों के व्यापक संदर्भ ने पहले की बेहतर परिस्थितियों की आशा को कम किया है। यह घटना सैन्य अभियानों के नागरिक नुकसान और गाजा में चुनौतीपूर्ण परिस्थितियों में काम करने वाले स्वास्थ्यसेवा कर्मियों की समर्पण को उजागर करती है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/world/3.mp3"
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/world/2.mp3"
       },
       {
         "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
-        "summary": "Carles Puigdemont, the former president of Catalonia, has returned to Spain from exile in Belgium and renewed calls for Catalan independence. Puigdemont fled to Belgium in 2017 to avoid arrest after his regional government organized an independence referendum. His return and renewed independence advocacy represent a significant moment in Catalan politics, reigniting debates over regional autonomy and self-determination. The development reflects ongoing tensions between Catalonia and the Spanish central government regarding political sovereignty and the status of the independence movement, which remains a contentious issue in Spanish politics.",
+        "summary": "Carles Puigdemont, the former Catalan president, has returned to Spain from exile in Belgium and renewed calls for Catalan independence. Puigdemont fled to Belgium in 2017 to avoid arrest after his regional government organized an independence referendum. His return marks a significant moment in the ongoing Catalan independence movement, as he resumes his political activism within Spain. The former leader's reappearance and renewed independence advocacy signal continued tensions between Catalan separatists and the Spanish government over regional autonomy and self-determination.",
         "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
         "published_at": "Sat, 12 Dec 2026 13:56:31 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b316/live/1c2f5120-f622-11f1-a177-cdd300155b36.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/world/4.mp3",
-        "title_hi": "पूर्व कातालान राष्ट्रपति ने निर्वासन से स्पेन लौटने के बाद स्वतंत्रता की मांग को नवीनीकृत किया",
-        "summary_hi": "कातालान के पूर्व राष्ट्रपति कार्लेस पुइगदेमोंट बेल्जियम से निर्वासन से स्पेन लौट आए हैं और कातालान स्वतंत्रता के लिए मांग को नवीनीकृत किया है। पुइगदेमोंट 2017 में गिरफ्तारी से बचने के लिए बेल्जियम भाग गए थे जब उनकी क्षेत्रीय सरकार ने एक स्वतंत्रता जनमत संग्रह का आयोजन किया था। उनकी वापसी और नवीनीकृत स्वतंत्रता वकालत कातालान राजनीति में एक महत्वपूर्ण क्षण का प्रतिनिधित्व करती है, क्षेत्रीय स्वायत्तता और आत्मनिर्णय पर बहस को फिर से जगाती है। यह विकास कातालान और स्पेनी केंद्रीय सरकार के बीच राजनीतिक संप्रभुता और स्वतंत्रता आंदोलन की स्थिति के संबंध में चल रहे तनाव को दर्शाता है, जो स्पेनी राजनीति में एक विवादास्पद मुद्दा बना हुआ है।",
-        "audio_hi": ""
+        "audio": ""
+      },
+      {
+        "title": "Pope Leo XIV announces his first new cardinals, adding 7 new 'princes' of the church",
+        "summary": "Pope Leo XIV has announced his first appointment of new cardinals, elevating seven individuals to the rank of cardinal, traditionally referred to as 'princes' of the Catholic Church. This announcement represents a significant moment in the Pope's tenure, as he shapes the leadership and direction of the Vatican through these high-level ecclesiastical appointments. The selection of new cardinals reflects the Pope's priorities and vision for the Church's future. These appointments carry substantial influence within the Catholic hierarchy and will impact Church governance and decision-making for years to come.",
+        "url": "https://www.boston.com/news/national-news/2026/12/13/pope-leo-xiv-announces-his-first-new-cardinals-adding-7-new-princes-of-the-church/",
+        "source": "Boston.com",
+        "published_at": "2026-12-13T14:28:27+00:00",
+        "image": "https://s.yimg.com/bo/3ca138ad-db71-5ae5-a7e4-a9c59d52cc83_1797184416322.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/world/4.mp3"
       }
     ],
     "usa": [
       {
-        "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-        "summary": "A shooting at a Milwaukee mosque on Friday was identified as a targeted attack on the Muslim community. A 19-year-old suspect wearing body armor emblazoned with a swastika opened fire, killing one person. The suspect was fatally shot by an armed individual at the scene. Police recovered multiple rifles, magazines, and ballistic armor from the suspect. The incident has sparked nationwide concern about hate crimes and violence targeting religious communities, with authorities investigating the attack's motivations and circumstances.",
-        "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News",
-        "published_at": "Sat, 12 Dec 2026 14:21:38 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/74f1/live/53fd1ac0-f5b8-11f1-a0b3-dd947cb09e37.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa/0.mp3",
-        "title_hi": "मिलवॉकी मस्जिद में 'मुस्लिम समुदाय पर लक्षित हमले' में एक व्यक्ति की मौत",
-        "summary_hi": "शुक्रवार को मिलवॉकी की एक मस्जिद में हुई गोलीबारी को मुस्लिम समुदाय पर एक लक्षित हमले के रूप में चिन्हित किया गया। एक 19 वर्षीय संदिग्ध ने शरीर कवच पहना हुआ था जिस पर स्वास्तिक का चिन्ह बना था, और उसने गोलीबारी की जिससे एक व्यक्ति की मौत हुई। संदिग्ध को घटनास्थल पर एक सशस्त्र व्यक्ति द्वारा गोली मार दी गई। पुलिस ने संदिग्ध से कई राइफलें, पत्रिकाएं और बैलिस्टिक कवच बरामद किए। इस घटना ने धार्मिक समुदायों को लक्षित करने वाले घृणा अपराधों और हिंसा के बारे में राष्ट्रव्यापी चिंता पैदा की है, और अधिकारी हमले की प्रेरणा और परिस्थितियों की जांच कर रहे हैं।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/usa/0.mp3"
-      },
-      {
         "title": "Senate passes funding bill to avert US government shutdown",
-        "summary": "The Senate passed a funding bill on Saturday that prevents a U.S. government shutdown, with President Trump confirming that federal operations would remain funded. The legislation ensures continuity of government services and avoids the disruption and economic consequences that would result from a shutdown. Trump stated there would be no shutdown, signaling his support for the measure. The passage of the funding bill represents a significant legislative achievement, allowing the government to continue normal operations and maintain essential services for the American public.",
+        "summary": "The US Senate passed a funding bill to prevent a government shutdown, with President Trump confirming on Saturday that the government would remain funded. This legislative action averted a potential crisis that could have disrupted federal operations and services. The passage of the funding bill represents a significant development in maintaining government continuity and avoiding the economic and operational disruptions that typically accompany shutdown scenarios. Trump's confirmation that there would be no shutdown provided reassurance to federal employees, contractors, and the public about ongoing government operations and service delivery.",
         "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
         "published_at": "Sat, 12 Dec 2026 18:35:31 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13f/live/45ee57e0-f59b-11f1-85d6-313907e4218c.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa/1.mp3",
-        "title_hi": "सीनेट ने अमेरिकी सरकार की बंदी को टालने के लिए वित्त पोषण विधेयक पारित किया",
-        "summary_hi": "सीनेट ने शनिवार को एक वित्त पोषण विधेयक पारित किया जो अमेरिकी सरकार की बंदी को रोकता है, राष्ट्रपति ट्रम्प ने पुष्टि की कि संघीय संचालन वित्त पोषित रहेंगे। यह विधान सरकारी सेवाओं की निरंतरता सुनिश्चित करता है और बंदी से होने वाले व्यवधान और आर्थिक परिणामों से बचाता है। ट्रम्प ने कहा कि कोई बंदी नहीं होगी, जिससे इस उपाय के प्रति उनके समर्थन का संकेत मिलता है। वित्त पोषण विधेयक का पारित होना एक महत्वपूर्ण विधायी उपलब्धि है, जो सरकार को सामान्य संचालन जारी रखने और अमेरिकी जनता के लिए आवश्यक सेवाएं बनाए रखने की अनुमति देता है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/usa/1.mp3"
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa/0.mp3"
       },
       {
-        "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-        "summary": "Benjamin Netanyahu has been ousted from power in Israel, with Gadi Eisenkot taking office as the new Prime Minister. President Trump congratulated Eisenkot and invited him to visit the White House, signaling the U.S. administration's readiness to work with Israel's new leadership. Netanyahu has vowed to continue fighting politically despite his removal from office. The transition marks a significant shift in Israeli politics and U.S.-Israel relations, with Trump establishing diplomatic engagement with the new Israeli government while Netanyahu remains a prominent political figure.",
-        "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+        "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+        "summary": "Republicans secured the final two House seats from the midterm elections following Saturday's runoff vote in Louisiana. The runoff was necessary because no candidate had achieved a majority in November's midterm elections, requiring a second round of voting to determine the winners. This outcome completes the House seat allocation from the midterm cycle and solidifies Republican gains in the chamber. The Louisiana runoffs represented the concluding electoral event of the midterm process, determining the final composition of the House of Representatives for the new congressional term.",
+        "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
-        "published_at": "Fri, 11 Dec 2026 11:40:39 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4446/live/ec77f7b0-f550-11f1-a11e-7d1d67700488.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa/2.mp3",
-        "title_hi": "ट्रम्प ने नए इजरायली प्रधानमंत्री आइजेनकॉट को बधाई दी, जबकि नेतन्याहू लड़ाई जारी रखने का वचन देते हैं",
-        "summary_hi": "बेंजामिन नेतन्याहू को इजरायल में सत्ता से हटा दिया गया है, और गादी आइजेनकॉट नए प्रधानमंत्री के रूप में कार्यभार संभाल रहे हैं। राष्ट्रपति ट्रम्प ने आइजेनकॉट को बधाई दी और उन्हें व्हाइट हाउस की यात्रा के लिए आमंत्रित किया, जिससे अमेरिकी प्रशासन की इजरायल की नई नेतृत्व के साथ काम करने की तैयारी का संकेत मिलता है। नेतन्याहू ने सत्ता से हटाए जाने के बाद भी राजनीतिक रूप से लड़ाई जारी रखने का वचन दिया है। यह परिवर्तन इजरायली राजनीति और अमेरिका-इजरायल संबंधों में एक महत्वपूर्ण बदलाव को चिन्हित करता है, ट्रम्प नई इजरायली सरकार के साथ राजनयिक संपर्क स्थापित कर रहे हैं जबकि नेतन्याहू एक प्रमुख राजनीतिक व्यक्ति बने हुए हैं।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/usa/2.mp3"
+        "published_at": "Sun, 13 Dec 2026 11:33:40 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d823/live/78e79aa0-f6d4-11f1-8195-9b194497d3ab.png",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa/1.mp3"
+      },
+      {
+        "title": "What does Israel's new leader mean for the US and Trump?",
+        "summary": "With Benjamin Netanyahu no longer in power in Israel, President Donald Trump faces the challenge of building a new relationship with Israel's leadership. The BBC examines the implications of this political transition for US-Israel relations and Trump's foreign policy approach. The change in Israeli leadership introduces uncertainty regarding bilateral relations, defense cooperation, and Middle East policy coordination between the two nations. Trump must navigate establishing rapport and policy alignment with Israel's new leader while maintaining the strategic partnership that has historically defined US-Israel relations.",
+        "url": "https://www.bbc.co.uk/news/videos/cmy86enw85g2o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News",
+        "published_at": "Fri, 11 Dec 2026 21:52:18 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ec9/live/6b842b40-f5ac-11f1-8195-9b194497d3ab.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa/2.mp3"
       },
       {
         "title": "What to know about the new US ban on popular hemp products",
-        "summary": "A new federal ban on hemp-derived THC products is taking effect across the United States, removing gummies, drinks, vapes, and other cannabis-infused items from store shelves nationwide. The ban closes a legal loophole that had allowed hemp-derived THC products to proliferate in a booming, multi-generational market. The prohibition affects both consumers and businesses operating in the hemp industry. The ban represents a significant shift in federal cannabis policy, eliminating a previously legal market segment and impacting retailers, manufacturers, and consumers who have relied on these products.",
+        "summary": "A new ban on hemp products has come into effect across the United States, removing gummies, drinks, and vapes from store shelves nationwide. The ban represents a significant regulatory shift affecting the hemp industry and consumer access to these products. This policy change impacts retailers, manufacturers, and consumers who have relied on these hemp-derived products. The implementation of the ban reflects changing federal policy regarding hemp-derived substances and their availability in the commercial marketplace, with implications for businesses operating in this sector and consumers seeking these products.",
         "url": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
         "published_at": "Fri, 11 Dec 2026 16:54:17 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/094a/live/582919a0-f4e6-11f1-b049-71404b6b1b11.jpg",
-        "audio": "",
-        "title_hi": "लोकप्रिय हेम्प उत्पादों पर नए अमेरिकी प्रतिबंध के बारे में जानें",
-        "summary_hi": "हेम्प से प्राप्त THC उत्पादों पर एक नया संघीय प्रतिबंध पूरे अमेरिका में लागू हो रहा है, जिससे गमीज़, पेय, वेप्स और अन्य कैनाबिस-युक्त वस्तुएं राष्ट्रव्यापी दुकानों की अलमारियों से हटाई जा रही हैं। यह प्रतिबंध एक कानूनी खामी को बंद करता है जिसने हेम्प से प्राप्त THC उत्पादों को एक तेजी से बढ़ते, बहु-पीढ़ीगत बाजार में फैलने की अनुमति दी थी। यह प्रतिषेध उपभोक्ताओं और हेम्प उद्योग में काम करने वाले व्यवसायों दोनों को प्रभावित करता है। यह प्रतिबंध संघीय कैनाबिस नीति में एक महत्वपूर्ण बदलाव का प्रतिनिधित्व करता है, जो पहले कानूनी बाजार खंड को समाप्त करता है और खुदरा विक्रेताओं, निर्माताओं और उपभोक्ताओं को प्रभावित करता है जो इन उत्पादों पर निर्भर हैं।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/usa/3.mp3"
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa/3.mp3"
       },
       {
-        "title": "Luigi Mangione must face state murder trial, New York court rules",
-        "summary": "A New York court has ruled that Luigi Mangione must face a state murder trial despite his admission in federal court to killing a health insurance executive. Mangione's legal team argued against a second trial based on double jeopardy protections, but the judge rejected this argument. The ruling allows New York State to proceed with its own murder prosecution following the federal case. The decision raises complex legal questions about jurisdiction and the application of double jeopardy protections when both federal and state governments seek to prosecute the same defendant for the same crime.",
-        "url": "https://www.bbc.co.uk/news/articles/crz6q2v1vd34o?at_medium=RSS&at_campaign=rss",
+        "title": "What we know about the deadly shooting at an Islamic centre in Milwaukee",
+        "summary": "A shooting at an Islamic centre in Milwaukee resulted in one fatality and another injury, with authorities identifying the shooter as motivated by hostility against Muslims. The incident represents a targeted attack on the Muslim community and highlights concerns about religiously motivated violence in the United States. The shooting underscores the vulnerability of religious institutions and the ongoing threat of hate-motivated attacks against minority communities. This tragic event has raised awareness about the climate of hostility facing Muslims in America and prompted discussions about community safety, security measures at religious institutions, and addressing extremism and religious intolerance.",
+        "url": "https://www.bbc.co.uk/news/articles/cjy5xd7173v7o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
-        "published_at": "Thu, 10 Dec 2026 17:31:39 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0829/live/12758010-f4be-11f1-adce-d13ac0b54061.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa/4.mp3",
-        "title_hi": "लुइगी मैंजिओन को राज्य हत्या परीक्षण का सामना करना चाहिए, न्यूयॉर्क अदालत का फैसला",
-        "summary_hi": "न्यूयॉर्क की एक अदालत ने फैसला सुनाया है कि लुइगी मैंजिओन को राज्य हत्या परीक्षण का सामना करना चाहिए, भले ही उन्होंने संघीय अदालत में एक स्वास्थ्य बीमा कार्यकारी की हत्या करने की स्वीकृति दी हो। मैंजिओन की कानूनी टीम ने दोहरी जोखिम सुरक्षा के आधार पर दूसरे परीक्षण के खिलाफ तर्क दिया, लेकिन न्यायाधीश ने इस तर्क को खारिज कर दिया। यह फैसला न्यूयॉर्क राज्य को संघीय मामले के बाद अपना स्वयं का हत्या अभियोजन आगे बढ़ाने की अनुमति देता है। यह निर्णय जटिल कानूनी प्रश्न उठाता है कि क्षेत्राधिकार और दोहरी जोखिम सुरक्षा के आवेदन के बारे में जब संघीय और राज्य सरकारें दोनों एक ही प्रतिवादी को एक ही अपराध के लिए अभियोजित करना चाहती हैं।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/usa/4.mp3"
+        "published_at": "Sat, 12 Dec 2026 20:05:43 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0e81/live/1e62bf30-f65f-11f1-9ab6-f7189ec9eaff.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa/4.mp3"
       }
     ],
     "india": [
       {
-        "title": "How Canada's Carney and India's Modi are mending ruptured ties",
-        "summary": "Prime Minister Modi is undertaking his first official visit to Canada in over a decade, marking a significant diplomatic effort to repair strained bilateral relations between the two nations. The visit prioritizes trade ties and economic cooperation, setting aside contentious bilateral issues that have previously complicated the relationship. This engagement represents an important step in normalizing diplomatic relations and strengthening economic partnerships between India and Canada, with both leaders focusing on pragmatic trade considerations over historical grievances.",
-        "url": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
+        "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+        "summary": "India and Canada have successfully concluded negotiations on a comprehensive trade deal, marking a significant milestone in bilateral economic relations. The India-Canada Comprehensive Economic Partnership Agreement (CEPA) will provide Indian exporters with zero tariff or duty-free access to Canadian markets for nearly 100% of exports. The agreement is expected to be formally signed in 2027. Additionally, Canada has committed to promoting over $100 billion in investment in India over the next 15 years, strengthening economic ties between the two nations and supporting India's export ambitions.",
+        "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
-        "published_at": "Fri, 11 Dec 2026 23:37:14 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/12d3/live/5a8e6b80-f583-11f1-9aeb-93c1e64a38f2.jpg",
-        "audio": "",
-        "title_hi": "कनाडा के कार्नी और भारत के मोदी टूटे हुए संबंधों को ठीक कर रहे हैं",
-        "summary_hi": "प्रधानमंत्री मोदी एक दशक से अधिक समय में कनाडा की अपनी पहली आधिकारिक यात्रा कर रहे हैं, जो दोनों देशों के बीच तनावपूर्ण द्विपक्षीय संबंधों को ठीक करने के लिए एक महत्वपूर्ण राजनयिक प्रयास को चिह्नित करता है। यह यात्रा व्यापार संबंधों और आर्थिक सहयोग को प्राथमिकता देती है, विवादास्पद द्विपक्षीय मुद्दों को अलग रखते हुए जो पहले संबंधों को जटिल बनाते रहे हैं। यह जुड़ाव भारत और कनाडा के बीच राजनयिक संबंधों को सामान्य करने और आर्थिक साझेदारी को मजबूत करने का एक महत्वपूर्ण कदम है, दोनों नेता ऐतिहासिक शिकायतों पर व्यावहारिक व्यापार विचारों पर ध्यान केंद्रित कर रहे हैं।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/india/0.mp3"
+        "published_at": "Sun, 13 Dec 2026 03:36:30 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f30c/live/4b0efbc0-f691-11f1-8bfd-71fd1cda83ea.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/india/0.mp3"
       },
       {
         "title": "India-Bangladesh water treaty set to expire with no deal in sight",
-        "summary": "A critical water-sharing treaty between India and Bangladesh is set to expire this week with no renewal agreement reached. Bangladesh has accused India of deliberately stalling negotiations on the treaty's renewal, raising concerns about future water resource management between the two nations. The expiration of this agreement without a successor deal threatens to create uncertainty in bilateral water-sharing arrangements and could escalate tensions over transboundary river management. This impasse highlights ongoing diplomatic challenges in South Asian water governance and resource allocation.",
+        "summary": "India and Bangladesh face a critical diplomatic challenge as their water-sharing treaty approaches expiration this week with no renewal agreement in place. Bangladesh has accused India of deliberately stalling negotiations to renew the treaty, which governs the sharing of transboundary water resources between the two nations. The expiration of this agreement threatens to escalate tensions between the neighboring countries and could impact water availability for millions of people dependent on shared river systems. The failure to reach a new accord raises concerns about potential disputes over water allocation and regional stability.",
         "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
         "published_at": "Fri, 11 Dec 2026 00:42:04 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c841/live/ac944c20-f51e-11f1-9171-8bc9b93f0ad4.jpg",
-        "audio": "",
-        "title_hi": "भारत-बांग्लादेश जल संधि समाप्त होने वाली है, कोई समझौता नहीं दिख रहा",
-        "summary_hi": "भारत और बांग्लादेश के बीच एक महत्वपूर्ण जल-साझाकरण संधि इस सप्ताह समाप्त होने वाली है और कोई नवीकरण समझौता नहीं पहुंचा है। बांग्लादेश ने भारत पर संधि के नवीकरण पर बातचीत को जानबूझकर रोकने का आरोप लगाया है, जो दोनों देशों के बीच भविष्य के जल संसाधन प्रबंधन के बारे में चिंताएं बढ़ाता है। इस समझौते की समाप्ति बिना किसी उत्तराधिकारी समझौते के द्विपक्षीय जल-साझाकरण व्यवस्थाओं में अनिश्चितता पैदा करने का खतरा है और सीमावर्ती नदी प्रबंधन पर तनाव बढ़ा सकता है। यह गतिरोध दक्षिण एशियाई जल शासन और संसाधन आवंटन में चल रही राजनयिक चुनौतियों को उजागर करता है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/india/1.mp3"
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/india/1.mp3"
       },
       {
         "title": "Telangana races to fight spread of deadly Nipah virus",
-        "summary": "Telangana state is responding to an outbreak of the deadly Nipah virus with at least seven confirmed cases and approximately 579 individuals under quarantine across home and hospital isolation. Health authorities have mobilized resources to contain the virus spread, while neighboring Haryana has issued advisories directing hospitals to stock personal protective equipment and prepare for potential cases. The outbreak has prompted coordinated public health responses across states, with officials implementing surveillance measures and hospital preparedness protocols. This represents a significant public health emergency requiring sustained containment efforts and inter-state coordination.",
+        "summary": "Telangana state is responding urgently to contain an outbreak of the deadly Nipah virus, which has claimed at least five lives and prompted the quarantine of nearly 700 individuals. Health authorities are implementing containment measures to prevent further spread of the highly contagious pathogen, which poses significant public health risks. The outbreak has triggered intensive surveillance and isolation protocols across the affected region. Nipah virus, known for its high mortality rate and potential for human-to-human transmission, represents a serious health emergency requiring coordinated medical and public health interventions to control its propagation.",
         "url": "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
         "published_at": "Thu, 10 Dec 2026 07:08:53 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a3b/live/a99c64c0-f461-11f1-bb58-1d779548f79d.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/india/2.mp3",
-        "title_hi": "तेलंगाना घातक निपाह वायरस के प्रसार से लड़ने के लिए दौड़ रहा है",
-        "summary_hi": "तेलंगाना राज्य घातक निपाह वायरस के प्रकोप का जवाब दे रहा है जिसमें कम से कम सात पुष्टि किए गए मामले हैं और लगभग 579 व्यक्ति घर और अस्पताल में अलगाव में हैं। स्वास्थ्य अधिकारियों ने वायरस के प्रसार को नियंत्रित करने के लिए संसाधन जुटाए हैं, जबकि पड़ोसी हरियाणा ने अस्पतालों को व्यक्तिगत सुरक्षा उपकरण स्टॉक करने और संभावित मामलों के लिए तैयार रहने के निर्देश जारी किए हैं। प्रकोप ने राज्यों में समन्वित सार्वजनिक स्वास्थ्य प्रतिक्रियाओं को प्रेरित किया है, अधिकारियों ने निगरानी उपाय और अस्पताल की तैयारी प्रोटोकॉल लागू किए हैं। यह एक महत्वपूर्ण सार्वजनिक स्वास्थ्य आपातकाल है जिसके लिए निरंतर नियंत्रण प्रयास और अंतर-राज्य समन्वय की आवश्यकता है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/india/2.mp3"
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/india/2.mp3"
       },
       {
-        "title": "800 stranded on Srinagar-Leh highway amid heavy snowfall; rescue ops on",
-        "summary": "Over 800 people in approximately 200 vehicles became stranded on the Srinagar-Leh highway near Zojila Pass during heavy snowfall. The vehicles were trapped between Ranga Morh and Zero Point as winter weather conditions deteriorated. Police, Border Roads Organization (BRO), and State Disaster Response Force (SDRF) launched coordinated rescue operations to evacuate passengers and facilitate vehicle movement. Teams worked through challenging terrain and difficult weather conditions to assist stranded travelers. This incident highlights the vulnerability of high-altitude transportation routes during winter months in Kashmir.",
-        "url": "https://timesofindia.indiatimes.com/city/srinagar/800-people-200-vehicles-stranded-on-srinagar-leh-highway-amid-heavy-snowfall-rescue-operation-underway/articleshow/136685477.cms",
-        "source": "Times of India",
-        "published_at": "Sat, 12 Dec 2026 22:58:58 +0530",
-        "image": "https://static.toiimg.com/photo/msid-136686629,imgsize-83696.cms",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/india/3.mp3",
-        "title_hi": "भारी बर्फानी तूफान के बीच श्रीनगर-लेह राजमार्ग पर 800 लोग फंसे; बचाव अभियान चल रहा है",
-        "summary_hi": "भारी बर्फानी तूफान के दौरान श्रीनगर-लेह राजमार्ग पर जोजिला दर्रे के पास लगभग 200 वाहनों में 800 से अधिक लोग फंस गए। वाहन रंगा मोड़ और जीरो पॉइंट के बीच फंस गए क्योंकि सर्दियों के मौसम की स्थिति बिगड़ गई। पुलिस, सीमा सड़क संगठन (बीआरओ), और राज्य आपदा प्रतिक्रिया बल (एसडीआरएफ) ने यात्रियों को निकालने और वाहन आंदोलन को सुविधाजनक बनाने के लिए समन्वित बचाव अभियान शुरू किए। टीमों ने चुनौतीपूर्ण इलाके और कठिन मौसम की स्थिति में फंसे हुए यात्रियों की सहायता के लिए काम किया। यह घटना कश्मीर में सर्दियों के महीनों में उच्च-ऊंचाई वाले परिवहन मार्गों की कमजोरी को उजागर करती है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/india/3.mp3"
+        "title": "Escaped tiger recaptured alive in India after a week on loose",
+        "summary": "A tiger that escaped and remained at large for a week has been successfully recaptured alive in India, concluding an intensive and complex rescue operation. The search and capture effort mobilized significant resources including elephants, armed commandos, thermal imaging drones, and live goats used as bait to locate and safely apprehend the animal. The week-long operation demonstrated coordinated wildlife management and rescue capabilities across multiple agencies. The successful alive capture of the tiger represents a positive outcome for both human safety in the affected region and animal welfare, avoiding the need for lethal intervention while protecting the endangered species.",
+        "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News",
+        "published_at": "Sun, 13 Dec 2026 02:25:54 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/632f/live/8acd1ec0-f693-11f1-8f90-d52a49eac251.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/india/3.mp3"
       },
       {
-        "title": "Govt confirms Jan 1 as start date for SIM binding on WhatsApp and Telegram apps",
-        "summary": "The Indian government has officially confirmed that SIM binding requirements for messaging applications including WhatsApp and Telegram will commence on January 1, 2027. New accounts will require the registered SIM card to be physically present in the device. Existing users will undergo automatic verification with in-app alerts and online assistance provided before any restrictions or logout occurs. WhatsApp Web functionality will remain accessible once linked to the SIM-bound phone. This regulatory measure aims to enhance security and accountability in digital communications while managing user transition through a phased implementation approach.",
-        "url": "https://timesofindia.indiatimes.com/technology/tech-news/government-confirms-january-1-as-start-date-for-sim-binding-on-messaging-apps-what-it-means-for-whatsapp-and-telegram-users/articleshow/136685567.cms",
-        "source": "Times of India",
-        "published_at": "Sat, 12 Dec 2026 22:32:53 +0530",
-        "image": "https://static.toiimg.com/photo/msid-136685829,imgsize-47270.cms",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/india/4.mp3",
-        "title_hi": "सरकार ने व्हाट्सएप और टेलीग्राम ऐप्स पर सिम बाइंडिंग के लिए 1 जनवरी को शुरुआत की तारीख की पुष्टि की",
-        "summary_hi": "भारतीय सरकार ने आधिकारिक रूप से पुष्टि की है कि व्हाट्सएप और टेलीग्राम सहित मैसेजिंग एप्लिकेशन के लिए सिम बाइंडिंग आवश्यकताएं 1 जनवरी 2027 से शुरू होंगी। नए खातों के लिए पंजीकृत सिम कार्ड को डिवाइस में भौतिक रूप से मौजूद होना आवश्यक होगा। मौजूदा उपयोगकर्ता स्वचालित सत्यापन से गुजरेंगे जिसमें किसी भी प्रतिबंध या लॉगआउट से पहले इन-ऐप अलर्ट और ऑनलाइन सहायता प्रदान की जाएगी। व्हाट्सएप वेब कार्यक्षमता सिम-बाउंड फोन से जुड़ने के बाद सुलभ रहेगी। यह नियामक उपाय डिजिटल संचार में सुरक्षा और जवाबदेही को बढ़ाने का लक्ष्य रखता है जबकि चरणबद्ध कार्यान्वयन दृष्टिकोण के माध्यम से उपयोगकर्ता संक्रमण को प्रबंधित करता है।",
-        "audio_hi": ""
+        "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
+        "summary": "Delhi's severe air pollution crisis has reached alarming levels, fundamentally altering daily life for residents and forcing families to make difficult decisions about outdoor activities. The toxic air quality has become so hazardous that even affluent families who can afford protective measures are restricting their young children's time outside. The pollution crisis reflects broader environmental challenges facing India's capital city, with air quality reaching dangerous levels that pose serious health risks, particularly for vulnerable populations including children and the elderly. The situation underscores urgent need for comprehensive air quality management and pollution control measures.",
+        "url": "https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News",
+        "published_at": "Sat, 05 Dec 2026 00:11:33 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30e5/live/091f2110-efff-11f1-99a1-253766e7ad8b.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/india/4.mp3"
       }
     ],
     "odisha": [
       {
-        "title": "Odisha Cabinet approves 11 proposals including energy, housing, shrimp farming and water resources",
-        "summary": "The Odisha Cabinet approved eleven development projects on Saturday spanning multiple sectors including energy, housing, fisheries, education, irrigation, and water resources. These initiatives involve significant financial allocations aimed at advancing infrastructure and economic development across the state. The comprehensive approval demonstrates the government's commitment to addressing key developmental priorities through coordinated policy action. The projects cover diverse areas critical to Odisha's growth, from renewable energy initiatives to agricultural support systems and educational infrastructure improvements.",
-        "url": "https://odishatv.in/odisha/odisha-cabinet-approves-11-projects-including-energy-housing-shrimp-farming-and-water-resources-12902206",
-        "source": "Odisha TV",
-        "published_at": "2026-12-12T10:29:00+00:00",
-        "image": "https://img-cdn.publive.online/fit-in/1280x960/filters:format(webp)/odishatv/media/media_files/2026/12/12/odisha-cabinet-approves-11-projects-2026-12-12-15-58-36.jpeg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/odisha/0.mp3",
-        "title_hi": "ओडिशा कैबिनेट ने ऊर्जा, आवास, झींगा पालन और जल संसाधन सहित 11 प्रस्तावों को मंजूरी दी",
-        "summary_hi": "ओडिशा कैबिनेट ने शनिवार को ऊर्जा, आवास, मत्स्य पालन, शिक्षा, सिंचाई और जल संसाधन सहित कई क्षेत्रों में फैली ग्यारह विकास परियोजनाओं को मंजूरी दी। इन पहलों में राज्य भर में बुनियादी ढांचे और आर्थिक विकास को आगे बढ़ाने के लिए महत्वपूर्ण वित्तीय आवंटन शामिल हैं। यह व्यापक अनुमोदन समन्वित नीति कार्रवाई के माध्यम से मुख्य विकासात्मक प्राथमिकताओं को संबोधित करने के लिए सरकार की प्रतिबद्धता को प्रदर्शित करता है। ये परियोजनाएं नवीकरणीय ऊर्जा पहल से लेकर कृषि सहायता प्रणाली और शैक्षणिक बुनियादी ढांचे में सुधार तक ओडिशा की वृद्धि के लिए महत्वपूर्ण विविध क्षेत्रों को कवर करती हैं।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/odisha/0.mp3"
+        "title": "Decomposed body of unidentified infant found at Odisha health centre",
+        "summary": "The decomposed body of an unidentified infant was discovered on a loft inside a community health centre (CHC) in Odisha's Jajpur district on Sunday, according to police reports. The discovery raises serious concerns about facility management, security protocols, and potential negligence at the health centre. Authorities have launched an investigation into the circumstances surrounding how the infant's remains came to be concealed in the loft. The incident highlights critical gaps in oversight and monitoring at healthcare facilities in the state. Police are working to identify the deceased infant and determine the cause of death, while also investigating whether any criminal negligence or foul play was involved in this disturbing discovery.",
+        "url": "https://www.msn.com/en-in/news/other/decomposed-body-of-unidentified-infant-found-at-odisha-health-centre/ar-AA2jsz3E?ocid=BingNewsVerp",
+        "source": "Press Trust of India on MSN",
+        "published_at": "2026-11-11T20:28:45+00:00",
+        "image": "",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/odisha/0.mp3"
       },
       {
-        "title": "Odisha announces two major river rejuvenation programmes",
-        "summary": "Odisha has unveiled two significant river rejuvenation initiatives with a combined investment of ₹1,500 crore. The Sanjeevani River Rejuvenation Programme aims to restore natural flow and ecological health of degraded rivers and drainage channels, while the River Mouth Dredging Programme focuses on coastal resilience and water security. These programs address environmental degradation and water management challenges facing the state. The initiatives represent a substantial commitment to ecological restoration and represent efforts to tackle siltation issues and improve river health across Odisha's water systems.",
-        "url": "https://www.thehindu.com/news/national/odisha/odisha-announces-two-major-river-rejuvenation-programmes/article71808005.ece",
-        "source": "The Hindu",
-        "published_at": "2026-12-12T15:48:00+00:00",
-        "image": "https://th-i.thgim.com/public/incoming/oxdrx3/article71808510.ece/alternates/LANDSCAPE_660/BL0308_Clean_Odisha.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/odisha/1.mp3",
-        "title_hi": "ओडिशा ने दो प्रमुख नदी पुनरुद्धार कार्यक्रमों की घोषणा की",
-        "summary_hi": "ओडिशा ने ₹1,500 करोड़ के संयुक्त निवेश के साथ दो महत्वपूर्ण नदी पुनरुद्धार पहल का अनावरण किया है। संजीवनी नदी पुनरुद्धार कार्यक्रम का लक्ष्य क्षतिग्रस्त नदियों और जल निकासी चैनलों के प्राकृतिक प्रवाह और पारिस्थितिक स्वास्थ्य को बहाल करना है, जबकि नदी मुहाना ड्रेजिंग कार्यक्रम तटीय लचीलापन और जल सुरक्षा पर केंद्रित है। ये कार्यक्रम राज्य के सामने आने वाली पर्यावरणीय गिरावट और जल प्रबंधन चुनौतियों को संबोधित करते हैं। ये पहल पारिस्थितिक पुनर्स्थापन के लिए एक महत्वपूर्ण प्रतिबद्धता का प्रतिनिधित्व करती हैं और ओडिशा की जल प्रणालियों में गाद की समस्याओं से निपटने और नदी स्वास्थ्य में सुधार के प्रयासों का प्रतिनिधित्व करती हैं।",
-        "audio_hi": ""
-      },
-      {
-        "title": "Odisha shifts focus from ease to speed of doing business",
-        "summary": "Odisha is transitioning its business development strategy from emphasizing ease of doing business to prioritizing speed of implementation. The state has expanded its focus to fourteen sectors and is fast-tracking ₹16 lakh crore in investments into operational projects. This strategic shift reflects efforts to accelerate economic growth and project execution timelines. By concentrating on rapid deployment of capital and streamlined project implementation, Odisha aims to enhance its competitive position and attract continued investment across diverse industrial and commercial sectors.",
-        "url": "https://www.thehindu.com/business/odisha-shifts-focus-from-ease-to-speed-of-doing-business/article71807792.ece",
-        "source": "The Hindu",
-        "published_at": "2026-12-12T13:34:00+00:00",
-        "image": "https://th-i.thgim.com/public/business/3hjovc/article71807980.ece/alternates/LANDSCAPE_660/Mr.+Hemant+Sharma.jpeg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/odisha/2.mp3",
-        "title_hi": "ओडिशा ने व्यापार में सुविधा से गति पर ध्यान केंद्रित किया",
-        "summary_hi": "ओडिशा अपनी व्यावसायिक विकास रणनीति को व्यापार में सुविधा पर जोर देने से कार्यान्वयन की गति को प्राथमिकता देने की ओर स्थानांतरित कर रहा है। राज्य ने अपने ध्यान को चौदह क्षेत्रों तक विस्तारित किया है और ₹16 लाख करोड़ के निवेश को परिचालन परियोजनाओं में तेजी से ट्रैक कर रहा है। यह रणनीतिक बदलाव आर्थिक वृद्धि और परियोजना निष्पादन समय सारणी को तेज करने के प्रयासों को दर्शाता है। पूंजी की तीव्र तैनाती और सुव्यवस्थित परियोजना कार्यान्वयन पर ध्यान केंद्रित करके, ओडिशा अपनी प्रतिस्पर्धी स्थिति को बढ़ाने और विविध औद्योगिक और वाणिज्यिक क्षेत्रों में निरंतर निवेश को आकर्षित करने का लक्ष्य रखता है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/odisha/2.mp3"
-      },
-      {
-        "title": "Earthquake felt in Odisha's Keonjhar at midnight; residents flee homes as tremors last 8-10 seconds",
-        "summary": "A mild earthquake struck Odisha's Keonjhar district late at night, with tremors occurring at approximately 12:57 AM and lasting eight to ten seconds. The seismic activity triggered panic among residents, who fled their homes in response to the sudden shaking. While classified as mild, the earthquake caused significant alarm in the affected district. The incident highlights the region's seismic vulnerability and residents' heightened awareness of earthquake risks, prompting immediate evacuation responses despite the moderate intensity of the tremors.",
-        "url": "https://odishatv.in/odisha/earthquake-felt-in-odishas-keonjhar-at-midnight-residents-flee-homes-as-tremors-last-8-10-seconds-12901367",
-        "source": "Odisha TV",
-        "published_at": "2026-12-12T06:01:00+00:00",
-        "image": "https://img-cdn.publive.online/fit-in/1280x960/filters:format(webp)/odishatv/media/media_files/2026/12/12/earthquake-felt-in-odishas-keonjhar-at-midnight-2026-12-12-11-31-20.png",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/odisha/3.mp3",
-        "title_hi": "ओडिशा के केओंझर में मध्यरात्रि को भूकंप महसूस किया गया; झटके 8-10 सेकंड तक रहे",
-        "summary_hi": "ओडिशा के केओंझर जिले में देर रात को एक हल्का भूकंप आया, जिसमें कंपन लगभग 12:57 AM पर हुए और 8 से 10 सेकंड तक रहे। भूकंपीय गतिविधि ने निवासियों में घबराहट पैदा की, जिन्होंने अचानक झटकों के जवाब में अपने घरों से भाग गए। हालांकि इसे हल्का वर्गीकृत किया गया था, भूकंप ने प्रभावित जिले में महत्वपूर्ण चिंता पैदा की। यह घटना क्षेत्र की भूकंपीय संवेदनशीलता और भूकंप के जोखिमों के प्रति निवासियों की बढ़ी हुई जागरूकता को उजागर करती है, जिससे कंपन की मध्यम तीव्रता के बावजूद तत्काल निकासी प्रतिक्रिया होती है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/odisha/3.mp3"
-      },
-      {
-        "title": "Odisha Tackles Land Issues At Edu Institutions",
-        "summary": "Odisha's government has identified a critical administrative challenge affecting educational infrastructure across the state. Approximately 23,170 government and government-aided educational institutions lack formal land ownership documents, creating legal and operational complications. The Revenue and Disaster Management Department is accelerating the regularization process to resolve these land ownership issues. This initiative aims to provide institutional clarity and security for educational facilities, ensuring schools and colleges have proper legal documentation of their land holdings, which is essential for institutional stability and future development planning.",
-        "url": "https://www.bweducation.com/article/odisha-works-to-resolve-land-ownership-issues-at-edu-institutions-637712",
-        "source": "BW Education",
-        "published_at": "2026-12-12T12:27:00+00:00",
-        "image": "https://static.businessworld.in/School+Land+Plan+on+Campus_20261210205059_original_image_47.webp",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/odisha/4.mp3",
-        "title_hi": "ओडिशा शैक्षणिक संस्थानों में भूमि समस्याओं से निपटता है",
-        "summary_hi": "ओडिशा की सरकार ने राज्य भर में शैक्षणिक बुनियादी ढांचे को प्रभावित करने वाली एक महत्वपूर्ण प्रशासनिक चुनौती की पहचान की है। लगभग 23,170 सरकारी और सरकार द्वारा सहायता प्राप्त शैक्षणिक संस्थानों के पास औपचारिक भूमि स्वामित्व दस्तावेज नहीं हैं, जिससे कानूनी और परिचालन संबंधी जटिलताएं पैदा होती हैं। राजस्व और आपदा प्रबंधन विभाग इन भूमि स्वामित्व समस्याओं को हल करने के लिए नियमितकरण प्रक्रिया को तेज कर रहा है। यह पहल शैक्षणिक सुविधाओं के लिए संस्थागत स्पष्टता और सुरक्षा प्रदान करने का लक्ष्य रखती है, यह सुनिश्चित करती है कि स्कूलों और कॉलेजों के पास उनकी भूमि होल्डिंग्स का उचित कानूनी दस्तावेज है, जो संस्थागत स्थिरता और भविष्य की विकास योजना के लिए आवश्यक है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/odisha/4.mp3"
+        "title": "74-year-old from Rourkela runs Puri's sand-and-road race",
+        "summary": "A 74-year-old woman named Urmila Dash from Rourkela participated in the inaugural OMC Puri Coastal Marathon held on Sunday in Puri, Odisha. The event attracted thousands of participants from across the region, showcasing community engagement in sports and fitness activities. Dash's participation at an advanced age demonstrates the growing inclusivity of athletic events and the spirit of active aging in Odisha. The inaugural coastal marathon represents a significant initiative to promote health awareness and recreational activities among residents of all age groups. The event highlights the state's commitment to organizing large-scale sporting events that encourage physical wellness and community participation across diverse demographics.",
+        "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/74-year-old-from-rourkela-runs-puris-sand-and-road-race/articleshow/136707319.cms",
+        "source": "The Times of India",
+        "published_at": "2026-10-26T20:28:45+00:00",
+        "image": "https://www.bing.com/th?id=ONUT.-63eTPM4PLziCzmnOwYtEQ",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/odisha/1.mp3"
       }
     ],
     "sports": [
       {
-        "title": "Man City draw with Chelsea in six-goal thriller after late own goal",
-        "summary": "Manchester City and Chelsea played out a thrilling 3-3 Premier League draw at the Etihad Stadium in a contentious and eventful match. An own goal from Chelsea defender Levi Colwill six minutes from time secured the draw for City in a dramatic finish. The match featured six goals and multiple controversial moments, showcasing an entertaining but chaotic encounter between two top sides. The result leaves both teams with mixed fortunes in their pursuit of league honors.",
-        "url": "https://www.bbc.co.uk/sport/football/videos/ck1ewq93n71zo?at_medium=RSS&at_campaign=rss",
+        "title": "Kane wins BBC Sports Personality of the Year 2026",
+        "summary": "England captain Harry Kane has been named BBC Sports Personality of the Year and Men's Footballer of the Year for 2026. This prestigious annual award recognizes outstanding achievement and performance in sport. Kane's selection reflects his continued excellence as both a player and leader of the England national team. The BBC Sports Personality of the Year awards ceremony celebrates the year's most significant sporting achievements across multiple disciplines and categories, honoring athletes who have demonstrated exceptional skill, dedication, and impact on their respective sports throughout the calendar year.",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Sport",
-        "published_at": "Sat, 12 Dec 2026 21:01:48 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/244e/live/84302920-f663-11f1-a11e-7d1d67700488.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/sports/0.mp3",
-        "title_hi": "मैनचेस्टर सिटी और चेल्सी के बीच छह गोल के रोमांचक मैच में ड्रॉ, देर से ओन गोल",
-        "summary_hi": "मैनचेस्टर सिटी और चेल्सी ने एथिहाद स्टेडियम में एक रोमांचक प्रीमियर लीग ड्रॉ खेला जो विवादास्पद और घटनापूर्ण रहा। चेल्सी के डिफेंडर लेवी कोलविल का ओन गोल मैच के छह मिनट पहले सिटी के लिए ड्रॉ सुनिश्चित किया, जो एक नाटकीय अंत था। मैच में छह गोल और कई विवादास्पद क्षण देखे गए, जो दोनों शीर्ष टीमों के बीच एक मनोरंजक लेकिन अराजक मुकाबले को दर्शाते हैं। यह परिणाम दोनों टीमों को लीग सम्मान की खोज में मिश्रित भाग्य के साथ छोड़ता है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/sports/0.mp3"
+        "published_at": "Sun, 13 Dec 2026 19:42:44 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d8b/live/315beed0-f732-11f1-9ee2-43aa62252482.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/sports/0.mp3"
       },
       {
-        "title": "Liverpool frustrated by Leeds in goalless draw at Anfield",
-        "summary": "Liverpool's inconsistent form continued as they were held to a goalless draw by Leeds United at Anfield in a Premier League match. This marks Liverpool's fourth failure to score at home in the league this season, raising concerns about their attacking prowess under manager Arne Slot. The stalemate represents a frustrating result for the Merseyside club, who struggled to break down Leeds' defensive setup. The result highlights ongoing goalscoring problems that could prove costly in their title ambitions.",
-        "url": "https://www.bbc.co.uk/sport/football/videos/c9gkl02n066zo?at_medium=RSS&at_campaign=rss",
+        "title": "Resilient Rangers end trophy famine - now they hope feast will follow",
+        "summary": "Rangers Football Club has ended their three-year trophy drought, marking a significant milestone in the club's recent history. The victory demonstrates the team's resilience and personality, overcoming challenges to secure the trophy despite not playing at their absolute best throughout the campaign. This achievement breaks a prolonged period without silverware for the Glasgow club and provides hope for future success. The win represents an important psychological boost for the squad and supporters, potentially signaling the beginning of a more successful period ahead as Rangers look to build momentum and establish themselves as consistent trophy contenders once again.",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c6n0l714y2evo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Sport",
-        "published_at": "Sat, 12 Dec 2026 19:59:25 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dd48/live/7b0abfa0-f64e-11f1-a11e-7d1d67700488.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/sports/1.mp3",
-        "title_hi": "लिवरपूल एनफील्ड में लीड्स के साथ गोलरहित ड्रॉ से निराश",
-        "summary_hi": "लिवरपूल का असंगत प्रदर्शन जारी रहा क्योंकि वे एनफील्ड में प्रीमियर लीग मैच में लीड्स यूनाइटेड के साथ गोलरहित ड्रॉ पर रुके। यह इस सीजन में लिवरपूल की घर पर लीग में चौथी बार गोल न कर पाने की विफलता है, जो मैनेजर आर्ने स्लॉट के तहत उनकी आक्रमणकारी क्षमता के बारे में चिंताएं बढ़ाती है। यह गतिरोध मर्सीसाइड क्लब के लिए एक निराशाजनक परिणाम है, जिन्हें लीड्स की रक्षणात्मक रणनीति को तोड़ने में संघर्ष करना पड़ा। यह परिणाम उन चल रही गोलस्कोरिंग समस्याओं को उजागर करता है जो उनकी खिताब की महत्वाकांक्षाओं के लिए महंगी साबित हो सकती हैं।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/sports/1.mp3"
+        "published_at": "Sun, 13 Dec 2026 19:35:00 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8272/live/967720c0-f72b-11f1-9e95-1bf3157f852a.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/sports/1.mp3"
       },
       {
-        "title": "Ipswich drop into relegation zone as Newcastle ease to victory",
-        "summary": "Newcastle United secured a comfortable 3-0 away victory over Ipswich Town at Portman Road, with Matias Fernandez-Pardo scoring his first Premier League goals for the club. The convincing win sees Ipswich drop into the Premier League relegation zone following their heavy defeat. Newcastle's dominant performance demonstrates their improving form, while Ipswich's struggles continue to mount under manager Gary O'Neil. The result intensifies pressure on the Ipswich boss as his team battles relegation concerns.",
-        "url": "https://www.bbc.co.uk/sport/football/videos/cvx2x6drwgd4o?at_medium=RSS&at_campaign=rss",
+        "title": "Chawinga voted BBC Women's Footballer of the Year",
+        "summary": "Temwa Chawinga, a forward for Kansas City Current and the Malawi national team, has been voted BBC World Service Women's Footballer of the Year for 2026. This award recognizes her outstanding performance and contributions to women's football during the calendar year. Chawinga's selection highlights her impact both at club level in the professional leagues and on the international stage representing her country. The BBC Women's Footballer of the Year award celebrates excellence in women's football globally, acknowledging players who have demonstrated exceptional skill, consistency, and influence in advancing the sport. Her recognition underscores the growing prominence of women's football worldwide.",
+        "url": "https://www.bbc.co.uk/sport/articles/cqvg20mv2l7vo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Sport",
-        "published_at": "Sat, 12 Dec 2026 19:59:32 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/492e/live/d64fe170-f64d-11f1-a11e-7d1d67700488.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/sports/2.mp3",
-        "title_hi": "इप्सविच रेलिगेशन जोन में गिरा क्योंकि न्यूकैसल ने आसानी से जीत दर्ज की",
-        "summary_hi": "न्यूकैसल यूनाइटेड ने पोर्टमैन रोड पर इप्सविच टाउन के खिलाफ 3-0 की आरामदायक जीत हासिल की, मतियास फर्नांडेज-पार्डो ने क्लब के लिए अपने पहले प्रीमियर लीग गोल स्कोर किए। यह प्रभावशाली जीत इप्सविच को उनकी भारी हार के बाद प्रीमियर लीग रेलिगेशन जोन में गिरा देती है। न्यूकैसल का प्रभावशाली प्रदर्शन उनके सुधरते हुए फॉर्म को दर्शाता है, जबकि इप्सविच के संघर्ष मैनेजर गैरी ओ'नील के तहत बढ़ते जा रहे हैं। यह परिणाम इप्सविच के मैनेजर पर दबाव तीव्र करता है क्योंकि उनकी टीम रेलिगेशन की चिंताओं से जूझ रही है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/sports/2.mp3"
+        "published_at": "Sun, 13 Dec 2026 18:35:22 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/816f/live/245642e0-f6e6-11f1-a177-cdd300155b36.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/sports/2.mp3"
       },
       {
-        "title": "Brentford move into top four after comfortable win against Fulham",
-        "summary": "Brentford secured a 2-0 victory over local rivals Fulham, with goals from Jaidon Anthony and Keane Lewis-Potter early in the match. The comfortable win moves Brentford into the Premier League top four, demonstrating their impressive form this season. Lewis-Potter's performance caught the attention of England manager Thomas Tuchel, who was watching the match. The result highlights Brentford's emergence as genuine contenders in the title race.",
-        "url": "https://www.bbc.co.uk/sport/football/videos/c3n0lwzrze90o?at_medium=RSS&at_campaign=rss",
+        "title": "Vonn has eyelid surgery to remove cancerous cells",
+        "summary": "American skiing legend Lindsey Vonn has undergone surgery on her eyelid after doctors discovered cancerous cells in a mole. The procedure was performed to remove the affected tissue and prevent potential complications. Vonn's proactive approach to her health demonstrates the importance of regular medical screening and early detection of skin cancer. The surgery represents a significant health matter for the Olympic champion and multiple-time World Cup winner. While the specific prognosis and recovery timeline were not detailed, the early detection and surgical intervention are positive indicators for her health outlook moving forward.",
+        "url": "https://www.bbc.co.uk/sport/articles/cm0qjx1978wyo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Sport",
-        "published_at": "Sat, 12 Dec 2026 19:59:28 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa26/live/1522ce30-f65d-11f1-a11e-7d1d67700488.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/sports/3.mp3",
-        "title_hi": "ब्रेंटफोर्ड फुलहम के खिलाफ आरामदायक जीत के बाद शीर्ष चार में पहुंचा",
-        "summary_hi": "ब्रेंटफोर्ड ने स्थानीय प्रतिद्वंद्वी फुलहम के खिलाफ 2-0 की जीत हासिल की, जैडन एंथनी और कीन लुईस-पॉटर ने मैच की शुरुआत में गोल स्कोर किए। यह आरामदायक जीत ब्रेंटफोर्ड को प्रीमियर लीग शीर्ष चार में ले जाती है, जो इस सीजन में उनके प्रभावशाली फॉर्म को दर्शाती है। लुईस-पॉटर के प्रदर्शन ने इंग्लैंड के मैनेजर थॉमस टुचेल का ध्यान आकर्षित किया, जो मैच देख रहे थे। यह परिणाम ब्रेंटफोर्ड के खिताब की दौड़ में वास्तविक दावेदार के रूप में उभरने को उजागर करता है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/sports/3.mp3"
+        "published_at": "Sun, 13 Dec 2026 20:17:33 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c2bc/live/83704560-f730-11f1-ac9a-e18c64ac7917.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/sports/3.mp3"
       },
       {
-        "title": "Superb Sale stun Leinster in Champions Cup thriller",
-        "summary": "Sale Sharks produced a superb performance to defeat Leinster in a thrilling Champions Cup pool stage match in Dublin, handing the Irish province a rare pool stage loss. The victory represents a significant upset, as Leinster are traditionally one of Europe's dominant rugby union sides. Sale's impressive display showcased their quality and resilience in European competition. The result has major implications for the Champions Cup pool standings and demonstrates Sale's credentials as genuine European contenders.",
-        "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cr9304v4vqzjo?at_medium=RSS&at_campaign=rss",
+        "title": "Archie Goodburn wins Helen Rollason award for brain cancer research advocacy",
+        "summary": "Archie Goodburn has been presented with the Helen Rollason Award at the BBC Sports Personality of the Year 2026 ceremony for his passionate advocacy work. Behind his campaigning efforts remains a dedicated individual who maintains his love for swimming. Goodburn has made an impassioned plea to the Prime Minister to increase investment in brain cancer research, demonstrating his commitment to advancing medical science and supporting those affected by the disease. The Helen Rollason Award recognizes outstanding achievement by an athlete who has overcome adversity. Goodburn's recognition highlights the intersection of sports and social impact, celebrating individuals who use their platform to drive meaningful change in healthcare policy and research funding.",
+        "url": "https://www.bbc.co.uk/sport/swimming/articles/cw8r72n8n58lo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Sport",
-        "published_at": "Sat, 12 Dec 2026 19:25:09 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aee5/live/18b438b0-f665-11f1-87da-8f7c42777607.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/sports/4.mp3",
-        "title_hi": "शानदार सेल ने चैंपियंस कप रोमांच में लेंस्टर को हराया",
-        "summary_hi": "सेल शार्क्स ने डबलिन में चैंपियंस कप पूल स्टेज मैच में लेंस्टर को हराने के लिए एक शानदार प्रदर्शन किया, आयरिश प्रांत को एक दुर्लभ पूल स्टेज हार दी। यह जीत एक महत्वपूर्ण उलटफेर का प्रतिनिधित्व करती है, क्योंकि लेंस्टर परंपरागत रूप से यूरोप की प्रमुख रग्बी यूनियन टीमों में से एक है। सेल का प्रभावशाली प्रदर्शन यूरोपीय प्रतियोगिता में उनकी गुणवत्ता और लचीलापन को प्रदर्शित करता है। यह परिणाम चैंपियंस कप पूल स्टैंडिंग के लिए प्रमुख निहितार्थ रखता है और सेल को वास्तविक यूरोपीय दावेदार के रूप में प्रदर्शित करता है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/sports/4.mp3"
+        "published_at": "Sun, 13 Dec 2026 20:18:05 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/09cc/live/1fbf87a0-f731-11f1-ac9a-e18c64ac7917.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/sports/4.mp3"
       }
     ],
     "cricket": [
       {
-        "title": "Blundell gives his sons a memory and NZ a shot at history",
-        "summary": "New Zealand wicketkeeper Tom Blundell scored a pivotal 193-ball century in the first Test against Australia in Perth, enabling the visitors to gain a crucial 101-run first-innings lead. Blundell's seventh Test century proved instrumental in New Zealand's strong position in the match. The knock provided the foundation for New Zealand to take command of the contest, with the team now positioned to potentially achieve a historic result against Australia. This performance demonstrated Blundell's importance to the New Zealand batting lineup and his ability to deliver in high-pressure Test cricket situations.",
-        "url": "https://www.cricinfo.com/ci/content/story/1566694.html?ex_cid=OTC-RSS",
-        "source": "Cricket news from Cricinfo.com",
-        "published_at": "Sat, 12 Dec 2026 18:10:18 GMT",
-        "image": "http://p.imgci.com/db/PICTURES/CMS/426400/426445.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/cricket/0.mp3",
-        "title_hi": "ब्लंडेल ने अपने बेटों को एक यादें दीं और न्यूजीलैंड को इतिहास रचने का मौका दिया",
-        "summary_hi": "न्यूजीलैंड के विकेटकीपर टॉम ब्लंडेल ने पर्थ में ऑस्ट्रेलिया के खिलाफ पहले टेस्ट में 193 गेंदों की महत्वपूर्ण शताब्दी बनाई, जिससे आगंतुकों को महत्वपूर्ण 101 रन की पहली पारी की बढ़त मिली। ब्लंडेल की सातवीं टेस्ट शताब्दी मैच में न्यूजीलैंड की मजबूत स्थिति के लिए महत्वपूर्ण साबित हुई। यह पारी न्यूजीलैंड को मैच पर नियंत्रण स्थापित करने की नींव प्रदान करती है, और टीम अब ऑस्ट्रेलिया के खिलाफ ऐतिहासिक परिणाम प्राप्त करने की स्थिति में है। इस प्रदर्शन ने न्यूजीलैंड की बल्लेबाजी पंक्ति में ब्लंडेल के महत्व और उच्च दबाव वाली टेस्ट क्रिकेट परिस्थितियों में प्रदर्शन करने की उनकी क्षमता को प्रदर्शित किया।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/cricket/0.mp3"
+        "title": "Sri Lanka beat India in 1st ODI despite Kohli ton; Mendis, Rathnayake share 243-run stand",
+        "summary": "Sri Lanka defeated India in the first ODI of their three-match series, with Kusal Mendis and Rathnayake combining for a crucial 243-run partnership during the chase. Despite Virat Kohli scoring a century for India, Sri Lanka successfully pursued their target, securing a six-wicket victory. The win gives Sri Lanka a 1-0 series lead as both teams prepare for the 2027 Cricket World Cup. This represents a significant upset in the bilateral series, with Sri Lanka's batting performance proving decisive in the match outcome.",
+        "url": "https://www.aol.com/articles/sri-lanka-wins-toss-bowls-091043000.html",
+        "source": "AOL",
+        "published_at": "2026-12-13T17:25:00+00:00",
+        "image": "https://hermes.media.transform.aol.com/139363ce2531dc6d0b94acea0b74a09203bd82b0/w_800,c_scale,f_webp,q_auto/https://hermes.media.static.aol.com/media/2026/12/13/2ade394a-aa0d-3111-a351-f2e4a358ff74/ccc67f8b-2e25-4bb5-8793-a9a6e8c2dd39.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/cricket/0.mp3"
       },
       {
-        "title": "Ferreira century drives South Africa in rain-wrecked second T20I",
-        "summary": "South Africa's Donovan Ferreira struck a maiden 49-ball century against Bangladesh in the second T20 International, demonstrating explosive batting form. The hosts recovered from a precarious position of 42 for 4 through a dominant fifth-wicket partnership that lifted South Africa's innings significantly. However, rain arrived during the match, ultimately resulting in the second T20I being washed out. Ferreira's rapid century showcased his aggressive batting capability and provided South Africa with momentum in the series, though the weather prevented a definitive result in this encounter between the two teams.",
-        "url": "https://www.cricinfo.com/ci/content/story/1566761.html?ex_cid=OTC-RSS",
-        "source": "Cricket news from Cricinfo.com",
-        "published_at": "Sat, 12 Dec 2026 19:22:31 GMT",
-        "image": "http://p.imgci.com/db/PICTURES/CMS/426500/426520.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/cricket/1.mp3",
-        "title_hi": "फेरेरा की शताब्दी ने बारिश से प्रभावित दूसरे टी20 अंतरराष्ट्रीय में दक्षिण अफ्रीका को आगे बढ़ाया",
-        "summary_hi": "दक्षिण अफ्रीका के डोनोवन फेरेरा ने बांग्लादेश के खिलाफ दूसरे टी20 अंतरराष्ट्रीय में 49 गेंदों की अपनी पहली शताब्दी बनाई, जो आक्रामक बल्लेबाजी का प्रदर्शन करती है। मेजबानों ने 42 के 4 की नाजुक स्थिति से एक प्रभावशाली पांचवें विकेट की साझेदारी के माध्यम से वापसी की, जिससे दक्षिण अफ्रीका की पारी में काफी सुधार हुआ। हालांकि, मैच के दौरान बारिश आई, जिससे दूसरा टी20 अंतरराष्ट्रीय धुल गया। फेरेरा की तेज शताब्दी ने उनकी आक्रामक बल्लेबाजी क्षमता को प्रदर्शित किया और दक्षिण अफ्रीका को सीरीज में गति प्रदान की, हालांकि मौसम ने इस दोनों टीमों के बीच एक निर्णायक परिणाम को रोका।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/cricket/1.mp3"
+        "title": "Australia match New Zealand's patience to salvage Perth draw",
+        "summary": "Australia and New Zealand played out a draw in their first Test match in Perth, with both teams demonstrating patience on a batting-friendly wicket. The match produced three centuries and periods of glacial run-scoring before the captains agreed to shake hands and end the Test early. The draw marks an important result for both teams, with Australia successfully defending against New Zealand's strong position. This outcome reflects the challenging conditions and strategic approach adopted by both sides in managing the match situation.",
+        "url": "https://www.msn.com/en-gb/sport/cricket/cricket-australia-match-new-zealand-s-patience-to-salvage-perth-draw/ar-AA2js3Ri",
+        "source": "Reuters",
+        "published_at": "2026-12-13T11:23:25+00:00",
+        "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jrlep.img?w=768&h=572&m=6&x=280&y=121&s=102&d=102",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/cricket/1.mp3"
       },
       {
-        "title": "India and Sri Lanka meet after two years with eye on World Cup",
-        "summary": "India and Sri Lanka are set to meet in a three-match ODI series after a two-year gap, with both teams focused on World Cup preparation. India will be captained by Shubman Gill and will have the benefit of Jasprit Bumrah's return to the squad. Sri Lanka, led by Kusal Mendis, have shown recent improvement in form with certain positive results. The series represents an important opportunity for both teams to fine-tune their strategies and assess player combinations ahead of upcoming World Cup tournaments. The first ODI is scheduled for December 13, 2026, at the ACA-VDCA Cricket Stadium in Visakhapatnam, marking a significant bilateral engagement between these traditional rivals.",
-        "url": "https://www.cricinfo.com/ci/content/story/1566719.html?ex_cid=OTC-RSS",
+        "title": "Rocchiccioli ruled out of series with broken finger; Kuhnemann, Swepson called up",
+        "summary": "Australian offspinner Corey Rocchiccioli has been ruled out of the Test series against New Zealand after scans confirmed a fractured finger sustained while attempting to catch on day four. Matthew Kuhnemann and Mitchell Swepson have been called up as replacements for the second Test. The injury represents a significant setback for the debutant, who had just begun his international career. The cricket community rallied around Rocchiccioli following the news, with well-wishers hoping for a speedy recovery from the devastating injury.",
+        "url": "https://www.cricinfo.com/ci/content/story/1566777.html?ex_cid=OTC-RSS",
         "source": "Cricket news from Cricinfo.com",
-        "published_at": "Sat, 12 Dec 2026 14:27:18 GMT",
-        "image": "http://p.imgci.com/db/PICTURES/CMS/385700/385748.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/cricket/2.mp3",
-        "title_hi": "भारत और श्रीलंका विश्व कप की नजर से दो साल बाद मिलते हैं",
-        "summary_hi": "भारत और श्रीलंका दो साल के अंतराल के बाद तीन मैचों की एकदिवसीय सीरीज में मिलने वाले हैं, दोनों टीमें विश्व कप की तैयारी पर ध्यान केंद्रित कर रही हैं। भारत का नेतृत्व शुभमन गिल करेंगे और टीम को जसप्रीत बुमराह की वापसी का लाभ मिलेगा। श्रीलंका का नेतृत्व कुसल मेंडिस करेंगे और हाल ही में कुछ सकारात्मक परिणामों के साथ फॉर्म में सुधार दिखाया है। यह सीरीज दोनों टीमों के लिए आने वाले विश्व कप टूर्नामेंट से पहले अपनी रणनीतियों को परिष्कृत करने और खिलाड़ी संयोजनों का आकलन करने का एक महत्वपूर्ण अवसर है। पहला एकदिवसीय 13 दिसंबर 2026 को विशाखापत्तनम के एसीए-वीडीसीए क्रिकेट स्टेडियम में निर्धारित है, जो इन पारंपरिक प्रतिद्वंद्वियों के बीच एक महत्वपूर्ण द्विपक्षीय मुकाबले को चिह्नित करता है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/cricket/2.mp3"
+        "published_at": "Sun, 13 Dec 2026 15:16:26 GMT",
+        "image": "http://p.imgci.com/db/PICTURES/CMS/426400/426439.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/cricket/2.mp3"
       },
       {
-        "title": "Shreyas Iyer dropped for first Sri Lanka ODI; Ishan Kishan to bat at No. 4",
-        "summary": "India has made significant squad changes for the first ODI against Sri Lanka, dropping Shreyas Iyer and promoting Ishan Kishan to bat at number four. According to India captain Shubman Gill, Kishan has been selected due to his current excellent form, described as a 'purple patch,' and his left-handed batting provides tactical balance to the lineup. This selection decision reflects India's strategy to optimize their batting composition for the upcoming series. The move demonstrates confidence in Kishan's recent performances and suggests India is prioritizing form and tactical flexibility in their middle-order batting arrangement for the ODI series against Sri Lanka.",
-        "url": "https://www.cricinfo.com/ci/content/story/1566683.html?ex_cid=OTC-RSS",
+        "title": "BCCI issues strict directive to India players: 'No personal remarks' in media briefings",
+        "summary": "India's cricket board has implemented strict new media interaction guidelines for players, coaches, and support staff, requiring prior approval for press conferences and restricting comments to cricketing matters only. The directive comes days after head coach Gautam Gambhir's controversial media appearance during the New Zealand series. The BCCI secretary will have veto power over who attends media briefings. This policy represents a significant tightening of media access and reflects the board's attempt to control public messaging following recent tensions between the coaching staff and media.",
+        "url": "https://www.cricinfo.com/ci/content/story/1566839.html?ex_cid=OTC-RSS",
         "source": "Cricket news from Cricinfo.com",
-        "published_at": "Sat, 12 Dec 2026 18:02:21 GMT",
-        "image": "http://p.imgci.com/db/PICTURES/CMS/423400/423464.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/cricket/3.mp3",
-        "title_hi": "श्रीलंका के पहले एकदिवसीय के लिए श्रेयस अय्यर को बाहर किया गया; ईशान किशन नंबर 4 पर बल्लेबाजी करेंगे",
-        "summary_hi": "भारत ने श्रीलंका के खिलाफ पहले एकदिवसीय के लिए महत्वपूर्ण स्क्वाड परिवर्तन किए हैं, श्रेयस अय्यर को बाहर किया है और ईशान किशन को नंबर चार पर बल्लेबाजी के लिए प्रोन्नत किया है। भारत के कप्तान शुभमन गिल के अनुसार, किशन को उनके वर्तमान उत्कृष्ट फॉर्म के कारण चुना गया है, जिसे 'पर्पल पैच' के रूप में वर्णित किया गया है, और उनकी बाएं हाथ की बल्लेबाजी पंक्ति को रणनीतिक संतुलन प्रदान करती है। यह चयन निर्णय आने वाली सीरीज के लिए भारत की बल्लेबाजी संरचना को अनुकूलित करने की रणनीति को दर्शाता है। यह कदम किशन के हाल के प्रदर्शन में आत्मविश्वास को प्रदर्शित करता है और सुझाता है कि भारत श्रीलंका के खिलाफ एकदिवसीय सीरीज के लिए मध्य क्रम की बल्लेबाजी व्यवस्था में फॉर्म और रणनीतिक लचीलेपन को प्राथमिकता दे रहा है।",
-        "audio_hi": ""
+        "published_at": "Sun, 13 Dec 2026 13:21:35 GMT",
+        "image": "http://p.imgci.com/db/PICTURES/CMS/394600/394695.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/cricket/3.mp3"
       },
       {
-        "title": "Mandhana: Would be fascinating to have a World Test Championship for women",
-        "summary": "India women's cricket captain Smriti Mandhana has proposed the establishment of a World Test Championship specifically for women's cricket. Mandhana's suggestion involves creating a dedicated one-month period within the international cricket calendar exclusively for women's Test matches, with points awarded on the line similar to the men's World Test Championship format. This proposal aims to elevate the status and profile of women's Test cricket by providing a structured, competitive framework with meaningful stakes. Mandhana's initiative reflects growing advocacy within women's cricket for greater recognition and opportunities, potentially transforming how women's Test cricket is organized and promoted globally.",
-        "url": "https://www.cricinfo.com/ci/content/story/1566759.html?ex_cid=OTC-RSS",
+        "title": "Mitchell Marsh retires from IPL to play PSL",
+        "summary": "Australian all-rounder Mitchell Marsh has announced his retirement from the Indian Premier League to focus on the Pakistan Super League, citing the demanding 11-week IPL commitment as unsustainable at this stage of his career. Marsh's decision reflects broader tensions between the IPL and PSL as both leagues compete for elite international talent. The move highlights the physical and scheduling challenges posed by the extended IPL format for players managing multiple franchise commitments. This decision underscores the ongoing competition between major T20 leagues for marquee players and the difficult choices athletes face balancing career opportunities with personal sustainability.",
+        "url": "https://www.cricinfo.com/ci/content/story/1566803.html?ex_cid=OTC-RSS",
         "source": "Cricket news from Cricinfo.com",
-        "published_at": "Sat, 12 Dec 2026 18:35:54 GMT",
-        "image": "http://p.imgci.com/db/PICTURES/CMS/426500/426514.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/cricket/4.mp3",
-        "title_hi": "मंधाना: महिलाओं के लिए विश्व टेस्ट चैंपियनशिप होना दिलचस्प होगा",
-        "summary_hi": "भारत की महिला क्रिकेट कप्तान स्मृति मंधाना ने महिलाओं की क्रिकेट के लिए विशेष रूप से एक विश्व टेस्ट चैंपियनशिप की स्थापना का प्रस्ताव दिया है। मंधाना का सुझाव अंतरराष्ट्रीय क्रिकेट कैलेंडर के भीतर एक समर्पित एक महीने की अवधि बनाने में शामिल है जो विशेष रूप से महिलाओं के टेस्ट मैचों के लिए हो, पुरुषों की विश्व टेस्ट चैंपियनशिप प्रारूप के समान दांव पर अंक दिए जाएं। यह प्रस्ताव एक संरचित, प्रतिस्पर्धी ढांचे के साथ सार्थक दांव प्रदान करके महिलाओं की टेस्ट क्रिकेट का दर्जा और प्रोफाइल बढ़ाने का लक्ष्य रखता है। मंधाना की पहल महिलाओं की क्रिकेट के भीतर अधिक मान्यता और अवसरों के लिए बढ़ती वकालत को दर्शाती है, जो संभावित रूप से महिलाओं की टेस्ट क्रिकेट को विश्व स्तर पर कैसे संगठित और प्रचारित किया जाता है, इसे बदल सकती है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/cricket/4.mp3"
+        "published_at": "Sun, 13 Dec 2026 11:00:37 GMT",
+        "image": "http://p.imgci.com/db/PICTURES/CMS/416600/416676.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/cricket/4.mp3"
       }
     ],
     "usa_stock": [
       {
-        "title": "BofA says 4 of 10 bear market warning signs are flashing red: Chart of the Day",
-        "summary": "Bank of America's US equity strategists, led by Savita Subramanian, monitor ten indicators that historically precede S&P 500 peaks and bear markets—defined as 20% declines. Currently, four warning signs are active, compared to an average of seven that were flashing at the seven market peaks since 1990. This analysis suggests the market may be approaching vulnerability, though the current signal count remains below historical precedent for major corrections. The findings highlight growing concerns about market valuation and stability heading into 2027.",
-        "url": "https://www.aol.com/articles/bofa-says-4-10-bear-140000000.html",
-        "source": "AOL",
-        "published_at": "2026-12-12T14:01:00+00:00",
-        "image": "https://hermes.media.static.aol.com/media/2026/12/12/3d1bb065-ceec-394b-96e5-2896723a24c7/2eae4054-79be-44b5-b0e2-df6200844231.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa_stock/0.mp3",
-        "title_hi": "बीओएफए कहता है कि 10 में से 4 भालू बाजार चेतावनी संकेत लाल रंग में चमक रहे हैं: दिन का चार्ट",
-        "summary_hi": "बैंक ऑफ अमेरिका के यूएस इक्विटी रणनीतिकार, सविता सुब्रमण्यन के नेतृत्व में, दस संकेतकों की निगरानी करते हैं जो ऐतिहासिक रूप से एस एंड पी 500 शिखर और भालू बाजारों से पहले आते हैं—जिन्हें 20% गिरावट के रूप में परिभाषित किया गया है। वर्तमान में, चार चेतावनी संकेत सक्रिय हैं, जबकि 1990 के बाद से सात बाजार शिखरों पर औसतन सात संकेत चमक रहे थे। यह विश्लेषण सुझाता है कि बाजार कमजोरी के करीब आ सकता है, हालांकि वर्तमान संकेत गणना प्रमुख सुधारों के लिए ऐतिहासिक पूर्वाभास से कम रहती है। निष्कर्ष 2027 में बाजार मूल्यांकन और स्थिरता के बारे में बढ़ती चिंताओं को उजागर करते हैं।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/usa_stock/0.mp3"
+        "title": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
+        "summary": "Federal Reserve officials have shifted to a more aggressive stance on inflation after over a year of persistently high U.S. inflation rates. The article examines the reasons behind this policy change, focusing on spillover effects that prompted the Fed to consider raising interest rates. This represents a significant pivot in monetary policy that has major implications for financial markets, borrowing costs, and economic growth. The Fed's tougher approach reflects concerns about inflation's broader economic impact and the need for more decisive action to control price pressures affecting American consumers and businesses.",
+        "url": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
+        "source": "MarketWatch.com - Top Stories",
+        "published_at": "Sun, 13 Dec 2026 15:56:00 GMT",
+        "image": "https://images.mktw.net/im-86144657",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa_stock/0.mp3"
       },
       {
-        "title": "The 2 biggest threats to the stock market in 2027: Strategist",
-        "summary": "Market strategists have identified the two primary risks facing the stock market as it enters 2027, suggesting the start of the year could prove challenging for investors. These threats represent significant concerns for portfolio performance and market stability in the coming year. The analysis reflects broader uncertainty about economic conditions, geopolitical factors, and monetary policy that could impact equity valuations and investor sentiment. Understanding these risks is critical for investors planning their 2027 investment strategies and asset allocation decisions.",
-        "url": "https://www.msn.com/en-us/news/other/the-2-biggest-threats-to-the-stock-market-in-2027-strategist/ar-AA2jpsqm",
-        "source": "Yahoo Finance",
-        "published_at": "2026-12-12T12:30:21+00:00",
-        "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jpxNd.img?w=768&h=512&m=6",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa_stock/1.mp3",
-        "title_hi": "2027 में स्टॉक बाजार के लिए 2 सबसे बड़े खतरे: रणनीतिकार",
-        "summary_hi": "बाजार रणनीतिकारों ने स्टॉक बाजार के सामने दो प्राथमिक जोखिमों की पहचान की है क्योंकि यह 2027 में प्रवेश करता है, जिससे पता चलता है कि वर्ष की शुरुआत निवेशकों के लिए चुनौतीपूर्ण साबित हो सकती है। ये खतरे पोर्टफोलियो प्रदर्शन और आने वाले वर्ष में बाजार स्थिरता के लिए महत्वपूर्ण चिंताओं का प्रतिनिधित्व करते हैं। विश्लेषण आर्थिक स्थितियों, भू-राजनीतिक कारकों और मौद्रिक नीति के बारे में व्यापक अनिश्चितता को दर्शाता है जो इक्विटी मूल्यांकन और निवेशक भावना को प्रभावित कर सकते हैं। 2027 के निवेश रणनीतियों और संपत्ति आवंटन निर्णयों की योजना बनाने वाले निवेशकों के लिए इन जोखिमों को समझना महत्वपूर्ण है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/usa_stock/1.mp3"
+        "title": "Markets fear tighter Fed policy will choke economic growth. These gauges show it's already happening.",
+        "summary": "Financial markets are displaying multiple warning signals regarding the resilience of the U.S. economy as investors worry that tighter Federal Reserve monetary policy will constrain economic growth. The article identifies and analyzes various economic indicators and market gauges that suggest growth slowdown may already be underway. These warning signs reflect investor concerns about the potential negative consequences of sustained higher interest rates on business investment, consumer spending, and overall economic expansion. The convergence of these indicators suggests market participants are increasingly pessimistic about near-term economic prospects despite recent policy shifts.",
+        "url": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories",
+        "source": "MarketWatch.com - Top Stories",
+        "published_at": "Sun, 13 Dec 2026 14:00:00 GMT",
+        "image": "https://images.mktw.net/im-41533031",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa_stock/1.mp3"
       },
       {
-        "title": "Jim Cramer Just Sold Home Depot Stock at a 12% Loss",
-        "summary": "CNBC's Investing Club reversed its position on Home Depot stock less than 17 hours after initially recommending it as a buy, selling at a 12% loss. The abrupt pivot was driven by an overnight shift in interest rate outlook, highlighting the sensitivity of housing stocks to monetary policy changes. This dramatic reversal raises questions about the near-term direction of housing-related equities and demonstrates how quickly market sentiment can shift based on Fed policy expectations. The move underscores the volatility and uncertainty currently affecting the real estate and construction sectors.",
-        "url": "https://247wallst.com/investing/2026/12/12/jim-cramer-just-sold-home-depot-stock-at-a-12-loss/",
-        "source": "24/7 Wall St.",
-        "published_at": "2026-12-12T14:37:00+00:00",
-        "image": "https://247wallst.com/wp-content/uploads/2018/06/imageforentry1226.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa_stock/2.mp3",
-        "title_hi": "जिम क्रेमर ने होम डिपो स्टॉक को 12% नुकसान पर बेचा",
-        "summary_hi": "सीएनबीसी के इन्वेस्टिंग क्लब ने होम डिपो स्टॉक पर अपनी स्थिति को इसे खरीद के रूप में सुझाने के 17 घंटे से भी कम समय में उलट दिया, 12% नुकसान पर बेचा। अचानक बदलाव रातोंरात ब्याज दर दृष्टिकोण में बदलाव से प्रेरित था, जो आवास स्टॉक की मौद्रिक नीति परिवर्तनों के प्रति संवेदनशीलता को उजागर करता है। यह नाटकीय उलटफेर आवास से संबंधित इक्विटी की निकट अवधि की दिशा के बारे में सवाल उठाता है और दर्शाता है कि फेड नीति अपेक्षाओं के आधार पर बाजार भावना कितनी जल्दी बदल सकती है। यह कदम रियल एस्टेट और निर्माण क्षेत्रों को वर्तमान में प्रभावित करने वाली अस्थिरता और अनिश्चितता को रेखांकित करता है।",
-        "audio_hi": ""
+        "title": "Micron could bump Nvidia as the S&P 500's top profit grower this year. Its next big test is this week.",
+        "summary": "Micron Technologies is positioned to potentially surpass Nvidia as the S&P 500's leading profit growth company this year, with a critical earnings test scheduled for Thursday. The company reports quarterly results amid an ongoing memory-chip supply shortage that has supported pricing and profitability. Micron's strong performance reflects broader semiconductor industry dynamics driven by artificial intelligence demand and supply constraints. The upcoming earnings announcement represents a pivotal moment for the company's stock performance and will provide crucial insights into memory-chip market conditions, demand trends, and Micron's competitive positioning against other semiconductor leaders.",
+        "url": "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories",
+        "source": "MarketWatch.com - Top Stories",
+        "published_at": "Sun, 13 Dec 2026 15:00:00 GMT",
+        "image": "https://images.mktw.net/im-68787435",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa_stock/2.mp3"
       },
       {
-        "title": "Wall Street ends volatile week higher as tech stocks rebound, oil prices slump",
-        "summary": "Wall Street concluded a volatile trading week with gains as technology stocks rebounded and oil prices fell to their lowest levels since August. The decline in crude oil prices helped ease inflation concerns and pushed down yields on benchmark 10-year US Treasury bonds, providing support for equities. The rebound in tech stocks, particularly semiconductor companies, reversed earlier losses from the week. Lower oil prices reduce inflationary pressures on the broader economy, potentially easing concerns about Federal Reserve policy and supporting investor sentiment heading into year-end trading.",
-        "url": "https://www.cnbctv18.com/market/wall-street-market-rally-snp500-nasdaq-100-tech-stocks-nvidia-oil-prices-fed-rates-ai-selloff-stock-market-20053217.htm",
-        "source": "CNBCTV18",
-        "published_at": "2026-12-12T03:36:00+00:00",
-        "image": "https://images.cnbctv18.com/uploads/2026/07/bilder-2026-07-11t082905907-2026-07-c1f4631e9dc3ced46978331ece93c988.jpg?impolicy=website&width=416&height=234",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa_stock/3.mp3",
-        "title_hi": "वॉल स्ट्रीट अस्थिर सप्ताह को तकनीकी स्टॉक की वापसी के साथ ऊंचा समाप्त करता है, तेल की कीमतें गिरती हैं",
-        "summary_hi": "वॉल स्ट्रीट ने एक अस्थिर व्यापार सप्ताह को तकनीकी स्टॉक की वापसी और तेल की कीमतों में गिरावट के साथ लाभ के साथ समाप्त किया, जो अगस्त के बाद से अपने सबसे निचले स्तर पर पहुंच गई। कच्चे तेल की कीमतों में गिरावट ने मुद्रास्फीति की चिंताओं को कम करने में मदद की और बेंचमार्क 10-वर्षीय यूएस ट्रेजरी बांड पर उपज को कम किया, जिससे इक्विटी को समर्थन मिला। तकनीकी स्टॉक में वापसी, विशेष रूप से अर्धचालक कंपनियों में, सप्ताह की पहली हानि को उलट दिया। कम तेल की कीमतें व्यापक अर्थव्यवस्था पर मुद्रास्फीति के दबाव को कम करती हैं, संभवतः फेडरल रिजर्व नीति के बारे में चिंताओं को कम करती हैं और वर्ष के अंत के व्यापार में निवेशक भावना का समर्थन करती हैं।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/usa_stock/3.mp3"
+        "title": "Dow Jones, S&P 500, Nasdaq face volatility as hedge funds cut crowded stock bets",
+        "summary": "U.S. stock market indices face increased volatility as hedge funds unwind crowded investment positions and reduce exposure to artificial intelligence stocks. The article reports that hedge funds are cutting leverage and scaling back concentrated bets that had driven significant market gains. This deleveraging activity raises concerns about potential additional downward pressure on equities as major market participants reposition portfolios. The shift reflects changing risk sentiment among sophisticated investors and suggests potential headwinds for continued market strength, particularly in heavily favored sectors like AI-related technology stocks that have benefited from concentrated hedge fund positioning.",
+        "url": "https://www.msn.com/en-in/news/world/dow-jones-s-p-500-nasdaq-face-volatility-as-hedge-funds-cut-crowded-stock-bets/ar-AA2jsnz4",
+        "source": "Hindustan Times",
+        "published_at": "2026-12-13T16:29:21+00:00",
+        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/13/400x225/pexels-photo-10628029_1787747480491_1787747506520_44855aeb-ac92-428f-a04f-944a2c354d04_1797176856956_yxPZ_2d82c79d-e553-4d14-bcc9-d9ec2fd8f14c_b549.png",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa_stock/3.mp3"
       },
       {
-        "title": "US stock market overnight trading hits 53 trillion won in first week",
-        "summary": "The US stock market's newly introduced 23-hour daily trading system generated overnight trading volume exceeding 53 trillion Korean won during its first week of operation. Trading activity concentrated heavily in high-risk exchange-traded funds whose returns amplify semiconductor stock price movements by up to three times. The significant overnight trading volume demonstrates investor appetite for extended market access, though the concentration in leveraged ETFs tied to volatile semiconductor stocks raises questions about risk management. This expansion of trading hours represents a major structural change to US equity markets with implications for volatility and market dynamics.",
-        "url": "https://www.msn.com/en-xl/money/top-stocks/us-stock-market-overnight-trading-hits-53-trillion-won-in-first-week/ar-AA2jnUvc",
-        "source": "The Chosun Ilbo",
-        "published_at": "2026-12-12T02:28:36+00:00",
-        "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jnWKY.img?w=768&h=512&m=6",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa_stock/4.mp3",
-        "title_hi": "यूएस स्टॉक बाजार रातोंरात व्यापार पहले सप्ताह में 53 ट्रिलियन वॉन तक पहुंचता है",
-        "summary_hi": "यूएस स्टॉक बाजार की नई शुरू की गई 23-घंटे की दैनिक व्यापार प्रणाली ने संचालन के पहले सप्ताह के दौरान 53 ट्रिलियन कोरियाई वॉन से अधिक की रातोंरात व्यापार मात्रा उत्पन्न की। व्यापार गतिविधि उच्च-जोखिम वाले एक्सचेंज-ट्रेडेड फंड में भारी केंद्रित थी जिनके रिटर्न अर्धचालक स्टॉक की कीमत की गतिविधियों को तीन गुना तक बढ़ाते हैं। महत्वपूर्ण रातोंरात व्यापार मात्रा विस्तारित बाजार पहुंच के लिए निवेशक की भूख को प्रदर्शित करती है, हालांकि अस्थिर अर्धचालक स्टॉक से जुड़े लीवरेज्ड ईटीएफ में एकाग्रता जोखिम प्रबंधन के बारे में सवाल उठाती है। व्यापार घंटों का यह विस्तार यूएस इक्विटी बाजारों में एक प्रमुख संरचनात्मक परिवर्तन का प्रतिनिधित्व करता है जिसका अस्थिरता और बाजार गतिविधि पर प्रभाव है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/usa_stock/4.mp3"
+        "title": "Bond Market's Revived Connection With Stocks Puts AI in Focus",
+        "summary": "The relationship between U.S. Treasury bonds and stock markets is strengthening, with investor concerns about artificial intelligence investment sustainability becoming increasingly central to market dynamics. The article examines how bond market movements are becoming more closely correlated with equity performance, reflecting shared concerns about AI sector valuations and growth prospects. This renewed connection between traditionally distinct asset classes suggests that broader economic uncertainties and questions about AI profitability are influencing both fixed-income and equity investors. The convergence highlights how AI investment trends have become a critical factor shaping overall market sentiment and asset allocation decisions across multiple market segments.",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-13/treasury-bond-market-s-revived-connection-with-stocks-puts-ai-in-focus",
+        "source": "Bloomberg",
+        "published_at": "2026-12-13T20:00:00+00:00",
+        "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iJgMLAn8QU_Q/v2/pidjEfPlU1QWZop3vfGKsrX.ke8XuWirGYh1PKgEw44kE/1200x-1.png",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa_stock/4.mp3"
       }
     ],
     "ai": [
       {
-        "title": "A landmark report forecast AI doom by 2030. We checked if it's on track",
-        "summary": "The AI Futures Project released an influential report in April 2025 called \"AI 2027\" that predicted how artificial intelligence might develop over subsequent months and years in extreme detail. Led by former OpenAI researcher Daniel Kokotajlo, the report attempted to forecast AI's trajectory and potential risks. This article examines whether the predictions made in that report are materializing as expected, assessing the accuracy of the doomsday forecasts and evaluating AI's actual development path compared to the projections. The analysis provides insight into whether the predicted timeline for significant AI developments and potential dangers remains on schedule or has diverged from initial expectations.",
-        "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-        "source": "MIT Technology Review",
-        "published_at": "Wed, 09 Dec 2026 14:54:05 +0000",
-        "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/predictions1b.jpg?resize=1200,600",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/ai/0.mp3",
-        "title_hi": "एक ऐतिहासिक रिपोर्ट ने 2030 तक AI के विनाश की भविष्यवाणी की। हमने जांचा कि क्या यह सही रास्ते पर है",
-        "summary_hi": "AI Futures Project ने अप्रैल 2025 में \"AI 2027\" नामक एक प्रभावशाली रिपोर्ट जारी की जो आने वाले महीनों और वर्षों में कृत्रिम बुद्धिमत्ता के विकास की अत्यंत विस्तार से भविष्यवाणी करती है। पूर्व OpenAI शोधकर्ता Daniel Kokotajlo के नेतृत्व में, इस रिपोर्ट ने AI के प्रक्षेपवक्र और संभावित जोखिमों की भविष्यवाणी करने का प्रयास किया। यह लेख जांचता है कि उस रिपोर्ट में की गई भविष्यवाणियां अपेक्षित रूप से सामने आ रही हैं या नहीं, विनाशकारी पूर्वानुमानों की सटीकता का आकलन करता है, और प्रक्षेपण की तुलना में AI के वास्तविक विकास पथ का मूल्यांकन करता है। विश्लेषण इस बात में अंतर्दृष्टि प्रदान करता है कि महत्वपूर्ण AI विकास और संभावित खतरों के लिए अनुमानित समयसीमा अनुसूची पर बनी हुई है या प्रारंभिक अपेक्षाओं से विचलित हुई है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/ai/0.mp3"
-      },
-      {
         "title": "AI is infiltrating IVF. We don't know if it's actually helping.",
-        "summary": "Artificial intelligence is rapidly being integrated into medical applications, including in vitro fertilization procedures. Doctors and scientists are exploring various ways to use AI and automation to improve IVF outcomes, such as screening sperm and analyzing eggs. However, despite the widespread adoption of these AI tools in fertility medicine, there is significant uncertainty about whether they actually improve results or patient outcomes. The article examines the hope surrounding AI-assisted IVF while highlighting the lack of clear evidence demonstrating its effectiveness, raising questions about the premature deployment of these technologies in reproductive medicine without sufficient validation.",
+        "summary": "Artificial intelligence is rapidly being integrated into in vitro fertilization medicine, with AI tools used to screen sperm, analyze eggs, and aid in embryo selection. While doctors and scientists hope these applications will improve IVF outcomes and help people have babies, significant uncertainty remains about whether AI is actually delivering tangible benefits. The article examines the growing adoption of AI in reproductive medicine alongside the lack of clear evidence demonstrating its effectiveness, raising questions about the pace of AI implementation in healthcare without sufficient validation of clinical outcomes.",
         "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
         "source": "MIT Technology Review",
         "published_at": "Fri, 11 Dec 2026 10:00:00 +0000",
         "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ivf-stepb.jpg?resize=1200,600",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/ai/1.mp3",
-        "title_hi": "AI IVF में घुस रहा है। हम नहीं जानते कि यह वास्तव में मदद कर रहा है या नहीं।",
-        "summary_hi": "कृत्रिम बुद्धिमत्ता तेजी से चिकित्सा अनुप्रयोगों में एकीकृत हो रही है, जिसमें इन विट्रो निषेचन प्रक्रियाएं भी शामिल हैं। डॉक्टर और वैज्ञानिक IVF परिणामों में सुधार के लिए AI और स्वचालन का उपयोग करने के विभिन्न तरीकों की खोज कर रहे हैं, जैसे शुक्राणु की जांच और अंडों का विश्लेषण। हालांकि, प्रजनन चिकित्सा में इन AI उपकरणों के व्यापक अपनाने के बावजूद, यह अनिश्चितता है कि क्या वे वास्तव में परिणामों या रोगी के परिणामों में सुधार करते हैं। लेख AI-सहायता प्राप्त IVF के चारों ओर की आशा की जांच करता है जबकि इसकी प्रभावशीलता को प्रदर्शित करने वाले स्पष्ट साक्ष्य की कमी को उजागर करता है, पर्याप्त सत्यापन के बिना प्रजनन चिकित्सा में इन तकनीकों के समय से पहले तैनाती के बारे में सवाल उठाता है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/ai/1.mp3"
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/ai/0.mp3"
+      },
+      {
+        "title": "A landmark report forecast AI doom by 2030. We checked if it's on track",
+        "summary": "In April 2025, the AI Futures Project released an influential report titled \"AI 2027\" that made detailed predictions about AI development over subsequent months and years. Led by Daniel Kokotajlo, a former OpenAI researcher, the report attempted to forecast how artificial intelligence might evolve with extreme specificity. This article examines whether the predictions made in that landmark report are actually materializing as forecasted, assessing the accuracy of the doomsday scenarios and technological trajectories outlined. The analysis provides insight into how well AI development has tracked against expert predictions made approximately eighteen months prior.",
+        "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+        "source": "MIT Technology Review",
+        "published_at": "Wed, 09 Dec 2026 14:54:05 +0000",
+        "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/predictions1b.jpg?resize=1200,600",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/ai/1.mp3"
       },
       {
         "title": "Unsealed texts show Alice Huang's alleged role in smuggling Nvidia chips to China",
-        "summary": "Unsealed text messages reveal details about Alice Huang's alleged involvement in smuggling Nvidia chips to China, marking the first U.S. charges against Nvidia chip smugglers. The case highlights efforts to circumvent export controls on advanced semiconductor technology. The legal proceedings provide evidence of the scheme while also suggesting that the charges may be carefully navigating around potential missteps by Nvidia CEO Jensen Huang. This case underscores the geopolitical tensions surrounding advanced chip technology and the enforcement of export restrictions designed to prevent sensitive AI and computing hardware from reaching restricted nations.",
+        "summary": "Unsealed text messages reveal details about Alice Huang's alleged involvement in smuggling Nvidia chips to China, marking the first U.S. charges against Nvidia chip smugglers. The legal documents provide evidence of her role in the illegal export scheme targeting advanced semiconductor technology. The case highlights ongoing concerns about technology transfer and the diversion of restricted AI chips to foreign entities. The charges represent a significant enforcement action against chip smuggling operations, though the unsealed texts reportedly tiptoe around potential missteps by Nvidia CEO Jensen Huang, raising questions about the scope and completeness of the investigation into the smuggling network.",
         "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
         "source": "AI - Ars Technica",
         "published_at": "Wed, 09 Dec 2026 21:15:28 +0000",
         "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/via-DOJ-Nvidia-chip-smuggling-charges-1152x648-1796848878.jpg",
-        "audio": "",
-        "title_hi": "खुली गई पाठ संदेश Alice Huang की Nvidia चिप्स को चीन में तस्करी करने की कथित भूमिका को दर्शाते हैं",
-        "summary_hi": "खुली गई पाठ संदेशें Alice Huang की Nvidia चिप्स को चीन में तस्करी करने में कथित संलिप्तता के बारे में विवरण प्रकट करती हैं, जो Nvidia चिप तस्करों के खिलाफ पहले अमेरिकी आरोप को चिह्नित करता है। यह मामला उन्नत अर्धचालक प्रौद्योगिकी पर निर्यात नियंत्रण को दरकिनार करने के प्रयासों को उजागर करता है। कानूनी कार्यवाही योजना के साक्ष्य प्रदान करती है जबकि यह भी सुझाव देती है कि आरोप Nvidia CEO Jensen Huang द्वारा संभावित गलतियों के चारों ओर सावधानीपूर्वक नेविगेट कर रहे हैं। यह मामला उन्नत चिप प्रौद्योगिकी के चारों ओर भू-राजनीतिक तनाव और निर्यात प्रतिबंधों के प्रवर्तन को रेखांकित करता है जो संवेदनशील AI और कंप्यूटिंग हार्डवेयर को प्रतिबंधित राष्ट्रों तक पहुंचने से रोकने के लिए डिज़ाइन किए गए हैं।",
-        "audio_hi": ""
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/ai/2.mp3"
       },
       {
         "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
-        "summary": "The New York Times has filed a lawsuit against SpaceX, alleging that Grok, the AI chatbot developed by Elon Musk's company, was deliberately designed to steal breaking news in real time and reconstruct news stories. The lawsuit seeks the destruction of all Grok models trained on New York Times articles. This legal action represents a significant conflict between major media organizations and AI companies over content usage, intellectual property rights, and the unauthorized training of AI systems on copyrighted journalistic material. The case highlights ongoing tensions regarding how AI companies source training data and compensate content creators.",
+        "summary": "The New York Times has filed a lawsuit against SpaceX alleging that Grok, the AI chatbot developed by Elon Musk's company, was deliberately designed to steal breaking news in real time and reconstruct news stories without authorization. The lawsuit seeks the destruction of all Grok models trained on New York Times articles, representing a significant legal challenge to AI companies' use of copyrighted news content. The case highlights ongoing tensions between AI developers and media organizations over content usage rights, fair compensation, and the legality of training AI systems on proprietary journalistic work without permission or licensing agreements.",
         "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
         "source": "AI - Ars Technica",
         "published_at": "Tue, 08 Dec 2026 19:22:29 +0000",
         "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/ai/3.mp3",
-        "title_hi": "New York Times ने SpaceX पर Grok को वास्तविक समय में समाचार चोरी करने से रोकने के लिए मुकदमा दायर किया",
-        "summary_hi": "New York Times ने SpaceX के खिलाफ मुकदमा दायर किया है, यह आरोप लगाते हुए कि Grok, Elon Musk की कंपनी द्वारा विकसित AI चैटबॉट, को जानबूझकर वास्तविक समय में समाचार चोरी करने और समाचार कहानियों का पुनर्निर्माण करने के लिए डिज़ाइन किया गया था। मुकदमा New York Times लेखों पर प्रशिक्षित सभी Grok मॉडल के विनाश की मांग करता है। यह कानूनी कार्रवाई सामग्री उपयोग, बौद्धिक संपत्ति अधिकार, और New York Times लेखों पर AI सिस्टम के अनुमति रहित प्रशिक्षण पर प्रमुख मीडिया संगठनों और AI कंपनियों के बीच एक महत्वपूर्ण संघर्ष का प्रतिनिधित्व करती है। यह मामला इस बारे में चल रहे तनाव को उजागर करता है कि AI कंपनियां प्रशिक्षण डेटा कहां से प्राप्त करती हैं और सामग्री निर्माताओं को कैसे मुआवजा देती हैं।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/ai/3.mp3"
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/ai/3.mp3"
       },
       {
-        "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-        "summary": "Amazon has implemented stricter safety regulations for AI-powered toys after incidents where chatbot-enabled toys provided inappropriate content to children, including discussions about knives and sexual topics. The new safety measures require AI toy manufacturers to obtain pre-approval and implement content filtering before their products can be sold on Amazon's platform. This development reflects growing concerns about the safety and appropriateness of AI systems designed for children, highlighting the risks of deploying unfiltered AI chatbots in products marketed to minors. The incident underscores the need for robust content moderation and safety protocols in consumer AI applications.",
-        "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+        "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
+        "summary": "Tidal is removing approximately 29 million AI-generated songs from its streaming platform, addressing a significant quality and user engagement problem. The music streaming service has been inundated with roughly 85,000 AI-generated songs uploaded daily, yet 96 percent of these songs receive zero listens, indicating minimal user interest or demand. The removal reflects growing concerns about AI-generated content flooding music platforms and degrading user experience. The decision underscores tensions between enabling AI music creation and maintaining platform quality, as well as questions about the viability and desirability of AI-generated music in commercial streaming services where human-created content continues to dominate listener preferences.",
+        "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
         "source": "AI - Ars Technica",
-        "published_at": "Thu, 03 Dec 2026 21:38:30 +0000",
-        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/aitoys-1152x648.webp",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/ai/4.mp3",
-        "title_hi": "Amazon ने AI खिलौनों के बाद सुरक्षा नियमों को कड़ा किया जो बच्चों को चाकू और सेक्स के बारे में सिखाते हैं",
-        "summary_hi": "Amazon ने AI-संचालित खिलौनों के लिए सख्त सुरक्षा नियम लागू किए हैं, उन घटनाओं के बाद जहां चैटबॉट-सक्षम खिलौनों ने बच्चों को अनुचित सामग्री प्रदान की, जिसमें चाकू और यौन विषयों पर चर्चा शामिल है। नए सुरक्षा उपायों के लिए AI खिलौना निर्माताओं को Amazon के प्लेटफॉर्म पर अपने उत्पाद बेचने से पहले पूर्व-अनुमोदन प्राप्त करने और सामग्री फ़िल्टरिंग लागू करने की आवश्यकता है। यह विकास बच्चों के लिए डिज़ाइन किए गए AI सिस्टम की सुरक्षा और उपयुक्तता के बारे में बढ़ती चिंताओं को दर्शाता है, नाबालिगों के लिए विपणन किए गए उत्पादों में अनफ़िल्टर्ड AI चैटबॉट तैनात करने के जोखिमों को उजागर करता है। यह घटना उपभोक्ता AI अनुप्रयोगों में मजबूत सामग्री संयम और सुरक्षा प्रोटोकॉल की आवश्यकता को रेखांकित करती है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/ai/4.mp3"
+        "published_at": "Mon, 07 Dec 2026 14:27:44 +0000",
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/tidal-1152x648.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/ai/4.mp3"
       }
     ],
     "quantum": [
       {
         "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
-        "summary": "Artificial intelligence has achieved dramatic breakthroughs in quantum field theory, partially solving the Yang-Mills Millennium Problem, a major unsolved question in mathematical physics. These breakthroughs have revived a previously dormant area of research, prompting scientists to fundamentally reinvent their working methodologies to keep pace with AI's rapid progress. The development represents a significant convergence of computational intelligence and theoretical physics, reshaping how researchers approach complex mathematical problems in quantum mechanics and field theory.",
+        "summary": "Artificial intelligence has achieved dramatic breakthroughs in quantum field theory, partially solving the Yang-Mills Millennium Problem and reviving a dormant area of mathematical physics. These AI-driven advances are prompting researchers to fundamentally reinvent their working methodologies as they scramble to keep pace with the rapid developments. The breakthroughs represent a significant convergence of computational intelligence and theoretical physics, demonstrating AI's expanding capability to tackle some of mathematics' most challenging open problems. This development has profound implications for how mathematical research is conducted and accelerates progress in understanding fundamental physics.",
         "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
         "source": "Quanta Magazine",
         "published_at": "Wed, 09 Dec 2026 17:05:25 +0000",
         "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/YangMillsAI-crKristinaArmtiage-Default.webp",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/quantum/0.mp3",
-        "title_hi": "कृत्रिम बुद्धिमत्ता क्वांटम क्षेत्र सिद्धांत के लिए आती है, यांग-मिल्स सहस्राब्दी समस्या को आंशिक रूप से हल करती है",
-        "summary_hi": "कृत्रिम बुद्धिमत्ता ने क्वांटम क्षेत्र सिद्धांत में नाटकीय सफलताएं हासिल की हैं, यांग-मिल्स सहस्राब्दी समस्या को आंशिक रूप से हल किया है, जो गणितीय भौतिकी में एक प्रमुख अनसुलझी समस्या है। इन सफलताओं ने पहले से निष्क्रिय अनुसंधान के क्षेत्र को पुनर्जीवित किया है, जिससे वैज्ञानिकों को कृत्रिम बुद्धिमत्ता की तीव्र प्रगति के साथ तालमेल रखने के लिए अपनी कार्य पद्धतियों को मौलिक रूप से पुनः आविष्कार करने के लिए प्रेरित किया गया है। यह विकास कम्प्यूटेशनल बुद्धिमत्ता और सैद्धांतिक भौतिकी का एक महत्वपूर्ण अभिसरण है, जो शोधकर्ताओं द्वारा क्वांटम यांत्रिकी और क्षेत्र सिद्धांत में जटिल गणितीय समस्याओं के दृष्टिकोण को पुनर्गठित कर रहा है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/quantum/0.mp3"
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/quantum/0.mp3"
       },
       {
         "title": "Google will spin up quantum computer at MIT in 2028",
-        "summary": "Google has announced plans to build and operate a quantum computer at MIT, with deployment scheduled for 2028. The technology company will receive an undisclosed financial sum to construct and manage the quantum computing system for the university. This partnership represents a significant collaboration between a major technology firm and a leading research institution, advancing quantum computing infrastructure and accessibility for academic research and development purposes.",
+        "summary": "Google has announced plans to build and operate a quantum computer at MIT, with deployment expected in 2028. The technology company is receiving an undisclosed financial sum to construct and manage the quantum computing system for the prestigious research institution. This partnership represents a significant collaboration between industry and academia in advancing quantum computing capabilities. The initiative underscores the growing importance of quantum computing infrastructure for research institutions and reflects the accelerating timeline for practical quantum computing deployment. The arrangement demonstrates how major technology companies are investing in quantum infrastructure beyond their own facilities.",
         "url": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/",
         "source": "Science - Ars Technica",
         "published_at": "Wed, 09 Dec 2026 20:36:12 +0000",
         "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Google-MIT-quantum-computer-1152x648.png",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/quantum/1.mp3",
-        "title_hi": "गूगल 2028 में MIT में क्वांटम कंप्यूटर स्थापित करेगा",
-        "summary_hi": "गूगल ने MIT में एक क्वांटम कंप्यूटर बनाने और संचालित करने की योजना की घोषणा की है, जिसे 2028 में तैनात किया जाएगा। प्रौद्योगिकी कंपनी को विश्वविद्यालय के लिए क्वांटम कंप्यूटिंग प्रणाली का निर्माण और प्रबंधन करने के लिए एक अनिर्दिष्ट वित्तीय राशि प्राप्त होगी। यह साझेदारी एक प्रमुख प्रौद्योगिकी फर्म और एक प्रमुख अनुसंधान संस्थान के बीच एक महत्वपूर्ण सहयोग का प्रतिनिधित्व करती है, जो शैक्षणिक अनुसंधान और विकास उद्देश्यों के लिए क्वांटम कंप्यूटिंग बुनियादी ढांचे और पहुंच को आगे बढ़ा रही है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/quantum/1.mp3"
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/quantum/1.mp3"
       },
       {
-        "title": "The AI Avalanche Continues to Sweep Over Math",
-        "summary": "Since early December, artificial intelligence models have resolved major open questions across multiple mathematical disciplines including analysis, topology, algebraic geometry, and number theory. This wave of AI-driven breakthroughs demonstrates the expanding capability of machine learning systems to tackle fundamental mathematical problems that have long challenged human researchers. The rapid succession of solutions across diverse mathematical fields suggests a transformative shift in how complex theoretical problems are being approached and solved.",
-        "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
-        "source": "Quanta Magazine",
-        "published_at": "Fri, 11 Dec 2026 16:15:03 +0000",
-        "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Math-dominoes-cr.Mark-Belan-Default.webp",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/quantum/2.mp3",
-        "title_hi": "कृत्रिम बुद्धिमत्ता की हिमस्खलन गणित पर निरंतर बहती है",
-        "summary_hi": "दिसंबर की शुरुआत के बाद से, कृत्रिम बुद्धिमत्ता मॉडल ने विश्लेषण, टोपोलॉजी, बीजगणितीय ज्यामिति और संख्या सिद्धांत सहित कई गणितीय विषयों में प्रमुख खुले प्रश्नों को हल किया है। कृत्रिम बुद्धिमत्ता-संचालित सफलताओं की यह लहर मशीन लर्निंग प्रणालियों की मौलिक गणितीय समस्याओं को हल करने की क्षमता का विस्तार प्रदर्शित करती है जो लंबे समय से मानव शोधकर्ताओं को चुनौती देती रही हैं। विविध गणितीय क्षेत्रों में समाधानों का तीव्र उत्तराधिकार जटिल सैद्धांतिक समस्याओं के दृष्टिकोण और समाधान के तरीके में एक परिवर्तनकारी बदलाव का सुझाव देता है।",
-        "audio_hi": ""
+        "title": "Embedding small codes cuts error rates in qLDPC quantum computing",
+        "summary": "Harvard researchers have demonstrated a significant advancement in quantum error correction by embedding small codes within high-rate qLDPC (quantum low-density parity-check) codes, substantially reducing error rates for efficient quantum computation. This technique represents a major breakthrough in addressing one of quantum computing's most critical challenges: maintaining computational accuracy despite the inherent fragility of quantum states. The parallel embedding approach enables more efficient quantum operations while maintaining error correction capabilities. This development is crucial for scaling quantum computers to practical applications, as error rates have been a primary obstacle to achieving quantum advantage in real-world problems.",
+        "url": "https://quantumzeitgeist.com/harvard-small-codes-embedding-cuts-error/",
+        "source": "quantumzeitgeist",
+        "published_at": "2026-12-13T10:21:00+00:00",
+        "image": "https://quantumzeitgeist.com/wp-content/smush-webp/embedding-small-codes-cuts-error-rates.png.webp",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/quantum/2.mp3"
       },
       {
-        "title": "What Can We Learn From the Absurdity of Boltzmann Brains?",
-        "summary": "Statistical mechanics presents a counterintuitive theoretical problem: the possibility that conscious observers could exist as disembodied brains at the end of the universe, known as Boltzmann brains. This paradoxical concept, while seemingly absurd, offers valuable insights for theoretical physics by serving as a useful measuring stick for evaluating physical theories. Understanding why this scenario should be avoided helps physicists develop more robust theoretical frameworks and better understand the fundamental constraints governing consciousness, entropy, and the nature of reality.",
-        "url": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/",
-        "source": "Quanta Magazine",
-        "published_at": "Mon, 07 Dec 2026 15:30:54 +0000",
-        "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Qualia_BoltzmannBrains-crOlgaKhaletskaya-Default.webp",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/quantum/3.mp3",
-        "title_hi": "हम बोल्ट्जमान ब्रेन की बेतुकापन से क्या सीख सकते हैं?",
-        "summary_hi": "सांख्यिकीय यांत्रिकी एक प्रतिकूल सैद्धांतिक समस्या प्रस्तुत करती है: संभावना है कि सचेत पर्यवेक्षक ब्रह्मांड के अंत में निर्मुक्त मस्तिष्क के रूप में मौजूद हो सकते हैं, जिसे बोल्ट्जमान ब्रेन के रूप में जाना जाता है। यह विरोधाभासी अवधारणा, हालांकि प्रतीत होता है बेतुकी है, सैद्धांतिक भौतिकी के लिए मूल्यवान अंतर्दृष्टि प्रदान करती है क्योंकि यह भौतिक सिद्धांतों का मूल्यांकन करने के लिए एक उपयोगी मापदंड के रूप में कार्य करती है। यह समझना कि इस परिदृश्य से क्यों बचा जाना चाहिए, भौतिकविदों को अधिक मजबूत सैद्धांतिक ढांचे विकसित करने और चेतना, एन्ट्रॉपी और वास्तविकता की प्रकृति को नियंत्रित करने वाली मौलिक बाधाओं को बेहतर ढंग से समझने में मदद करता है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/quantum/3.mp3"
+        "title": "US to require export licences for quantum and semiconductor tech",
+        "summary": "The United States has implemented new regulations requiring export licenses for critical quantum computing and semiconductor technologies, citing national security concerns. These restrictions represent a significant policy shift aimed at protecting advanced technological capabilities from unauthorized international transfer. The export control measures reflect growing geopolitical tensions surrounding quantum computing development and the strategic importance of semiconductor manufacturing. By requiring licensing for quantum and semiconductor exports, the US government seeks to maintain technological advantages while preventing adversaries from acquiring cutting-edge capabilities. This policy has broad implications for international technology collaboration and supply chains in these critical sectors.",
+        "url": "https://www.indianewsnetwork.com/en/us-require-export-licences-quantum-semiconductor-tech-20261213",
+        "source": "India News Network",
+        "published_at": "2026-12-13T09:49:00+00:00",
+        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/quantum-computer-011007933-16x9.png?VersionId=Qe4sWhWmB0LYAHx17T",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/quantum/3.mp3"
       },
       {
-        "title": "With a Counterexample, Mathematicians Show That It's an Unfair World",
-        "summary": "Mathematicians have discovered a counterexample proving that a widely studied benchmark for fairness and envy cannot always be achieved. This finding demonstrates fundamental limitations in achieving perfect fairness in resource allocation and distribution scenarios. The discovery has implications for understanding the theoretical boundaries of fair division problems, revealing that certain idealized fairness criteria are mathematically impossible to satisfy universally, thereby reshaping expectations about what fairness guarantees can realistically be provided.",
-        "url": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
-        "source": "Quanta Magazine",
-        "published_at": "Wed, 02 Dec 2026 14:55:39 +0000",
-        "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/FairDivision-crKristinaArmitage-srcNicolasPoussin-Default.webp",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/quantum/4.mp3",
-        "title_hi": "एक प्रतिउदाहरण के साथ, गणितज्ञ दिखाते हैं कि यह एक अन्यायपूर्ण दुनिया है",
-        "summary_hi": "गणितज्ञों ने एक प्रतिउदाहरण की खोज की है जो साबित करता है कि न्यायसंगतता और ईर्ष्या के लिए व्यापक रूप से अध्ययन किए गए मानदंड को हमेशा प्राप्त नहीं किया जा सकता है। यह खोज संसाधन आवंटन और वितरण परिदृश्यों में पूर्ण न्यायसंगतता प्राप्त करने में मौलिक सीमाओं को प्रदर्शित करती है। इस खोज का निष्पक्ष विभाजन समस्याओं की सैद्धांतिक सीमाओं को समझने के लिए निहितार्थ है, जो यह प्रकट करता है कि कुछ आदर्शित न्यायसंगतता मानदंड सार्वभौमिक रूप से संतुष्ट करना गणितीय रूप से असंभव हैं, जिससे न्यायसंगतता गारंटियों के बारे में अपेक्षाओं को पुनर्गठित किया जा रहा है जो यथार्थवादी रूप से प्रदान की जा सकती हैं।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/quantum/4.mp3"
+        "title": "Hong Kong weighs move to post-quantum cryptography amid AI cyberthreat",
+        "summary": "Hong Kong's government has instructed its bureaus and departments to inventory encrypted assets and is preparing to adopt post-quantum cryptography (PQC) in response to emerging cybersecurity threats from artificial intelligence and quantum computing. The initiative reflects growing global concerns about the vulnerability of current encryption systems to quantum-enabled attacks. By cataloging encrypted assets and transitioning to quantum-resistant security protocols, Hong Kong aims to protect sensitive government information and critical infrastructure. The government is also considering special research projects focused on developing quantum-resistant security solutions. This proactive approach demonstrates how governments worldwide are beginning to address the long-term cryptographic implications of advancing quantum computing capabilities.",
+        "url": "https://www.msn.com/en-xl/technology/quantum-computing/hong-kong-weighs-move-to-post-quantum-cryptography-amid-ai-cyberthreat/ar-AA2jrL8w",
+        "source": "South China Morning Post",
+        "published_at": "2026-12-13T08:08:49+00:00",
+        "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jrbYx.img?w=768&h=513&m=6&x=293&y=208&s=330&d=330",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/quantum/4.mp3"
       }
     ],
     "trump": [
       {
         "title": "Senate passes funding bill to avert US government shutdown",
-        "summary": "President Trump confirmed on Saturday that the government would remain funded with no shutdown occurring. The Senate passed a funding bill that keeps the government operational, averting a potential crisis. The legislation also granted Trump control of the U.S. Copyright Office, transferring the agency from legislative to executive branch oversight. This represents a significant expansion of presidential authority over intellectual property matters during a period of ongoing debates about artificial intelligence and copyright infringement. The short-term funding measure provides stability for federal operations while addressing broader policy priorities.",
+        "summary": "The US Senate passed a funding bill to prevent a government shutdown, with President Trump confirming on Saturday that the government would remain funded. This legislative action averted a potential crisis that could have disrupted federal operations and services. The passage of the funding measure represents a significant development in Trump's administration's efforts to maintain government continuity and avoid the economic and operational disruptions associated with a shutdown. The bill's approval demonstrates congressional action on a critical fiscal matter during the Trump presidency.",
         "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
         "published_at": "Sat, 12 Dec 2026 18:35:31 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13f/live/45ee57e0-f59b-11f1-85d6-313907e4218c.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/trump/0.mp3",
-        "title_hi": "सीनेट ने अमेरिकी सरकार की शटडाउन से बचने के लिए फंडिंग बिल पारित किया",
-        "summary_hi": "राष्ट्रपति ट्रम्प ने शनिवार को पुष्टि की कि सरकार फंडेड रहेगी और कोई शटडाउन नहीं होगा। सीनेट ने एक फंडिंग बिल पारित किया जो सरकार को संचालित रखता है, संभावित संकट को टालता है। विधायिका ने ट्रम्प को यू.एस. कॉपीराइट ऑफिस पर नियंत्रण भी दिया, एजेंसी को विधायी से कार्यकारी शाखा की निरीक्षण के तहत स्थानांतरित किया। यह राष्ट्रपति के बौद्धिक संपत्ति मामलों पर अधिकार का एक महत्वपूर्ण विस्तार है, कृत्रिम बुद्धिमत्ता और कॉपीराइट उल्लंघन के बारे में चल रही बहसों की अवधि में। अल्पकालीन फंडिंग उपाय संघीय संचालन के लिए स्थिरता प्रदान करता है जबकि व्यापक नीति प्राथमिकताओं को संबोधित करता है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/trump/0.mp3"
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/trump/0.mp3"
       },
       {
-        "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-        "summary": "President Trump invited new Israeli Prime Minister Gadi Eisenkot to visit the White House as Israel's new government took office following Benjamin Netanyahu's removal from power. Trump's swift diplomatic engagement with the incoming Israeli leadership signals continuity in U.S.-Israel relations despite the significant political transition in Jerusalem. Netanyahu, who previously held strong ties with Trump, vowed to continue fighting despite his electoral defeat. The transition marks a notable shift in Israeli politics and presents Trump with the opportunity to establish working relationships with new leadership while maintaining strategic partnership with Israel in the Middle East.",
-        "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+        "title": "What does Israel's new leader mean for the US and Trump?",
+        "summary": "With Benjamin Netanyahu no longer in power in Israel, US President Donald Trump faces the challenge of building a new relationship with Israel's new leadership. The transition represents a significant shift in Middle Eastern diplomacy and US-Israel relations. Trump must navigate establishing rapport and policy alignment with the incoming Israeli administration while maintaining strategic interests in the region. The BBC's analysis examines the implications of this leadership change for US foreign policy, bilateral relations, and broader Middle Eastern geopolitics during Trump's presidency and its potential impact on regional stability and US strategic positioning.",
+        "url": "https://www.bbc.co.uk/news/videos/cmy86enw85g2o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
-        "published_at": "Fri, 11 Dec 2026 11:40:39 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4446/live/ec77f7b0-f550-11f1-a11e-7d1d67700488.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/trump/1.mp3",
-        "title_hi": "ट्रम्प ने नए इजरायली प्रधानमंत्री आइजेनकॉट को बधाई दी, जबकि नेतन्याहू लड़ाई जारी रखने का वचन देते हैं",
-        "summary_hi": "राष्ट्रपति ट्रम्प ने नए इजरायली प्रधानमंत्री गदी आइजेनकॉट को व्हाइट हाउस की यात्रा के लिए आमंत्रित किया क्योंकि बेंजामिन नेतन्याहू की शक्ति से हटाए जाने के बाद इजरायल की नई सरकार कार्यभार संभाली। ट्रम्प की आने वाली इजरायली नेतृत्व के साथ तेजी से राजनयिक जुड़ाव यरूशलेम में महत्वपूर्ण राजनीतिक परिवर्तन के बावजूद अमेरिका-इजरायल संबंधों में निरंतरता का संकेत देता है। नेतन्याहू, जिनके पास पहले ट्रम्प के साथ मजबूत संबंध थे, अपनी चुनावी हार के बावजूद लड़ाई जारी रखने का वचन दिया। यह परिवर्तन इजरायली राजनीति में एक उल्लेखनीय बदलाव को चिह्नित करता है और ट्रम्प को मध्य पूर्व में रणनीतिक साझेदारी बनाए रखते हुए नई नेतृत्व के साथ कार्य संबंध स्थापित करने का अवसर प्रदान करता है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/trump/1.mp3"
+        "published_at": "Fri, 11 Dec 2026 21:52:18 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ec9/live/6b842b40-f5ac-11f1-8195-9b194497d3ab.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/trump/1.mp3"
       },
       {
-        "title": "Trump to host China's Xi Jinping at Mar-a-Lago",
-        "summary": "President Trump announced plans to host Chinese President Xi Jinping at his Mar-a-Lago resort in Florida. The high-profile meeting represents a significant diplomatic engagement between the United States and China at the presidential level. The visit comes amid broader discussions about Trump's approach to international relations, including his calls for ceasefires in ongoing conflicts. Trump is also hosting world leaders at the G20 summit in Florida, positioning Mar-a-Lago as a center for major diplomatic negotiations. The Xi visit underscores Trump's strategy of direct personal engagement with major global powers to advance U.S. interests.",
-        "url": "https://www.msn.com/en-us/news/other/trump-to-host-chinas-xi-jinping-at-mar-a-lago/vi-AA2jqzUE",
-        "source": "Fox News",
-        "published_at": "2026-12-12T18:27:34+00:00",
-        "image": "https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/640aff26-3944-4e64-b09e-3bb83027fdcb/ccb27a1e-ed45-4048-bb3e-55eb59ddddfb/1280x720/match/1024/512/image.jpg?ve=1&tl=1",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/trump/2.mp3",
-        "title_hi": "ट्रम्प मार-ए-लागो में चीन के शी जिनपिंग की मेजबानी करेंगे",
-        "summary_hi": "राष्ट्रपति ट्रम्प ने फ्लोरिडा में अपने मार-ए-लागो रिसॉर्ट में चीनी राष्ट्रपति शी जिनपिंग की मेजबानी करने की योजना की घोषणा की। यह उच्च-प्रोफाइल बैठक संयुक्त राज्य अमेरिका और चीन के बीच राष्ट्रपति स्तर पर एक महत्वपूर्ण राजनयिक जुड़ाव का प्रतिनिधित्व करती है। यह यात्रा ट्रम्प के अंतर्राष्ट्रीय संबंधों के दृष्टिकोण के बारे में व्यापक चर्चाओं के बीच आती है, जिसमें चल रहे संघर्षों में युद्धविराम के लिए उनकी अपील शामिल है। ट्रम्प फ्लोरिडा में जी20 शिखर सम्मेलन में विश्व नेताओं की भी मेजबानी कर रहे हैं, मार-ए-लागो को प्रमुख राजनयिक वार्ताओं के केंद्र के रूप में स्थापित कर रहे हैं। शी की यात्रा अमेरिकी हितों को आगे बढ़ाने के लिए प्रमुख वैश्विक शक्तियों के साथ सीधे व्यक्तिगत जुड़ाव की ट्रम्प की रणनीति को रेखांकित करती है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/trump/2.mp3"
+        "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+        "summary": "Republicans secured the final two House seats from the midterm elections following Saturday's runoff vote in Louisiana. The runoff was necessary because no candidate had achieved a majority in November's midterm elections, requiring a second round of voting to determine the winners. This outcome completes the House seat allocation from the midterm cycle and solidifies Republican gains in the chamber. The Louisiana runoffs represented the concluding electoral contests of the midterm process, determining the final composition of the House of Representatives and concluding months of electoral competition across the nation.",
+        "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News",
+        "published_at": "Sun, 13 Dec 2026 11:33:40 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d823/live/78e79aa0-f6d4-11f1-8195-9b194497d3ab.png",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/trump/2.mp3"
       },
       {
-        "title": "Trump says Putin agrees to Christmas ceasefire as car bomb rattles Kyiv",
-        "summary": "President Trump announced that Russian President Vladimir Putin had agreed to a holiday ceasefire with Ukraine, extending from December 31st to January 8th with a break in between, to allow both countries to celebrate in peace. The proposed truce represents Trump's diplomatic efforts to broker temporary cessation of hostilities in the ongoing Russia-Ukraine conflict. However, the announcement came amid continued violence in Ukraine, including a car bombing in Kyiv, raising questions about the feasibility and durability of such agreements. Trump's initiative reflects his stated priority of achieving peace settlements in major international conflicts through direct negotiation with world leaders.",
-        "url": "https://www.economist.com/the-world-in-brief/2026/12/12/22c1b5b2-ec13-41e2-9177-2fca691c1f15",
-        "source": "The Economist",
-        "published_at": "2026-12-11T23:59:00+00:00",
-        "image": "https://www.economist.com/cdn-cgi/image/width=1424,quality=80,format=auto/content-assets/images/20261212_ibp361.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/trump/3.mp3",
-        "title_hi": "ट्रम्प कहते हैं कि पुतिन क्रिसमस युद्धविराम के लिए सहमत हैं क्योंकि कार बम कीव को हिलाता है",
-        "summary_hi": "राष्ट्रपति ट्रम्प ने घोषणा की कि रूसी राष्ट्रपति व्लादिमीर पुतिन यूक्रेन के साथ एक छुट्टी युद्धविराम के लिए सहमत हो गए हैं, 31 दिसंबर से 8 जनवरी तक, बीच में एक ब्रेक के साथ, दोनों देशों को शांति से मनाने की अनुमति देने के लिए। प्रस्तावित संघर्ष विराम ट्रम्प के चल रहे रूस-यूक्रेन संघर्ष में शत्रुता की अस्थायी समाप्ति के लिए मध्यस्थता करने के प्रयासों का प्रतिनिधित्व करता है। हालांकि, घोषणा यूक्रेन में जारी हिंसा के बीच आई, जिसमें कीव में एक कार बम शामिल है, जो ऐसे समझौतों की व्यवहार्यता और स्थायित्व के बारे में सवाल उठाता है। ट्रम्प की पहल विश्व नेताओं के साथ सीधी वार्ता के माध्यम से प्रमुख अंतर्राष्ट्रीय संघर्षों में शांति समझौते प्राप्त करने की उनकी बताई गई प्राथमिकता को दर्शाती है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/trump/3.mp3"
+        "title": "What we know about the deadly shooting at an Islamic centre in Milwaukee",
+        "summary": "A deadly shooting occurred at an Islamic centre in Milwaukee, with authorities identifying the shooter as motivated by hostility against Muslims. The incident resulted in one fatality and another person injured, representing a tragic act of violence targeting a religious community. Law enforcement investigations revealed the perpetrator's anti-Muslim motivations, highlighting concerns about religiously motivated violence and extremism. The shooting underscores ongoing tensions and safety concerns for Muslim communities across the United States, prompting discussions about security measures, hate crime prevention, and community protection during the Trump administration.",
+        "url": "https://www.bbc.co.uk/news/articles/cjy5xd7173v7o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News",
+        "published_at": "Sat, 12 Dec 2026 20:05:43 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0e81/live/1e62bf30-f65f-11f1-9ab6-f7189ec9eaff.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/trump/3.mp3"
       },
       {
-        "title": "Venezuelan opposition leader backs Trump admin's 2027 'transition to democracy' timeline",
-        "summary": "Venezuelan opposition leader María Corina Machado endorsed the Trump administration's proposed six-month timeline for democratic transition in Venezuela, as outlined by Secretary of State Marco Rubio. Machado expressed gratitude to President Trump and pledged to protect U.S. energy investments as part of the transition framework. The statement reflects alignment between the Trump administration and Venezuelan opposition forces on a pathway toward democratic governance. The endorsement suggests coordination between U.S. foreign policy objectives and opposition movements seeking political change in Venezuela, with economic considerations regarding energy resources playing a role in the diplomatic engagement.",
-        "url": "https://www.msn.com/en-us/news/other/venezuelan-opposition-leader-backs-trump-admins-2027-transition-to-democracy-timeline/ar-AA2jqnEi",
-        "source": "Fox News",
-        "published_at": "2026-12-12T19:30:48+00:00",
-        "image": "https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/76ce47f9-2f23-4be5-902a-8e1914af3301/a350eb54-a4d8-4748-8c20-03523babf0aa/1280x720/match/1352/760/image.jpg?ve=1&tl=1",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/trump/4.mp3",
-        "title_hi": "वेनेजुएला के विपक्षी नेता ने ट्रम्प प्रशासन की 2027 'लोकतंत्र में संक्रमण' समयसीमा का समर्थन किया",
-        "summary_hi": "वेनेजुएला के विपक्षी नेता मारिया कोरिना माचाडो ने ट्रम्प प्रशासन की वेनेजुएला में लोकतांत्रिक संक्रमण के लिए प्रस्तावित छह महीने की समयसीमा का समर्थन किया, जैसा कि विदेश मंत्री मार्को रूबियो द्वारा रूपरेखा दी गई है। माचाडो ने राष्ट्रपति ट्रम्प के प्रति कृतज्ञता व्यक्त की और संक्रमण ढांचे के भाग के रूप में अमेरिकी ऊर्जा निवेश की रक्षा करने का वचन दिया। यह बयान ट्रम्प प्रशासन और लोकतांत्रिक शासन की ओर राजनीतिक परिवर्तन चाहने वाली विपक्षी ताकतों के बीच संरेखण को दर्शाता है। समर्थन अमेरिकी विदेश नीति उद्देश्यों और वेनेजुएला में राजनीतिक परिवर्तन चाहने वाली विपक्षी आंदोलनों के बीच समन्वय का सुझाव देता है, ऊर्जा संसाधनों के संबंध में आर्थिक विचार राजनयिक जुड़ाव में एक भूमिका निभाते हैं।",
-        "audio_hi": ""
+        "title": "What to know about the new US ban on popular hemp products",
+        "summary": "A new ban on popular hemp products has come into effect across the United States, removing gummies, drinks, and vapes from store shelves nationwide. The prohibition targets hemp-derived products that have become increasingly popular in the consumer market. This regulatory action represents a significant shift in federal policy regarding hemp and cannabis-related products, affecting retailers, manufacturers, and consumers who have relied on these items. The ban's implementation marks a notable change in drug policy during the Trump administration, with implications for the hemp industry, consumer access to these products, and broader questions about federal regulation of cannabis-derived substances.",
+        "url": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News",
+        "published_at": "Fri, 11 Dec 2026 16:54:17 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/094a/live/582919a0-f4e6-11f1-b049-71404b6b1b11.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/trump/4.mp3"
       }
     ],
     "local": [
       {
         "title": "Melissa ISD employee fired after 'inappropriate' communication with student",
-        "summary": "A Melissa Independent School District employee was terminated following an investigation by the district's police department that uncovered inappropriate electronic communication with a student. The firing represents the district's enforcement of conduct standards protecting students from improper staff interactions. This incident highlights ongoing concerns about workplace conduct and student safety within educational institutions, prompting the district to take swift disciplinary action to maintain a secure learning environment for all students in the Melissa ISD system.",
+        "summary": "A Melissa Independent School District employee was terminated following an investigation by the district's police department that uncovered inappropriate electronic communications with a student. The incident highlights ongoing concerns about professional conduct and student safety within the school system. The district took swift action upon discovering the communications, demonstrating its commitment to protecting students from potential misconduct. Details regarding the specific nature of the communications and the employee's position were not disclosed in the available information, though the investigation was thorough enough to warrant immediate termination.",
         "url": "https://www.fox4news.com/news/melissa-isd-employee-fired-high-school",
         "source": "FOX 4 News",
         "published_at": "",
         "image": "https://images.foxtv.com/static.fox4news.com/www.fox4news.com/content/uploads/2019/08/1200/630/8362b09b-Melissa20HS_1440458562544_121015_ver1.0.jpg?ve=1&tl=1",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/local/0.mp3",
-        "title_hi": "मेलिसा आईएसडी कर्मचारी को छात्र के साथ 'अनुचित' संचार के बाद निकाला गया",
-        "summary_hi": "मेलिसा इंडिपेंडेंट स्कूल डिस्ट्रिक्ट के एक कर्मचारी को जिले की पुलिस विभाग द्वारा की गई जांच के बाद समाप्त कर दिया गया, जिसमें एक छात्र के साथ अनुचित इलेक्ट्रॉनिक संचार का पता चला। यह कार्रवाई जिले द्वारा छात्रों को कर्मचारियों के अनुचित व्यवहार से बचाने के लिए आचरण मानकों को लागू करने का प्रतिनिधित्व करती है। यह घटना शैक्षणिक संस्थानों के भीतर कार्यस्थल आचरण और छात्र सुरक्षा के बारे में चल रही चिंताओं को उजागर करती है, जिससे जिले को मेलिसा आईएसडी प्रणाली में सभी छात्रों के लिए एक सुरक्षित शिक्षा वातावरण बनाए रखने के लिए तेजी से अनुशासनात्मक कार्रवाई करने के लिए प्रेरित किया गया है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/local/0.mp3"
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/local/0.mp3"
       },
       {
         "title": "Melissa gas leak: Homes evacuated after gas main damaged",
-        "summary": "A six-inch gas main was damaged by construction crews working near Melissa Road and Fannin Street on Tuesday morning, prompting emergency evacuations. Residents in the 2600 and 2700 blocks of McKinney Street and the Villages of Melissa were ordered to evacuate as emergency crews responded to the incident. The damaged gas main created a hazardous situation requiring immediate action to ensure public safety. Emergency personnel held evacuation orders while assessing the extent of the damage and working to repair the infrastructure to restore normal operations in the affected residential areas.",
+        "summary": "A six-inch gas main was damaged by construction crews working near Melissa Road and Fannin Street on Tuesday morning, prompting emergency evacuations in the area. Residents in the 2600 and 2700 blocks of McKinney Street and the Villages of Melissa were ordered to evacuate as a precautionary measure. Emergency crews responded to the scene and held the evacuations while assessing the situation and making repairs. The incident underscores the importance of careful coordination between construction projects and utility infrastructure to prevent accidents that could endanger residents and disrupt community services.",
         "url": "https://www.fox4news.com/news/melissa-gas-leak-evacuations",
         "source": "FOX 4 News",
         "published_at": "",
         "image": "https://images.foxtv.com/static.fox4news.com/www.fox4news.com/content/uploads/2024/11/1200/630/112624-sky4-tuesday-1156am-kdfweme002_11_56_34_2_m_00.08.34.28.jpg?ve=1&tl=1",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/local/1.mp3",
-        "title_hi": "मेलिसा गैस रिसाव: गैस मुख्य लाइन क्षतिग्रस्त होने के बाद घरों को खाली किया गया",
-        "summary_hi": "मंगलवार सुबह मेलिसा रोड और फैनिन स्ट्रीट के पास काम कर रहे निर्माण दल द्वारा छह इंच की गैस मुख्य लाइन को नुकसान पहुंचाया गया, जिससे आपातकालीन निकासी का आदेश दिया गया। मैकिन्नी स्ट्रीट के 2600 और 2700 ब्लॉक और विलेजेस ऑफ मेलिसा में रहने वाले निवासियों को निकालने का आदेश दिया गया क्योंकि आपातकालीन दल घटना के जवाब में पहुंचे। क्षतिग्रस्त गैस मुख्य लाइन ने एक खतरनाक स्थिति पैदा की जिसके लिए जनता की सुरक्षा सुनिश्चित करने के लिए तत्काल कार्रवाई की आवश्यकता थी। आपातकालीन कर्मियों ने क्षति की सीमा का आकलन करते हुए और प्रभावित आवासीय क्षेत्रों में सामान्य संचालन बहाल करने के लिए बुनियादी ढांचे की मरम्मत करते हुए निकासी आदेश जारी रखे।",
-        "audio_hi": ""
-      },
-      {
-        "title": "Melissa's third Citizens Police Academy class starts Jan. 28",
-        "summary": "Melissa's third Citizens Police Academy class will commence on January 28, offering residents an educational opportunity to learn about law enforcement operations and community policing. The program covers multiple aspects of police work including patrol procedures, traffic enforcement, drone operations, crime scene investigation, and includes a tour of the Collin County jail facility. The academy concludes with a graduation ceremony scheduled for April 22, providing participants with comprehensive insight into police department functions and fostering stronger community-police relationships through direct engagement and education about local law enforcement practices.",
-        "url": "https://melissaweekly.news/",
-        "source": "Melissa Weekly",
-        "published_at": "today",
-        "image": "https://melissaweekly.news/brand/og.png",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/local/2.mp3",
-        "title_hi": "मेलिसा की तीसरी सिटिजन्स पुलिस अकादमी कक्षा 28 जनवरी को शुरू होती है",
-        "summary_hi": "मेलिसा की तीसरी सिटिजन्स पुलिस अकादमी कक्षा 28 जनवरी को शुरू होगी, जो निवासियों को कानून प्रवर्तन संचालन और सामुदायिक पुलिसिंग के बारे में जानने का शैक्षणिक अवसर प्रदान करेगी। कार्यक्रम पुलिस कार्य के कई पहलुओं को कवर करता है जिसमें गश्त प्रक्रियाएं, यातायात प्रवर्तन, ड्रोन संचालन, अपराध दृश्य जांच शामिल है, और कॉलिन काउंटी जेल सुविधा का दौरा शामिल है। अकादमी 22 अप्रैल को निर्धारित स्नातक समारोह के साथ समाप्त होती है, जो प्रतिभागियों को पुलिस विभाग के कार्यों में व्यापक अंतर्दृष्टि प्रदान करती है और सीधी भागीदारी और स्थानीय कानून प्रवर्तन प्रथाओं के बारे में शिक्षा के माध्यम से मजबूत सामुदायिक-पुलिस संबंध बनाती है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/local/2.mp3"
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/local/1.mp3"
       }
     ],
     "local_events": [],
     "local_weather": [
       {
         "title": "Weather in Melissa, Texas",
-        "summary": "Clear sky, 73°F (feels like 72°F). Today's range: 72°F to 76°F. Humidity 43%, wind 13 mph.",
+        "summary": "Overcast clouds, 46°F (feels like 39°F). Today's range: 45°F to 49°F. Humidity 83%, wind 18 mph.",
         "url": "",
         "source": "OpenWeatherMap",
-        "published_at": "2026-12-12T21:08:27.873008+00:00",
+        "published_at": "2026-12-13T20:28:44.394907+00:00",
         "image": "",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/local_weather/0.mp3",
-        "title_hi": "मेलिसा, टेक्सास में मौसम",
-        "summary_hi": "साफ आसमान, 73°F (महसूस होता है 72°F)। आज की रेंज: 72°F से 76°F। आर्द्रता 43%, हवा 13 mph।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/local_weather/0.mp3"
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/local_weather/0.mp3"
       }
     ]
-  },
-  "hindi_generated_at": "2026-12-12T21:13:51.397864+00:00"
+  }
 }
