@@ -1,773 +1,546 @@
 {
-  "generated_at": "2026-12-16T16:25:26.242029+00:00",
+  "generated_at": "2026-12-17T12:01:09.435907+00:00",
   "categories": {
     "world": [
       {
-        "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-        "summary": "The two-day G20 summit concluded with Ukraine dominating discussions, though little progress was achieved on AI regulation. President Trump stated that Russian President Putin expressed willingness to negotiate a deal, while Ukrainian President Zelensky did not. The summit exposed significant rifts between Trump and his closest allies regarding Russia policy, highlighting disagreements over how to approach the ongoing conflict. The gathering, hosted at Trump's resort in Florida, underscored tensions within the international community over Russia-Ukraine negotiations and broader geopolitical strategy moving forward.",
-        "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+        "title": "Trump vetoes Epstein files bill minutes before deadline",
+        "summary": "President Trump vetoed legislation mandating the release of additional documents related to Jeffrey Epstein, the late convicted sex offender. The veto came minutes before the deadline, though the bill could still become law if Congress votes to override it. US lawmakers have been battling to compel the release of more files connected to Epstein's case. The bill represents ongoing efforts to increase transparency regarding documents related to the high-profile case that has drawn continued public and political scrutiny.",
+        "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
-        "published_at": "Wed, 16 Dec 2026 10:02:36 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a2b/live/785240d0-f937-11f1-8195-9b194497d3ab.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/world/0.mp3",
-        "title_hi": "ट्रम्प ने जी20 शिखर सम्मेलन को समाप्त करते हुए कहा कि पुतिन एक समझौता चाहते हैं, लेकिन ज़ेलेंस्की नहीं",
-        "summary_hi": "दो दिवसीय जी20 शिखर सम्मेलन समाप्त हुआ जिसमें यूक्रेन चर्चाओं पर हावी रहा, हालांकि कृत्रिम बुद्धिमत्ता विनियमन पर बहुत कम प्रगति हुई। राष्ट्रपति ट्रम्प ने कहा कि रूसी राष्ट्रपति पुतिन ने एक समझौते के लिए बातचीत करने की इच्छा व्यक्त की, जबकि यूक्रेनी राष्ट्रपति ज़ेलेंस्की ने ऐसा नहीं किया। शिखर सम्मेलन ने रूस नीति के संबंध में ट्रम्प और उनके सबसे करीबी सहयोगियों के बीच महत्वपूर्ण मतभेद को उजागर किया, जो चल रहे संघर्ष से निपटने के तरीके पर असहमति को दर्शाता है। फ्लोरिडा में ट्रम्प के रिसॉर्ट में आयोजित यह सभा रूस-यूक्रेन वार्ता और व्यापक भू-राजनीतिक रणनीति पर अंतर्राष्ट्रीय समुदाय के भीतर तनाव को रेखांकित करता है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/world/0.mp3"
+        "published_at": "Thu, 17 Dec 2026 09:31:08 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/93dd/live/4eaed790-f9ee-11f1-b462-6bbda1ac84cb.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/world/0.mp3"
       },
       {
-        "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-        "summary": "Over 2,000 prisoners-of-war were exchanged between Ukraine and Russia in Belarus during Tuesday and Wednesday, marking the largest prisoner swap since Russia's invasion began. US envoys Jared Kushner and Steve Witkoff attended the historic exchange, signaling American involvement in facilitating negotiations between the warring nations. The massive swap represents a significant humanitarian development in the conflict, allowing thousands of captured soldiers to return home. The involvement of Trump administration officials suggests ongoing diplomatic efforts to address the humanitarian dimensions of the war, even as broader peace negotiations remain contentious.",
-        "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+        "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+        "summary": "The Philippine Senate impeachment court convicted Vice-President Sara Duterte, 48, of unexplained wealth, resulting in her removal from office and a ban from politics. The conviction marks a significant political development in the Philippines, removing Duterte from her position as vice-president. The impeachment proceedings focused on her inability to account for substantial assets. This outcome represents a major shift in Philippine politics and removes a prominent political figure from the country's leadership landscape.",
+        "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
-        "published_at": "Wed, 16 Dec 2026 14:22:58 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb67/live/7908c820-f94e-11f1-a11e-7d1d67700488.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/world/1.mp3",
-        "title_hi": "अमेरिकी दूत कुश्नर और विटकॉफ सबसे बड़े यूक्रेन-रूस कैदी विनिमय में शामिल हुए",
-        "summary_hi": "मंगलवार और बुधवार को बेलारूस में यूक्रेन और रूस के बीच 2,000 से अधिक युद्ध बंदियों का आदान-प्रदान हुआ, जो रूस के आक्रमण के बाद से सबसे बड़ा कैदी विनिमय है। अमेरिकी दूत जेरेड कुश्नर और स्टीव विटकॉफ इस ऐतिहासिक विनिमय में शामिल हुए, जो युद्धरत राष्ट्रों के बीच वार्ता को सुविधाजनक बनाने में अमेरिकी भागीदारी का संकेत देता है। यह विशाल विनिमय संघर्ष में एक महत्वपूर्ण मानवीय विकास का प्रतिनिधित्व करता है, जिससे हजारों कैद सैनिक अपने घर लौट सकते हैं। ट्रम्प प्रशासन के अधिकारियों की भागीदारी युद्ध के मानवीय आयामों को संबोधित करने के लिए चल रहे राजनयिक प्रयासों का संकेत देती है, भले ही व्यापक शांति वार्ता विवादास्पद बनी हुई है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/world/1.mp3"
+        "published_at": "Thu, 17 Dec 2026 11:20:14 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/597d/live/1d2b82c0-fa04-11f1-8fa1-a54610e984de.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/world/1.mp3"
       },
       {
-        "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-        "summary": "The US Supreme Court has agreed to hear President Trump's appeal in the defamation case brought by writer E Jean Carroll. Trump was ordered in 2024 to pay $83 million (£66 million) to Carroll for defaming her through his public statements. The Supreme Court's decision to take the case means the high court will review the lower court's judgment, potentially affecting the outcome of one of the most significant defamation cases involving a sitting US president. The case centers on Trump's denial of Carroll's allegations and his public statements about her credibility.",
-        "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+        "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+        "summary": "India and the European Union have signed a landmark trade agreement that opens markets and reshapes their economic ties amid President Trump's global tariff wars. The deal represents a significant development in international trade relations, occurring as Trump's tariff policies reshape global commerce. The agreement between India and the EU is characterized as transformative, with implications for both regional and global trade dynamics. This partnership reflects efforts by major economies to strengthen bilateral relations and navigate the changing international trade environment.",
+        "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
-        "published_at": "Wed, 16 Dec 2026 16:13:29 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/world/2.mp3",
-        "title_hi": "अमेरिकी सर्वोच्च न्यायालय ने ई जीन कैरल मामले में ट्रम्प की अपील सुनने के लिए सहमति दी",
-        "summary_hi": "अमेरिकी सर्वोच्च न्यायालय ने लेखक ई जीन कैरल द्वारा लाए गए मानहानि मामले में राष्ट्रपति ट्रम्प की अपील सुनने के लिए सहमति दी है। ट्रम्प को 2024 में अपने सार्वजनिक बयानों के माध्यम से कैरल की मानहानि करने के लिए 83 मिलियन डॉलर (66 मिलियन पाउंड) का भुगतान करने का आदेश दिया गया था। सर्वोच्च न्यायालय के इस मामले को लेने के निर्णय का अर्थ है कि उच्च न्यायालय निचली अदालत के फैसले की समीक्षा करेगा, जो एक बैठे हुए अमेरिकी राष्ट्रपति को शामिल करने वाले सबसे महत्वपूर्ण मानहानि मामलों में से एक के परिणाम को प्रभावित कर सकता है। यह मामला कैरल के आरोपों से ट्रम्प की अस्वीकृति और उसकी विश्वसनीयता के बारे में उनके सार्वजनिक बयानों पर केंद्रित है।",
-        "audio_hi": ""
+        "published_at": "Thu, 17 Dec 2026 06:22:05 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1dd/live/5387bf90-f9dd-11f1-84f5-b94b3c47d8c3.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/world/2.mp3"
       },
       {
-        "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
-        "summary": "Rwandan President Paul Kagame has responded strongly to European Union sanctions imposed on Rwanda's newly appointed mining minister, characterizing the sanctions as an act of \"contempt\" and an attempt to punish Rwanda. The EU sanctions represent a point of tension in international relations between Rwanda and European powers. Kagame's defiant response underscores Rwanda's resistance to external pressure and reflects broader geopolitical friction between African nations and Western institutions over governance and policy decisions. The dispute highlights ongoing debates about international sanctions and their effectiveness as diplomatic tools.",
-        "url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
+        "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+        "summary": "Ukrainian President Volodymyr Zelensky rejected Trump's remarks made at the G20 summit in Miami, where Trump suggested Ukraine does not want a peace deal. Zelensky characterized Trump's comments as \"nonsense\" and accused the US president of \"taking Russia's side\" in the ongoing conflict. The dispute highlights tensions over peace negotiations and international support for Ukraine. Zelensky's strong response underscores disagreement over diplomatic approaches to resolving the conflict and reflects concerns about US policy direction regarding the war.",
+        "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
-        "published_at": "Wed, 16 Dec 2026 07:38:40 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a9eb/live/3a143ab0-f920-11f1-82c0-4df17a7fd7e0.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/world/3.mp3",
-        "title_hi": "कागामे ने रवांडा के नए खनन मंत्री पर प्रतिबंधों को लेकर यूरोपीय संघ पर प्रहार किया",
-        "summary_hi": "रवांडा के राष्ट्रपति पॉल कागामे ने रवांडा के नव नियुक्त खनन मंत्री पर लगाए गए यूरोपीय संघ के प्रतिबंधों का कड़ा जवाब दिया है, इन प्रतिबंधों को 'अवमानना' का कार्य और रवांडा को दंडित करने का प्रयास बताया है। यूरोपीय संघ के प्रतिबंध रवांडा और यूरोपीय शक्तियों के बीच अंतर्राष्ट्रीय संबंधों में तनाव का एक बिंदु हैं। कागामे की मुखर प्रतिक्रिया बाहरी दबाव के प्रति रवांडा के प्रतिरोध को रेखांकित करती है और शासन और नीति निर्णयों पर अफ्रीकी राष्ट्रों और पश्चिमी संस्थानों के बीच व्यापक भू-राजनीतिक घर्षण को दर्शाती है। यह विवाद अंतर्राष्ट्रीय प्रतिबंधों और राजनयिक उपकरणों के रूप में उनकी प्रभावशीलता के बारे में चल रही बहसों को उजागर करता है।",
-        "audio_hi": ""
+        "published_at": "Thu, 17 Dec 2026 10:58:14 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3fcd/live/900e16b0-fa0c-11f1-83aa-1be806eb3ef7.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/world/3.mp3"
       },
       {
-        "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
-        "summary": "Israeli Prime Minister Gadi Eisenkot has condemned violent attacks on Arab citizens during an anti-government protest in Jerusalem, stating that demonstrators crossed a \"red line\" by attacking passers-by and motorists. The incident reflects escalating tensions within Israeli society between protesters and Arab residents. Eisenkot's public condemnation signals official concern about the deterioration of civil discourse and the targeting of minorities during political demonstrations. The attacks underscore ongoing internal divisions within Israel regarding government policies and the treatment of Arab citizens, raising concerns about social cohesion and the rule of law.",
-        "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
+        "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+        "summary": "A fire erupted on the tanker Lilac off Djibouti's coast, leaving seven people missing. While Djibouti authorities reported the cause as unknown, a British maritime agency indicated the vessel was struck by a projectile, suggesting a potential attack. The incident raises concerns about maritime security in the region and the safety of commercial shipping. The discrepancy between official accounts and maritime reports highlights questions about the circumstances surrounding the fire and its implications for shipping safety in the strategic waters off the Horn of Africa.",
+        "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
-        "published_at": "Wed, 16 Dec 2026 16:02:12 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fdbd/live/945e3830-f962-11f1-8195-9b194497d3ab.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/world/4.mp3",
-        "title_hi": "इजरायली प्रधानमंत्री ने सरकार विरोधी प्रदर्शन में अरबों पर 'नस्लवादी' हमलों की निंदा की",
-        "summary_hi": "इजरायली प्रधानमंत्री गदी ईसेनकॉट ने जेरूसलम में एक सरकार विरोधी प्रदर्शन के दौरान अरब नागरिकों पर हिंसक हमलों की निंदा की है, यह कहते हुए कि प्रदर्शनकारियों ने राहगीरों और मोटरचालकों पर हमला करके एक 'लाल रेखा' पार की है। यह घटना प्रदर्शनकारियों और अरब निवासियों के बीच इजरायली समाज के भीतर बढ़ते तनाव को दर्शाती है। ईसेनकॉट की सार्वजनिक निंदा राजनीतिक प्रदर्शनों के दौरान नागरिक प्रवचन के बिगड़ने और अल्पसंख्यकों को निशाना बनाने के बारे में आधिकारिक चिंता का संकेत देती है। ये हमले सरकारी नीतियों और अरब नागरिकों के साथ व्यवहार के संबंध में इजरायल के भीतर चल रहे आंतरिक विभाजन को रेखांकित करते हैं, जो सामाजिक सामंजस्य और कानून के शासन के बारे में चिंताएं बढ़ाते हैं।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/world/4.mp3"
+        "published_at": "Thu, 17 Dec 2026 11:22:57 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7882/live/15c92730-fa09-11f1-b462-6bbda1ac84cb.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/world/4.mp3"
       }
     ],
     "usa": [
       {
-        "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-        "summary": "The two-day G20 summit hosted by President Trump in Miami concluded with Ukraine dominating discussions, though little progress was achieved on artificial intelligence regulation. Trump stated that Russian President Putin expressed willingness to negotiate while Ukrainian President Zelensky remained opposed to talks. The summit was marked by significant divisions among member nations regarding Russia's ongoing war in Ukraine, overshadowing broader discussions on global economic growth. These disagreements highlighted tensions between the United States and its closest international allies over how to address the conflict and its geopolitical implications.",
-        "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+        "title": "Trump vetoes Epstein files bill minutes before deadline",
+        "summary": "President Trump vetoed legislation mandating the release of additional Epstein-related documents just twenty minutes before the bill was set to automatically become law. The veto was announced in a letter read to the House of Representatives, though the bill could still become law if Congress votes to override the presidential veto. This action comes amid ongoing public interest in documents related to the deceased financier and sex offender Jeffrey Epstein, whose case has continued to generate significant scrutiny and legal proceedings.",
+        "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
-        "published_at": "Wed, 16 Dec 2026 10:02:36 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a2b/live/785240d0-f937-11f1-8195-9b194497d3ab.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa/0.mp3",
-        "title_hi": "ट्रम्प ने जी20 शिखर सम्मेलन को समाप्त करते हुए कहा कि पुतिन एक समझौता चाहते हैं, लेकिन ज़ेलेंस्की नहीं",
-        "summary_hi": "राष्ट्रपति ट्रम्प द्वारा मियामी में आयोजित दो दिवसीय जी20 शिखर सम्मेलन का समापन हुआ, जिसमें यूक्रेन चर्चाओं पर हावी रहा, हालांकि कृत्रिम बुद्धिमत्ता विनियमन पर बहुत कम प्रगति हुई। ट्रम्प ने कहा कि रूसी राष्ट्रपति पुतिन ने बातचीत के लिए इच्छा व्यक्त की जबकि यूक्रेनी राष्ट्रपति ज़ेलेंस्की बातचीत के विरुद्ध रहे। शिखर सम्मेलन सदस्य राष्ट्रों के बीच रूस के यूक्रेन में चल रहे युद्ध को संबोधित करने के तरीके को लेकर महत्वपूर्ण विभाजन से चिह्नित था, जो वैश्विक आर्थिक वृद्धि पर व्यापक चर्चाओं को पीछे छोड़ गया। ये असहमतियां संघर्ष और इसके भू-राजनीतिक प्रभावों को संबोधित करने के तरीके को लेकर संयुक्त राज्य अमेरिका और इसके निकटतम अंतर्राष्ट्रीय सहयोगियों के बीच तनाव को उजागर करती हैं।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/usa/0.mp3"
+        "published_at": "Thu, 17 Dec 2026 09:31:08 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/93dd/live/4eaed790-f9ee-11f1-b462-6bbda1ac84cb.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa/0.mp3"
       },
       {
-        "title": "US immigration agent charged with murder over Alex Pretti shooting",
-        "summary": "Border Patrol agent Jesus Ochoa has been charged with two counts of murder in connection with the killing of Alex Pretti, a U.S. citizen, during the Trump administration's aggressive immigration enforcement operations in Minnesota in January. Pretti's death sparked nationwide protests and raised significant concerns about law enforcement conduct during immigration crackdowns. The case has drawn considerable public attention and scrutiny regarding the use of force by federal agents. The charges represent a rare criminal prosecution of a federal immigration officer and highlight ongoing tensions surrounding immigration enforcement policies and practices under the current administration.",
-        "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
+        "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+        "summary": "The U.S. Supreme Court has agreed to review a judgment against President Trump in the defamation case brought by writer E Jean Carroll. In 2024, Trump was ordered to pay Carroll $83 million (£66 million) for defaming her. The Supreme Court's decision to review the case represents a significant development in the ongoing legal disputes involving the president and could potentially affect the enforcement or modification of the previous judgment against him.",
+        "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
-        "published_at": "Wed, 16 Dec 2026 00:07:01 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1190/live/aa8fc810-f8d8-11f1-8709-8773894d26e4.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa/1.mp3",
-        "title_hi": "अलेक्स प्रेट्टी की शूटिंग में अमेरिकी आप्रवासन एजेंट पर हत्या का आरोप",
-        "summary_hi": "सीमा पुलिस एजेंट जीसस ओचोआ पर जनवरी में मिनेसोटा में ट्रम्प प्रशासन के आक्रामक आप्रवासन प्रवर्तन संचालन के दौरान एक अमेरिकी नागरिक अलेक्स प्रेट्टी की हत्या के संबंध में हत्या के दो आरोपों का आरोप लगाया गया है। प्रेट्टी की मृत्यु ने राष्ट्रव्यापी विरोध प्रदर्शन को जन्म दिया और आप्रवासन दमन के दौरान कानून प्रवर्तन आचरण के बारे में महत्वपूर्ण चिंताएं उठाईं। इस मामले ने संघीय एजेंटों द्वारा बल के उपयोग के संबंध में कानून प्रवर्तन आचरण के बारे में काफी सार्वजनिक ध्यान और जांच आकर्षित की है। आरोप एक संघीय आप्रवासन अधिकारी के दुर्लभ आपराधिक अभियोजन का प्रतिनिधित्व करते हैं और आप्रवासन प्रवर्तन नीतियों और प्रथाओं के आसपास चल रहे तनाव को उजागर करते हैं।",
-        "audio_hi": ""
+        "published_at": "Wed, 16 Dec 2026 21:50:42 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa/1.mp3"
       },
       {
-        "title": "Judge throws out classified leak case against former FBI boss James Comey",
-        "summary": "A federal judge has dismissed the criminal case against former FBI Director James Comey, who has been a prominent critic of President Trump. This marks the third classified leak case filed by the Department of Justice against Comey. The dismissal represents a significant legal development in what has been viewed by critics as politically motivated prosecution. President Trump has indicated his intention to refile the case. The decision underscores ongoing tensions between the Trump administration and former law enforcement officials, with questions about the motivations behind repeated legal actions against Comey.",
-        "url": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News",
-        "published_at": "Tue, 15 Dec 2026 02:06:56 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a06e/live/e00668a0-f829-11f1-bbd8-0b4d8c18bdd2.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa/2.mp3",
-        "title_hi": "न्यायाधीश ने पूर्व एफबीआई प्रमुख जेम्स कोमी के खिलाफ वर्गीकृत रिसाव मामले को खारिज किया",
-        "summary_hi": "एक संघीय न्यायाधीश ने पूर्व एफबीआई निदेशक जेम्स कोमी के खिलाफ आपराधिक मामले को खारिज कर दिया है, जो राष्ट्रपति ट्रम्प के प्रमुख आलोचक रहे हैं। यह न्याय विभाग द्वारा कोमी के खिलाफ दायर तीसरा वर्गीकृत रिसाव मामला है। खारिजी राजनीतिक रूप से प्रेरित अभियोजन के रूप में देखे गए मामले में एक महत्वपूर्ण कानूनी विकास का प्रतिनिधित्व करती है। राष्ट्रपति ट्रम्प ने मामले को फिर से दायर करने का इरादा व्यक्त किया है। यह निर्णय ट्रम्प प्रशासन और पूर्व कानून प्रवर्तन अधिकारियों के बीच चल रहे तनाव को रेखांकित करता है, कोमी के खिलाफ बार-बार कानूनी कार्रवाई के पीछे की प्रेरणाओं के बारे में सवाल उठाता है।",
-        "audio_hi": ""
-      },
-      {
-        "title": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
-        "summary": "The Supreme Court declined to block laws in Texas and Louisiana that mandate the display of the Ten Commandments in public school classrooms, defying expectations about the decision. In Texas, the law specifically requires that the Ten Commandments displayed must be from the King James version of the Bible. The Court's decision to leave these laws in place represents a significant development in the ongoing debate over religious expression in public education and the separation of church and state. The ruling reflects the current conservative majority's approach to religious liberty issues and has implications for similar legislation in other states.",
-        "url": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments",
+        "title": "Kids who migrate alone are entitled to protection. The U.S. deported 30,000 in 2026",
+        "summary": "The system designed to protect unaccompanied migrant children entering the United States collapsed during summer 2026, resulting in unprecedented deportation rates. According to lawyers, approximately 30,000 children were deported throughout 2026 despite legal protections that should apply to minors who migrate alone. This represents a significant breakdown in child protection protocols and raises concerns about vulnerable youth being returned to potentially dangerous situations without proper asylum consideration or legal safeguards.",
+        "url": "https://www.npr.org/2026/12/17/nx-s1-6012813/kids-who-migrate-alone-are-entitled-to-protection-the-u-s-deported-30-000-in-2026",
         "source": "NPR Topics: National",
-        "published_at": "Mon, 14 Dec 2026 17:01:23 -0500",
-        "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x4860+0+450/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff9%2F50%2F1db79b904a8cbf987c760a9ae2fb%2Fgettyimages-2308858961.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa/3.mp3",
-        "title_hi": "सर्वोच्च न्यायालय ने सार्वजनिक स्कूलों में दस आज्ञाओं की आवश्यकता वाली कानूनों को बरकरार रखा",
-        "summary_hi": "सर्वोच्च न्यायालय ने टेक्सास और लुइसियाना की कानूनों को अवरुद्ध करने से इनकार कर दिया है जो सार्वजनिक स्कूल कक्षाओं में दस आज्ञाओं के प्रदर्शन को अनिवार्य करते हैं, जो निर्णय के बारे में अपेक्षाओं को चुनौती देते हैं। टेक्सास में, कानून विशेष रूप से यह आवश्यक करता है कि प्रदर्शित दस आज्ञाएं बाइबल के किंग जेम्स संस्करण से हों। इन कानूनों को बरकरार रखने के लिए न्यायालय के निर्णय सार्वजनिक शिक्षा में धार्मिक अभिव्यक्ति और चर्च तथा राज्य के पृथक्करण पर चल रही बहस में एक महत्वपूर्ण विकास का प्रतिनिधित्व करते हैं। यह निर्णय धार्मिक स्वतंत्रता मुद्दों के प्रति वर्तमान रूढ़िवादी बहुमत के दृष्टिकोण को प्रतिबिंबित करता है और अन्य राज्यों में समान विधान के लिए निहितार्थ रखता है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/usa/3.mp3"
+        "published_at": "Thu, 17 Dec 2026 05:00:00 -0500",
+        "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5456x3069+0+284/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fee%2F42%2F06a18b26488699664bb5b1ace96e%2Fgettyimages-2288466180-2.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa/2.mp3"
       },
       {
-        "title": "Farmers want a Farm Bill that delivers long term stability",
-        "summary": "American farmers are pressing Congress to pass a comprehensive five-year Farm Bill by the end of the week, seeking long-term economic stability rather than temporary relief measures. Farmers have grown weary of relying on government bailouts and have suffered significant losses from tariff policies implemented during the Trump administration. While a bipartisan agreement has been reached, some agricultural leaders believe the proposed legislation does not adequately address the fundamental economic viability challenges facing American farms. The debate reflects broader concerns about agricultural sustainability and the need for comprehensive policy solutions to support the farming sector amid economic uncertainty and trade tensions.",
-        "url": "https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability",
+        "title": "How the head of the federal prison system is trying to fix a staffing crisis",
+        "summary": "The federal prison system faces a severe staffing shortage that employee unions describe as reaching \"a catastrophic point.\" The head of the Bureau of Prisons has outlined plans to address the crisis, which NPR documented through a prison tour. Staff shortages at federal facilities have created significant operational challenges and safety concerns, prompting leadership to develop strategies for recruitment, retention, and improved working conditions to stabilize the system and ensure adequate supervision and services.",
+        "url": "https://www.npr.org/2026/12/17/nx-s1-6062490/federal-prison-staff-shortage-crisis-bop-director",
         "source": "NPR Topics: National",
-        "published_at": "Tue, 15 Dec 2026 17:06:56 -0500",
-        "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5712x3213+0+536/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff5%2F8d%2F94867f794b6c8c17f3ddda227a03%2Ffarm-pic.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa/4.mp3",
-        "title_hi": "किसान एक ऐसा कृषि विधेयक चाहते हैं जो दीर्घकालीन स्थिरता प्रदान करे",
-        "summary_hi": "अमेरिकी किसान कांग्रेस को सप्ताह के अंत तक एक व्यापक पांच वर्षीय कृषि विधेयक पारित करने के लिए दबाव डाल रहे हैं, अस्थायी राहत उपायों के बजाय दीर्घकालीन आर्थिक स्थिरता की मांग कर रहे हैं। किसान सरकारी सहायता पर निर्भर रहने से थक गए हैं और ट्रम्प प्रशासन के दौरान लागू की गई टैरिफ नीतियों से महत्वपूर्ण नुकसान का सामना कर रहे हैं। जबकि एक द्विपक्षीय समझौता हुआ है, कुछ कृषि नेताओं का मानना है कि प्रस्तावित विधान अमेरिकी खेतों का सामना करने वाली मौलिक आर्थिक व्यवहार्यता चुनौतियों को पर्याप्त रूप से संबोधित नहीं करता है। यह बहस कृषि स्थिरता के बारे में व्यापक चिंताओं और आर्थिक अनिश्चितता और व्यापार तनाव के बीच कृषि क्षेत्र का समर्थन करने के लिए व्यापक नीति समाधानों की आवश्यकता को प्रतिबिंबित करती है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/usa/4.mp3"
+        "published_at": "Thu, 17 Dec 2026 05:00:00 -0500",
+        "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x2531+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F37%2F5d%2F16e5d61f4469a622ccdd021cf3fd%2Fnpr-prisoncrisis-final.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa/3.mp3"
+      },
+      {
+        "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+        "summary": "Microsoft and Amazon have joined an artificial intelligence initiative led by President Trump, as technology industry leaders warn of escalating cyber-attack threats. Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks,\" highlighting growing security concerns. The partnership represents a significant collaboration between major technology companies and the Trump administration on AI policy, occurring amid broader concerns about cybersecurity vulnerabilities and the need for coordinated industry and government responses to emerging threats.",
+        "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News",
+        "published_at": "Thu, 17 Dec 2026 03:28:01 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a4c/live/64381f40-f9c1-11f1-94be-a1221f30b990.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa/4.mp3"
       }
     ],
     "india": [
       {
+        "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+        "summary": "India and the European Union have signed a landmark trade agreement that opens markets and reshapes their economic ties amid global trade tensions triggered by Trump's tariff policies. The deal represents a significant diplomatic and commercial achievement for India, positioning it strategically in the evolving global trade landscape. The agreement comes as countries worldwide reassess trade relationships in response to protectionist measures. This pact is expected to enhance bilateral commerce, facilitate market access for both parties, and strengthen economic cooperation between India and the EU bloc. The timing underscores India's efforts to diversify trade partnerships and reduce dependence on traditional markets amid shifting geopolitical dynamics.",
+        "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News",
+        "published_at": "Thu, 17 Dec 2026 06:22:05 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1dd/live/5387bf90-f9dd-11f1-84f5-b94b3c47d8c3.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/india/0.mp3"
+      },
+      {
         "title": "India-US trade deal: What do both sides gain from the $500bn pact?",
-        "summary": "India and the United States have announced a landmark $500 billion trade deal, marking a significant development in bilateral economic relations. However, critical details regarding tariffs, market access provisions, and specific benefits for both nations remain unclear at this stage. The agreement represents one of the largest trade pacts involving India, though stakeholders and analysts are awaiting comprehensive information about how the deal will impact various sectors, consumer prices, and business opportunities. The lack of transparency on key terms has raised questions about the deal's actual implications for Indian exporters, American businesses, and consumers in both countries.",
+        "summary": "India and the United States have announced a major $500 billion trade agreement, though critical details regarding tariffs, market access provisions, and specific benefits for each nation remain unclear. The substantial size of the pact signals significant economic engagement between the two countries and reflects their strategic partnership. However, the lack of transparency on key terms has raised questions about the deal's actual impact on bilateral commerce and individual sectors. Both nations are expected to benefit from increased trade flows and investment opportunities, but stakeholders await clarification on implementation mechanisms, tariff schedules, and sectoral advantages. The agreement represents an important development in India-US economic relations during a period of global trade uncertainty.",
         "url": "https://www.bbc.co.uk/news/articles/cmge3ld1vvxdo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
         "published_at": "Wed, 16 Dec 2026 00:42:39 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fd3/live/f128f0a0-f845-11f1-ac72-554f3b5b645a.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/india/0.mp3",
-        "title_hi": "भारत-अमेरिका व्यापार समझौता: $500 अरब समझौते से दोनों पक्षों को क्या लाभ मिलेगा?",
-        "summary_hi": "भारत और संयुक्त राज्य अमेरिका ने एक ऐतिहासिक $500 अरब व्यापार समझौते की घोषणा की है, जो द्विपक्षीय आर्थिक संबंधों में एक महत्वपूर्ण विकास है। हालांकि, शुल्क, बाजार पहुंच प्रावधान और दोनों राष्ट्रों के लिए विशिष्ट लाभों से संबंधित महत्वपूर्ण विवरण इस समय स्पष्ट नहीं हैं। यह समझौता भारत को शामिल करने वाले सबसे बड़े व्यापार समझौतों में से एक है, लेकिन हितधारक और विश्लेषक यह जानने के लिए प्रतीक्षा कर रहे हैं कि यह समझौता विभिन्न क्षेत्रों, उपभोक्ता कीमतों और व्यावसायिक अवसरों को कैसे प्रभावित करेगा। मुख्य शर्तों पर पारदर्शिता की कमी ने भारतीय निर्यातकों, अमेरिकी व्यवसायों और दोनों देशों के उपभोक्ताओं के लिए समझौते के वास्तविक प्रभावों के बारे में सवाल उठाए हैं।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/india/0.mp3"
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/india/1.mp3"
       },
       {
         "title": "Watch: Massive search operation after mine explosion in West Bengal",
-        "summary": "More than 50 miners became trapped following a blast inside a coal mine in West Bengal on Sunday evening, triggering a massive search and rescue operation. The incident at the Chinakuri coal mine has resulted in significant casualties, with eighteen bodies recovered so far as rescue teams continue their efforts. The operation involves multiple agencies including the Army, disaster management personnel, police units, and Coal India teams working alongside Singareni Collieries staff. Rescue efforts have been hampered by hazardous conditions including toxic gases, secondary explosions, and potential collapses. Families of victims will receive compensation packages totaling approximately Rs 97.77 lakh from government and Coal India sources.",
+        "summary": "More than fifty miners became trapped following a blast inside a coal mine in West Bengal on Sunday evening, triggering a massive search and rescue operation. The explosion occurred underground, creating an emergency situation that mobilized rescue teams and authorities to locate and extract the trapped workers. Coal mining accidents in India have historically posed significant safety challenges, with underground explosions representing one of the most dangerous hazards workers face. The incident highlights ongoing concerns about mining safety standards and worker protection in India's coal industry. Rescue operations continued as teams worked to reach the trapped miners and assess the extent of injuries or casualties resulting from the blast.",
         "url": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
         "published_at": "Tue, 15 Dec 2026 11:15:07 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2350/live/0666f9b0-f875-11f1-a177-cdd300155b36.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/india/1.mp3",
-        "title_hi": "देखें: पश्चिम बंगाल में खदान विस्फोट के बाद बड़ा खोज अभियान",
-        "summary_hi": "रविवार शाम को पश्चिम बंगाल की एक कोयला खदान में विस्फोट के बाद 50 से अधिक खनिक फंस गए, जिससे एक बड़ा खोज और बचाव अभियान शुरू हुआ। चिनाकुरी कोयला खदान में हुई इस घटना में महत्वपूर्ण हताहत हुए हैं, अब तक 18 शव बरामद किए जा चुके हैं और बचाव दल अपने प्रयास जारी रखे हुए हैं। इस अभियान में सेना, आपदा प्रबंधन कर्मचारी, पुलिस इकाइयां और कोल इंडिया की टीमें सिंगरेनी कोलियरीज के कर्मचारियों के साथ काम कर रही हैं। बचाव प्रयासों को जहरीली गैसों, माध्यमिक विस्फोटों और संभावित ढहने जैसी खतरनाक परिस्थितियों से बाधा का सामना करना पड़ रहा है। पीड़ितों के परिवारों को सरकार और कोल इंडिया के स्रोतों से कुल लगभग 97.77 लाख रुपये की मुआवजा राशि मिलेगी।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/india/1.mp3"
-      },
-      {
-        "title": "India-Bangladesh water treaty expires with no deal in sight",
-        "summary": "India and Bangladesh face a critical impasse as their water-sharing treaty expires this week with no renewal agreement in place. Bangladesh has accused India of deliberately stalling negotiations to renew the treaty, which governs the sharing of transboundary water resources between the two nations. The expiration of this agreement raises concerns about water security and bilateral relations, particularly given the importance of water resources for agriculture and drinking water in both countries. The failure to reach a new accord amid accusations of bad faith negotiations highlights ongoing tensions in India-Bangladesh relations and could have significant implications for water availability and agricultural productivity in the region.",
-        "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News",
-        "published_at": "Fri, 11 Dec 2026 00:42:04 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c841/live/ac944c20-f51e-11f1-9171-8bc9b93f0ad4.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/india/2.mp3",
-        "title_hi": "भारत-बांग्लादेश जल संधि समाप्त, कोई समझौता नहीं दिख रहा",
-        "summary_hi": "भारत और बांग्लादेश एक गंभीर गतिरोध का सामना कर रहे हैं क्योंकि उनकी जल-साझाकरण संधि इस सप्ताह समाप्त हो रही है और कोई नवीकरण समझौता नहीं है। बांग्लादेश ने भारत पर संधि को नवीनीकृत करने के लिए बातचीत को जानबूझकर रोकने का आरोप लगाया है, जो दोनों राष्ट्रों के बीच सीमावर्ती जल संसाधनों की साझाकरी को नियंत्रित करती है। इस समझौते की समाप्ति जल सुरक्षा और द्विपक्षीय संबंधों के बारे में चिंताएं बढ़ाती है, विशेष रूप से दोनों देशों में कृषि और पीने के पानी के लिए जल संसाधनों के महत्व को देखते हुए। बुरे विश्वास की बातचीत के आरोपों के बीच नई संधि तक पहुंचने में विफलता भारत-बांग्लादेश संबंधों में चल रहे तनाव को उजागर करती है और क्षेत्र में जल उपलब्धता और कृषि उत्पादकता के लिए महत्वपूर्ण प्रभाव डाल सकती है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/india/2.mp3"
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/india/2.mp3"
       },
       {
         "title": "How India became the world's 'protest capital'",
-        "summary": "India recorded more protests than any other country in 2026, establishing itself as the world's 'protest capital' according to recent data. The surge in demonstrations has been driven by multiple factors including economic hardships, political grievances, and the emergence of a new generation of activists mobilized around various causes. The high frequency of protests reflects growing public discontent with economic conditions and governance issues affecting diverse segments of Indian society. This trend underscores the vibrancy of India's democratic institutions and civil society, while also indicating underlying social tensions and citizen engagement in political processes. The phenomenon demonstrates how economic challenges and political concerns are translating into sustained grassroots activism across the country.",
+        "summary": "India recorded more protests than any other country in 2026, driven by economic hardships, political grievances, and activism from a new generation of citizens. The surge in demonstrations reflects widespread discontent across Indian society, with citizens mobilizing around diverse issues spanning economic inequality, governance concerns, and social justice. The emergence of younger activists has energized protest movements, bringing fresh perspectives and organizational strategies to civic engagement. Economic challenges, including inflation and employment concerns, have fueled public dissatisfaction and street mobilization. This trend underscores India's vibrant democratic culture where citizens exercise their constitutional rights to voice grievances and demand accountability from authorities and institutions.",
         "url": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
         "published_at": "Tue, 15 Dec 2026 00:31:52 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c258/live/b5c11ad0-f703-11f1-8356-f92457f632dc.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/india/3.mp3",
-        "title_hi": "भारत कैसे दुनिया की 'विरोध राजधानी' बन गया",
-        "summary_hi": "भारत ने 2026 में किसी भी अन्य देश की तुलना में अधिक विरोध प्रदर्शन दर्ज किए, जो हाल के आंकड़ों के अनुसार खुद को दुनिया की 'विरोध राजधानी' के रूप में स्थापित करता है। प्रदर्शनों में वृद्धि आर्थिक कठिनाइयों, राजनीतिक शिकायतों और विभिन्न कारणों के चारों ओर गतिशील एक नई पीढ़ी के कार्यकर्ताओं के उदय सहित कई कारकों से संचालित हुई है। विरोध प्रदर्शनों की उच्च आवृत्ति आर्थिक स्थितियों और शासन के मुद्दों के साथ जनता की बढ़ती असंतुष्टि को दर्शाती है जो भारतीय समाज के विविध वर्गों को प्रभावित करते हैं। यह प्रवृत्ति भारत की लोकतांत्रिक संस्थाओं और नागरिक समाज की जीवंतता को रेखांकित करती है, साथ ही अंतर्निहित सामाजिक तनाव और राजनीतिक प्रक्रियाओं में नागरिक भागीदारी को भी दर्शाती है। यह घटना दिखाती है कि कैसे आर्थिक चुनौतियां और राजनीतिक चिंताएं पूरे देश में सतत जमीनी स्तर की सक्रियता में अनुवादित हो रही हैं।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/india/3.mp3"
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/india/3.mp3"
       },
       {
-        "title": "India-EU FTA: How 'mother of all trade deals' benefits India, what gets cheaper",
-        "summary": "India and the European Union have signed a historic free trade agreement described as the 'mother of all deals,' representing a major milestone in bilateral economic relations. Under the agreement, India has secured preferential access to European markets across 97 percent of tariff lines, representing approximately 99.5 percent of total trade value. For Indian consumers, the deal is expected to reduce prices on imported products including chocolates, olives, premium automobiles priced above Rs 25 lakh, wine, vodka, and beer. The comprehensive trade pact aims to boost bilateral commerce, enhance market access for Indian exporters in Europe, and provide cost benefits to Indian consumers through increased competition and reduced tariffs on imported goods.",
-        "url": "https://timesofindia.indiatimes.com/business/india-business/india-eu-fta-how-mother-of-all-trade-deals-benefits-india-what-gets-cheaper-for-you-sector-wise-impact-top-10-points/articleshow/136793991.cms",
-        "source": "Times of India",
-        "published_at": "Wed, 16 Dec 2026 21:09:51 +0530",
-        "image": "https://static.toiimg.com/photo/msid-136796272,imgsize-563684.cms",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/india/4.mp3",
-        "title_hi": "भारत-यूरोपीय संघ मुक्त व्यापार समझौता: 'सभी समझौतों की माता' भारत को कैसे लाभान्वित करती है, क्या सस्ता होगा",
-        "summary_hi": "भारत और यूरोपीय संघ ने एक ऐतिहासिक मुक्त व्यापार समझौते पर हस्ताक्षर किए हैं जिसे 'सभी समझौतों की माता' के रूप में वर्णित किया गया है, जो द्विपक्षीय आर्थिक संबंधों में एक प्रमुख मील का पत्थर है। समझौते के तहत, भारत ने 97 प्रतिशत टैरिफ लाइनों में यूरोपीय बाजारों तक वरीयता प्राप्त पहुंच सुरक्षित की है, जो कुल व्यापार मूल्य का लगभग 99.5 प्रतिशत प्रतिनिधित्व करता है। भारतीय उपभोक्ताओं के लिए, यह समझौता आयातित उत्पादों जैसे चॉकलेट, जैतून, 25 लाख रुपये से अधिक कीमत वाली प्रीमियम ऑटोमोबाइल, वाइन, वोडका और बीयर पर कीमतें कम करने की उम्मीद है। यह व्यापक व्यापार समझौता द्विपक्षीय वाणिज्य को बढ़ावा देने, यूरोप में भारतीय निर्यातकों के लिए बाजार पहुंच बढ़ाने और आयातित वस्तुओं पर बढ़ी हुई प्रतिस्पर्धा और कम शुल्क के माध्यम से भारतीय उपभोक्ताओं को लागत लाभ प्रदान करने का लक्ष्य रखता है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/india/4.mp3"
+        "title": "India-Bangladesh water treaty expires with no deal in sight",
+        "summary": "The water-sharing treaty between India and Bangladesh has expired without a renewal agreement, with Bangladesh accusing India of stalling negotiations. The treaty, which governs the sharing of transboundary river waters, is critical for both nations' agricultural, industrial, and domestic water needs. Bangladesh's allegations of deliberate delays suggest tensions in bilateral water diplomacy, a historically sensitive issue in South Asian relations. The expiration without resolution creates uncertainty regarding water allocation and management of shared rivers, potentially affecting millions of people dependent on these water sources. Renewed negotiations are essential to prevent disputes and ensure equitable distribution of shared water resources, reflecting the complex hydro-political challenges facing the region.",
+        "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News",
+        "published_at": "Fri, 11 Dec 2026 00:42:04 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c841/live/ac944c20-f51e-11f1-9171-8bc9b93f0ad4.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/india/4.mp3"
       }
     ],
     "odisha": [
       {
-        "title": "Odisha Approves ₹1,000-Crore 'Sanjeevani' Mission to Revive 9 Rivers and 7 Drainage Channels",
-        "summary": "The Odisha Cabinet has approved an ambitious River Rejuvenation Programme called 'Sanjeevani' with a financial allocation of ₹1,000 crore. This landmark ecological restoration initiative aims to revive nine rivers and seven drainage channels across the state, addressing water security and environmental sustainability concerns. The program represents a significant commitment to ecological restoration and represents a major infrastructure investment focused on improving water resources and environmental health in Odisha.",
-        "url": "https://pragativadi.com/odisha-approves-₹1000-crore-sanjeevani-mission-to-revive-9-rivers-and-7-drainage-channels/",
-        "source": "Pragativadi",
-        "published_at": "2026-12-16T07:50:00+00:00",
-        "image": "https://pragativadi.com/wp-content/uploads/2026/12/Sanjeevanik.png",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/odisha/0.mp3",
-        "title_hi": "ओडिशा ने 9 नदियों और 7 ड्रेनेज चैनलों को पुनर्जीवित करने के लिए ₹1,000 करोड़ 'संजीवनी' मिशन को मंजूरी दी",
-        "summary_hi": "ओडिशा कैबिनेट ने 'संजीवनी' नाम के एक महत्वाकांक्षी नदी पुनरुद्धार कार्यक्रम को ₹1,000 करोड़ के वित्तीय आवंटन के साथ मंजूरी दी है। यह ऐतिहासिक पारिस्थितिक पुनर्स्थापन पहल राज्य भर में नौ नदियों और सात ड्रेनेज चैनलों को पुनर्जीवित करने का लक्ष्य रखती है, जल सुरक्षा और पर्यावरणीय स्थिरता संबंधी चिंताओं को संबोधित करती है। यह कार्यक्रम पारिस्थितिक पुनर्स्थापन के प्रति महत्वपूर्ण प्रतिबद्धता का प्रतिनिधित्व करता है और ओडिशा में जल संसाधनों और पर्यावरणीय स्वास्थ्य में सुधार पर केंद्रित एक प्रमुख बुनियादी ढांचा निवेश है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/odisha/0.mp3"
-      },
-      {
-        "title": "Operation Home Coming: Berhampur Police rescue 50 missing minor girls from Odisha, six other states",
-        "summary": "Berhampur Police successfully rescued 50 missing minor girls from Odisha and six other states during a specialized 24-day operation called 'Operation Home Coming' conducted from November 22 to December 15. This significant law enforcement initiative demonstrates coordinated efforts across state boundaries to address child trafficking and missing children cases. The rescue operation highlights the police department's commitment to child protection and welfare, bringing vulnerable girls back to safety and their families.",
-        "url": "https://odishatv.in/odisha/operation-home-coming-berhampur-police-rescue-50-missing-minor-girls-from-odisha-six-other-states-12915573",
+        "title": "Odisha plans Rs 90,000 crore investment for Bhubaneswar-Kataka-Puri-Paradip Economic Region",
+        "summary": "The Odisha government conducted a high-level visioning workshop in Bhubaneswar to develop a comprehensive roadmap for the Bhubaneswar-Kataka-Puri-Paradip Economic Region (BKPPER). The initiative aims to attract Rs 90,000 crore in investment to the region. This strategic planning effort represents a significant economic development initiative for Odisha, focusing on integrated growth across multiple cities and industrial zones. The workshop brought together stakeholders to chart the future direction of this multi-city economic corridor, which is expected to boost industrial activity, employment, and infrastructure development in the state.",
+        "url": "https://odishatv.in/odisha/odisha-plans-rs-90000-crore-investment-for-bhubaneswar-kataka-puri-paradip-economic-region-12918780",
         "source": "Odisha TV",
-        "published_at": "2026-12-16T11:55:00+00:00",
-        "image": "https://img-cdn.publive.online/fit-in/1280x960/filters:format(webp)/odishatv/media/media_files/2026/12/16/badabazar-police-station-berhampur-2026-12-16-17-25-11.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/odisha/1.mp3",
-        "title_hi": "ऑपरेशन होम कमिंग: बेरहामपुर पुलिस ने ओडिशा और छह अन्य राज्यों से 50 लापता नाबालिग लड़कियों को बचाया",
-        "summary_hi": "बेरहामपुर पुलिस ने 22 नवंबर से 15 दिसंबर तक 'ऑपरेशन होम कमिंग' नामक एक विशेष 24-दिवसीय अभियान के दौरान ओडिशा और छह अन्य राज्यों से 50 लापता नाबालिग लड़कियों को सफलतापूर्वक बचाया। यह महत्वपूर्ण कानून प्रवर्तन पहल बाल तस्करी और लापता बच्चों के मामलों को संबोधित करने के लिए राज्य की सीमाओं के पार समन्वित प्रयासों का प्रदर्शन करती है। यह बचाव अभियान बाल संरक्षण और कल्याण के प्रति पुलिस विभाग की प्रतिबद्धता को उजागर करता है, कमजोर लड़कियों को सुरक्षा और उनके परिवारों के पास वापस लाता है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/odisha/1.mp3"
+        "published_at": "2026-12-17T11:47:00+00:00",
+        "image": "https://img-cdn.publive.online/fit-in/1280x960/filters:format(webp)/odishatv/media/media_files/2026/12/17/workshop-for-bhubaneswar-kataka-puri-paradip-economic-region-2026-12-17-17-13-16.png",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/odisha/0.mp3"
       },
       {
         "title": "Odisha hooch deaths: Cong demands total prohibition in state, to launch awareness campaign",
-        "summary": "Following a tragic hooch tragedy in Balasore that claimed at least 42 lives and left approximately 400 others ill, the Congress party has ended a six-day dharna demanding the dismissal of Odisha Excise Minister Prithiviraj Harichandan. The party is calling for total prohibition in the state and plans to launch an awareness campaign addressing the public health crisis. This incident has sparked significant political debate regarding alcohol regulation, enforcement mechanisms, and government accountability in preventing illicit liquor-related deaths.",
+        "summary": "Following a tragic hooch tragedy in Balasore that claimed at least 42 lives and left approximately 400 others ill, the Congress party ended its six-day dharna demanding the dismissal of Odisha Excise Minister Prithiviraj Harichandan. The party is now launching an awareness campaign and demanding total prohibition in the state. This incident has sparked significant political controversy and public health concerns, highlighting the dangers of illicit alcohol consumption. The Congress's sustained protest and subsequent awareness initiative underscore the severity of the crisis and the need for stronger regulatory measures and government accountability regarding alcohol-related deaths in Odisha.",
         "url": "https://www.msn.com/en-in/news/other/odisha-hooch-deaths-cong-demands-total-prohibition-in-state-to-launch-awareness-campaign/ar-AA2jEs3g",
         "source": "Press Trust of India",
-        "published_at": "2026-12-16T12:53:40+00:00",
-        "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jb5dt.img?w=768&h=496&m=6",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/odisha/2.mp3",
-        "title_hi": "ओडिशा में अवैध शराब से मौतें: कांग्रेस राज्य में पूर्ण प्रतिबंध की मांग करती है, जागरूकता अभियान शुरू करेगी",
-        "summary_hi": "बालासोर में एक त्रासदीपूर्ण अवैध शराब की घटना के बाद जिसमें कम से कम 42 लोगों की मृत्यु हुई और लगभग 400 अन्य बीमार पड़े, कांग्रेस पार्टी ने ओडिशा एक्साइज मंत्री प्रिथ्वीराज हरिचंदन के बर्खास्तगी की मांग करते हुए छह दिन का धरना समाप्त किया है। पार्टी राज्य में पूर्ण प्रतिबंध की मांग कर रही है और इस जनस्वास्थ्य संकट को संबोधित करने वाले एक जागरूकता अभियान शुरू करने की योजना बना रही है। इस घटना ने शराब विनियमन, प्रवर्तन तंत्र और अवैध शराब से संबंधित मौतों को रोकने में सरकारी जवाबदेही के संबंध में महत्वपूर्ण राजनीतिक बहस को जन्म दिया है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/odisha/2.mp3"
+        "published_at": "2026-12-16T23:12:00+00:00",
+        "image": "https://cf-images.assettype.com/outlookindia/2026-12-08/241wvymz/Odisha-hooch-tragedy.jpg?w=800&auto=format,compress&fit=max&format=webp&quality=75&dpr=1.0",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/odisha/1.mp3"
       },
       {
-        "title": "3 girls felicitated for stopping their marriages, campaigning against child marriage in Odisha",
-        "summary": "The Ganjam district administration in Odisha has felicitated three teenage girls who successfully stopped their own marriages and are actively campaigning against child marriage practices. This recognition highlights the girls' courage in resisting social pressure and their commitment to advocacy work addressing a persistent social issue. The felicitation underscores the district administration's support for anti-child marriage efforts and recognizes the important role young people play in driving social change and protecting children's rights in their communities.",
-        "url": "https://www.msn.com/en-in/news/other/3-girls-felicitated-for-stopping-their-marriages-campaigning-against-child-marriage-in-odisha/ar-AA2jEJzX",
-        "source": "Press Trust of India",
-        "published_at": "2026-12-16T13:36:27+00:00",
-        "image": "https://www.hindustantimes.com/ht-img/img/2026/09/22/400x225/Cities_Image_Ai_Generated_2_version_1790062416079_y1DW_1790062447010_L0sX_ed9b5eee-44ba-4f65-bb29-aee7b16f9ea7_THhB.png",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/odisha/3.mp3",
-        "title_hi": "ओडिशा में 3 लड़कियों को उनके विवाह रोकने और बाल विवाह के खिलाफ अभियान चलाने के लिए सम्मानित किया गया",
-        "summary_hi": "गंजाम जिला प्रशासन ने ओडिशा में तीन किशोर लड़कियों को सम्मानित किया है जिन्होंने सफलतापूर्वक अपने विवाह को रोका है और बाल विवाह प्रथाओं के खिलाफ सक्रिय रूप से अभियान चला रही हैं। यह मान्यता लड़कियों की सामाजिक दबाव का विरोध करने की साहस और एक स्थायी सामाजिक मुद्दे को संबोधित करने वाले वकालत कार्य के प्रति उनकी प्रतिबद्धता को उजागर करती है। यह सम्मान जिला प्रशासन के बाल विवाह विरोधी प्रयासों के प्रति समर्थन को रेखांकित करता है और अपने समुदायों में सामाजिक परिवर्तन चलाने और बच्चों के अधिकारों की रक्षा करने में युवा लोगों की महत्वपूर्ण भूमिका को मान्यता देता है।",
-        "audio_hi": ""
+        "title": "Odisha's Sandeep Kumar Mahapatra Set to Become Delhi High Court Judge",
+        "summary": "The Supreme Court Collegium has recommended Odisha advocate Sandeep Kumar Mahapatra, along with six others, for appointment as Delhi High Court Judges. This recommendation marks a significant achievement for Mahapatra and represents recognition of his legal expertise and judicial credentials. The appointment, once finalized, will elevate him to one of India's premier judicial institutions. This development is noteworthy for Odisha as it demonstrates the state's contribution to India's higher judiciary. Mahapatra's elevation to the Delhi High Court bench reflects his distinguished legal career and will add to the representation of Odisha-based legal professionals in senior judicial positions.",
+        "url": "https://pragativadi.com/odishas-sandeep-kumar-mahapatra-set-to-become-delhi-high-court-judge/",
+        "source": "Pragativadi",
+        "published_at": "2026-12-17T08:07:00+00:00",
+        "image": "https://pragativadi.com/wp-content/uploads/2026/12/sandeep.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/odisha/2.mp3"
       },
       {
-        "title": "Odisha plans 20 wind power projects to boost renewable energy capacity",
-        "summary": "Odisha has proposed twenty wind power projects to enhance the state's renewable energy capacity and meet green energy objectives. This strategic initiative reflects the state's commitment to sustainable energy development and reducing dependence on conventional power sources. The wind power expansion represents a significant step toward achieving renewable energy targets and supporting India's broader climate and environmental goals while potentially creating economic opportunities through clean energy infrastructure development in the state.",
-        "url": "https://www.msn.com/en-in/news/other/odisha-plans-20-wind-power-projects-to-boost-renewable-energy-capacity/ar-AA2jHq34?ocid=BingNewsVerp",
-        "source": "News18 on MSN",
-        "published_at": "2026-10-25T16:22:27+00:00",
-        "image": "https://www.bing.com/th?id=ONUT.kwZnWtWniw-vvJGeHuqHqg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/odisha/4.mp3",
-        "title_hi": "ओडिशा नवीकरणीय ऊर्जा क्षमता बढ़ाने के लिए 20 पवन ऊर्जा परियोजनाओं की योजना बना रहा है",
-        "summary_hi": "ओडिशा ने राज्य की नवीकरणीय ऊर्जा क्षमता बढ़ाने और हरित ऊर्जा उद्देश्यों को पूरा करने के लिए बीस पवन ऊर्जा परियोजनाओं का प्रस्ताव दिया है। यह रणनीतिक पहल टिकाऊ ऊर्जा विकास के प्रति राज्य की प्रतिबद्धता और पारंपरिक बिजली स्रोतों पर निर्भरता को कम करने को दर्शाती है। पवन ऊर्जा विस्तार नवीकरणीय ऊर्जा लक्ष्यों को प्राप्त करने की दिशा में एक महत्वपूर्ण कदम है और भारत के व्यापक जलवायु और पर्यावरणीय लक्ष्यों का समर्थन करते हुए राज्य में स्वच्छ ऊर्जा बुनियादी ढांचे के विकास के माध्यम से आर्थिक अवसर पैदा करने की संभावना है।",
-        "audio_hi": ""
+        "title": "NALCO Commissions Sana Kerjang Railway Siding in Odisha to Strengthen Coal Transportation",
+        "summary": "National Aluminium Company Limited (NALCO) has successfully commissioned the Sana Kerjang Railway Siding near its Smelter and Power Complex in Angul, Odisha. This infrastructure development is designed to strengthen and streamline coal transportation for the company's operations. The commissioning of this railway siding represents an important milestone in enhancing NALCO's logistics capabilities and operational efficiency. The new facility will facilitate better connectivity and reduce transportation costs for coal supply to the aluminum production facility. This infrastructure investment demonstrates NALCO's commitment to improving its supply chain management and supporting industrial operations in Odisha's mineral-rich Angul district.",
+        "url": "https://indianmasterminds.com/news/nalco-commissions-sana-kerjang-railway-siding-odisha-259147/",
+        "source": "Indian Masterminds",
+        "published_at": "2026-12-17T10:34:00+00:00",
+        "image": "https://indianmasterminds.com/wp-content/uploads/2026/12/NALCO-Sana-Kerjang-Railway-Siding.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/odisha/3.mp3"
+      },
+      {
+        "title": "Odisha Police Plans Multi-Layered Security for India-Sri Lanka T20I at Barabati Stadium",
+        "summary": "Odisha Police has initiated comprehensive security preparations for the second T20 International cricket match between India and Sri Lanka scheduled at Barabati Stadium in Cuttack on December 17. The police department is implementing multi-layered security measures to ensure the safety of spectators, players, and officials during the high-profile international cricket fixture. This security planning reflects the importance of the match and the need to manage large crowds expected at the venue. The multi-layered approach includes various security protocols and coordination mechanisms to prevent any untoward incidents. The preparations demonstrate Odisha's readiness to host major international sporting events while maintaining public safety and order.",
+        "url": "https://indianmasterminds.com/news/odisha-police-security-india-sri-lanka-t20-cuttack-259105/",
+        "source": "Indian Masterminds",
+        "published_at": "2026-12-17T08:57:00+00:00",
+        "image": "https://indianmasterminds.com/wp-content/uploads/2026/12/Odisha-T20-Match-Security.jpeg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/odisha/4.mp3"
       }
     ],
     "sports": [
       {
-        "title": "Scheffler matches Tiger with 5th straight PGA Tour Player of Year award",
-        "summary": "World No. 1 golfer Scottie Scheffler has been voted PGA Tour Player of the Year for the fifth consecutive season, equaling Tiger Woods' record for the longest consecutive streak in winning the Jack Nicklaus Award. This achievement underscores Scheffler's dominance in professional golf over the past five years, establishing him among the sport's all-time greats. The recognition reflects his consistent excellence and performance across PGA Tour events, cementing his status as one of the most accomplished players in contemporary golf.",
-        "url": "https://www.espn.com/golf/story/_/id/50797787/scheffler-matches-woods-5th-straight-pga-tour-player-year",
+        "title": "Sources: NBA to award Vegas, Seattle franchises to Walmart heiress, Kraken owner",
+        "summary": "The NBA is expected to approve expansion franchises for Las Vegas and Seattle, marking significant league growth. Nancy Walton Laurie, Walmart heiress, and her husband will own the Las Vegas expansion team, while Samantha Holloway, owner of the NHL's Kraken, will lead the Seattle franchise. This expansion represents the NBA's first new teams in decades and signals the league's continued geographic expansion strategy. The approval process involves ownership group vetting and league governance considerations. These new franchises will join the existing 30 NBA teams, reshaping the competitive landscape and expanding the league's market reach to major metropolitan areas.",
+        "url": "https://www.espn.com/nba/story/_/id/50801981/nba-award-vegas-seattle-franchises-walmart-heiress-kraken-owner",
         "source": "ESPN",
-        "published_at": "Wed, 16 Dec 2026 11:01:56 EST",
+        "published_at": "Thu, 17 Dec 2026 02:19:37 EST",
         "image": "",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/sports/0.mp3",
-        "title_hi": "शेफलर ने टाइगर के साथ लगातार पांचवीं बार पीजीए टूर प्लेयर ऑफ द ईयर अवार्ड जीता",
-        "summary_hi": "विश्व नंबर 1 गोल्फर स्कॉटी शेफलर को लगातार पांचवीं बार पीजीए टूर प्लेयर ऑफ द ईयर के लिए चुना गया है, जिससे वह टाइगर वुड्स के जैक निकलॉस अवार्ड में लगातार जीत की सबसे लंबी स्ट्रीक के रिकॉर्ड के बराबर हो गए हैं। यह उपलब्धि पिछले पांच वर्षों में शेफलर के पेशेवर गोल्फ में प्रभुत्व को दर्शाती है और उन्हें खेल के सर्वकालीन महान खिलाड़ियों में स्थापित करती है। यह सम्मान पीजीए टूर इवेंट्स में उनकी सुसंगत उत्कृष्टता और प्रदर्शन को दर्शाता है, जो समकालीन गोल्फ में सबसे सफल खिलाड़ियों में से एक के रूप में उनकी स्थिति को मजबूत करता है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/sports/0.mp3"
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/sports/0.mp3"
       },
       {
-        "title": "DOJ: Ex-Lakers asst. Jones sold injury info from Lue without Clips coach knowing",
-        "summary": "Former NBA assistant coach Damon Jones obtained confidential injury information from Los Angeles Clippers head coach Ty Lue and sold it to gamblers without Lue's knowledge or consent, according to court documents filed by the Department of Justice. This case represents a serious breach of trust and integrity within professional basketball, involving the unauthorized sale of sensitive team information for gambling purposes. The incident highlights vulnerabilities in protecting confidential sports data and raises concerns about potential corruption within NBA coaching staff and front offices.",
-        "url": "https://www.espn.com/nba/story/_/id/50794684/dojjones-sold-injury-info-lue-knowledge",
+        "title": "Nuggets trading Gordon to Clippers for Hachimura, Jones, Dunn",
+        "summary": "The Denver Nuggets have completed a significant trade with the Los Angeles Clippers, sending Aaron Gordon, Zeke Nnaji, a 2031 first-round pick, and a 2032 second-round pick in exchange for Rui Hachimura, Derrick Jones Jr., and Kris Dunn. This mid-season trade represents a notable roster restructuring for both Western Conference contenders. The Nuggets acquire additional depth and defensive versatility while moving veteran talent. The Clippers gain established players to bolster their championship aspirations. Such trades reshape team dynamics and playoff positioning during the competitive season, affecting both teams' championship prospects and roster construction strategies moving forward.",
+        "url": "https://www.espn.com/nba/story/_/id/50805584/sources-nuggets-trading-gordon-clippers-three-players",
         "source": "ESPN",
-        "published_at": "Wed, 16 Dec 2026 11:01:56 EST",
+        "published_at": "Thu, 17 Dec 2026 02:19:37 EST",
         "image": "",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/sports/1.mp3",
-        "title_hi": "डीओजे: पूर्व लेकर्स सहायक कोच जोन्स ने लू की जानकारी के बिना क्लिपर्स कोच से चोट की जानकारी बेची",
-        "summary_hi": "पूर्व एनबीए सहायक कोच डेमन जोन्स ने लॉस एंजिल्स क्लिपर्स के मुख्य कोच टाई लू से गोपनीय चोट की जानकारी प्राप्त की और इसे लू की जानकारी या सहमति के बिना जुआरियों को बेच दिया, जैसा कि न्याय विभाग द्वारा दायर अदालती दस्तावेजों में कहा गया है। यह मामला पेशेवर बास्केटबॉल में विश्वास और सत्यनिष्ठा का एक गंभीर उल्लंघन है, जिसमें जुए के उद्देश्यों के लिए संवेदनशील टीम की जानकारी की अनधिकृत बिक्री शामिल है। यह घटना गोपनीय खेल डेटा की सुरक्षा में कमजोरियों को उजागर करती है और एनबीए कोचिंग स्टाफ और फ्रंट ऑफिस में संभावित भ्रष्टाचार के बारे में चिंताएं बढ़ाती है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/sports/1.mp3"
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/sports/1.mp3"
       },
       {
-        "title": "House passes amended Protect College Sports Act in bid to 'restore stability'",
-        "summary": "The U.S. House of Representatives passed an amended version of the Protect College Sports Act by a vote of 218-205, advancing the legislation to the Senate for approval before it can become law. The bill aims to restore stability to college athletics, addressing ongoing concerns about player compensation, transfer rules, and the structure of collegiate sports. This legislative effort represents a significant attempt to regulate and standardize college sports governance following years of legal challenges and organizational upheaval in the NCAA system.",
-        "url": "https://www.espn.com/college-sports/story/_/id/50794272/house-passes-protect-college-sports-act-bid-restore-stability",
+        "title": "Texas Tech would forfeit CFP game if ineligible QB Castellanos plays, committee says",
+        "summary": "The College Football Playoff committee is strongly considering requiring Texas Tech to forfeit its first-round game against Miami on Saturday if the Red Raiders play quarterback Thomas Castellanos while he remains ruled ineligible by the NCAA. This unprecedented enforcement measure highlights the committee's commitment to eligibility compliance and competitive integrity. The situation creates a significant dilemma for Texas Tech's coaching staff, forcing them to choose between playing their starting quarterback or risking forfeiture of a playoff game. The potential forfeit would represent a dramatic consequence for NCAA rule violations and underscores the high stakes of playoff competition and regulatory enforcement in college football.",
+        "url": "https://www.espn.com/college-football/story/_/id/50800050/texas-tech-forfeit-cfp-game-ineligible-castellanos-plays",
         "source": "ESPN",
-        "published_at": "Wed, 16 Dec 2026 11:01:56 EST",
+        "published_at": "Thu, 17 Dec 2026 02:19:37 EST",
         "image": "",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/sports/2.mp3",
-        "title_hi": "हाउस ने संशोधित प्रोटेक्ट कॉलेज स्पोर्ट्स एक्ट को 'स्थिरता बहाल करने' के लिए पारित किया",
-        "summary_hi": "यूएस हाउस ऑफ रिप्रेजेंटेटिव्स ने प्रोटेक्ट कॉलेज स्पोर्ट्स एक्ट के संशोधित संस्करण को 218-205 के वोट से पारित किया, जिससे यह विधेयक सीनेट में कानून बनने से पहले अनुमोदन के लिए आगे बढ़ गया। यह विधेयक कॉलेज एथलेटिक्स में स्थिरता बहाल करने का लक्ष्य रखता है, खिलाड़ी मुआवजे, ट्रांसफर नियमों और कॉलेजिएट खेलों की संरचना के बारे में चल रही चिंताओं को संबोधित करता है। यह विधायी प्रयास एनसीएए सिस्टम में वर्षों की कानूनी चुनौतियों और संगठनात्मक उथल-पुथल के बाद कॉलेज खेलों के शासन को विनियमित और मानकीकृत करने का एक महत्वपूर्ण प्रयास है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/sports/2.mp3"
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/sports/2.mp3"
       },
       {
-        "title": "Sources: Ex-Giants HC Judge leaves Ole Miss, rejoins Kiffin as LSU's new OC",
-        "summary": "Former New York Giants head coach Joe Judge is departing his position at Ole Miss to rejoin Lane Kiffin as LSU's offensive coordinator for the upcoming season, according to ESPN sources. This coaching move reunites Judge and Kiffin, bringing Judge's NFL experience to the college football level at LSU. The appointment strengthens LSU's offensive coaching staff as the program seeks to improve its performance and compete at the highest level of college football under Kiffin's leadership.",
-        "url": "https://www.espn.com/college-football/story/_/id/50798513/sources-ex-giants-hc-joe-judge-rejoins-lane-kiffin-lsu",
+        "title": "Crump-led Duke ends UCLA's 41-game win streak",
+        "summary": "No. 16 Duke defeated No. 10 UCLA 65-56 on Wednesday night, ending the Bruins' impressive 41-game winning streak. Led by Aaliyah Crump's performance, Duke delivered a dominant defensive effort to halt UCLA's remarkable run of consecutive victories. The victory represents a significant achievement for the Blue Devils and marks a turning point in women's college basketball this season. UCLA's 41-game streak was one of the longest active winning streaks in college sports, making its conclusion a notable moment. The loss reshapes the competitive landscape in women's college basketball and demonstrates Duke's capability to compete against top-ranked programs during the regular season.",
+        "url": "https://www.espn.com/womens-college-basketball/story/_/id/50805154/aaliyah-crump-duke-end-ucla-41-game-winning-streak",
         "source": "ESPN",
-        "published_at": "Wed, 16 Dec 2026 11:01:56 EST",
+        "published_at": "Thu, 17 Dec 2026 02:19:37 EST",
         "image": "",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/sports/3.mp3",
-        "title_hi": "स्रोत: पूर्व जायंट्स हेड कोच जज ओले मिस छोड़ते हैं, किफिन के साथ एलएसयू के नए ऑफेंसिव कोऑर्डिनेटर के रूप में शामिल होते हैं",
-        "summary_hi": "पूर्व न्यूयॉर्क जायंट्स मुख्य कोच जो जज ओले मिस में अपनी स्थिति छोड़ रहे हैं और आने वाले सीजन के लिए एलएसयू के आक्रमणकारी समन्वयक के रूप में लेन किफिन के साथ फिर से शामिल हो रहे हैं, ईएसपीएन स्रोतों के अनुसार। यह कोचिंग कदम जज और किफिन को फिर से जोड़ता है, जज के एनएफएल अनुभव को किफिन के नेतृत्व में एलएसयू में कॉलेज फुटबॉल स्तर पर लाता है। यह नियुक्ति एलएसयू के आक्रमणकारी कोचिंग स्टाफ को मजबूत करती है क्योंकि कार्यक्रम अपने प्रदर्शन में सुधार करना चाहता है और कॉलेज फुटबॉल के सर्वोच्च स्तर पर प्रतिस्पर्धा करना चाहता है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/sports/3.mp3"
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/sports/3.mp3"
       },
       {
-        "title": "Lillard says he doesn't have blood clot as NBA reviews Blazers star's health",
-        "summary": "Portland Trail Blazers guard Damian Lillard has stated he does not have a blood clot following reports that the NBA was evaluating him for a potential blood clot condition. Lillard indicated he is ready to play despite the health concerns that prompted the league's review. The situation underscores ongoing health monitoring protocols within the NBA and the importance of player wellness, particularly for star athletes managing potential medical complications during the demanding professional basketball season.",
-        "url": "https://www.espn.com/nba/story/_/id/50795368/blazers-damian-lillard-says-blood-clot",
+        "title": "Creditors file $15.7M involuntary bankruptcy petition vs. Mayweather",
+        "summary": "Three creditors have filed a $15.7 million involuntary bankruptcy petition against boxer Floyd Mayweather Jr. over unpaid debts, marking a significant financial and legal challenge for the retired champion. The involuntary bankruptcy filing represents a serious financial situation requiring court intervention and potential asset liquidation. Mayweather, one of boxing's highest-earning athletes historically, faces legal proceedings to address outstanding financial obligations. Such bankruptcy actions typically involve creditor claims, asset evaluation, and debt restructuring processes. The filing highlights financial complications that can arise even for prominent athletes with substantial career earnings, demonstrating the importance of financial management and debt obligations regardless of past income levels.",
+        "url": "https://www.espn.com/boxing/story/_/id/50800424/creditors-file-157m-bankruptcy-petition-vs-floyd-mayweather",
         "source": "ESPN",
-        "published_at": "Wed, 16 Dec 2026 11:01:56 EST",
+        "published_at": "Thu, 17 Dec 2026 02:19:37 EST",
         "image": "",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/sports/4.mp3",
-        "title_hi": "लिलार्ड कहते हैं कि उन्हें रक्त का थक्का नहीं है क्योंकि एनबीए ब्लेजर्स स्टार के स्वास्थ्य की समीक्षा करता है",
-        "summary_hi": "पोर्टलैंड ट्रेल ब्लेजर्स गार्ड डेमियन लिलार्ड ने कहा है कि उन्हें रक्त का थक्का नहीं है, इसके बाद रिपोर्ट आई कि एनबीए संभावित रक्त के थक्के की स्थिति के लिए उनका मूल्यांकन कर रहा था। लिलार्ड ने संकेत दिया कि वह स्वास्थ्य संबंधी चिंताओं के बावजूद खेलने के लिए तैयार हैं जिन्होंने लीग की समीक्षा को प्रेरित किया। यह स्थिति एनबीए के भीतर चल रहे स्वास्थ्य निगरानी प्रोटोकॉल और खिलाड़ी कल्याण के महत्व को रेखांकित करती है, विशेष रूप से स्टार एथलीटों के लिए जो पेशेवर बास्केटबॉल के मांग वाले सीजन के दौरान संभावित चिकित्सा जटिलताओं का प्रबंधन कर रहे हैं।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/sports/4.mp3"
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/sports/4.mp3"
       }
     ],
     "cricket": [
       {
-        "title": "Matheesha Pathirana becomes most expensive player in IPL auction history",
-        "summary": "Sri Lankan cricketer Matheesha Pathirana set a new IPL auction record, fetching Rs 28 crore from a franchise in the 2027 mini-auction held in Goa. The record-breaking purchase highlights the premium placed on specialist bowlers in the tournament. Ben Stokes also made a significant return to the IPL after his absence since 2023, being purchased by Kolkata Knight Riders for Rs 14 crore. The auction reshaped all ten franchises with multiple high-value acquisitions, reflecting teams' strategic priorities for the upcoming season and the continued globalization of Indian Premier League talent acquisition.",
-        "url": "https://www.cricinfo.com/ci/content/story/1567177.html?ex_cid=OTC-RSS",
+        "title": "Openers hand England dominant start",
+        "summary": "England's opening partnership of Ben Duckett and Emilio Gay provided a strong foundation for the visitors, with both batsmen reaching fifty as the team reached lunch unscathed on the first day of their Test match. This dominant start demonstrates England's intent and batting depth in the opening session, establishing a positive platform for accumulating a substantial first-innings total. The partnership's success against the opposition bowling attack suggests England's openers are well-prepared and executing their game plan effectively, setting a constructive tone for the remainder of the innings and potentially putting pressure on the opposition's bowling resources.",
+        "url": "https://www.cricinfo.com/ci/content/story/1567457.html?ex_cid=OTC-RSS",
         "source": "Cricket news from Cricinfo.com",
-        "published_at": "Wed, 16 Dec 2026 15:10:28 GMT",
-        "image": "http://p.imgci.com/db/PICTURES/CMS/415900/415974.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/cricket/0.mp3",
-        "title_hi": "मथीशा पठिराना आईपीएल नीलामी इतिहास में सबसे महंगे खिलाड़ी बने",
-        "summary_hi": "श्रीलंकाई क्रिकेटर मथीशा पठिराना ने आईपीएल नीलामी में एक नया रिकॉर्ड स्थापित किया, गोवा में आयोजित 2027 मिनी-नीलामी में एक फ्रेंचाइजी से 28 करोड़ रुपये में खरीदे गए। यह रिकॉर्ड-तोड़ खरीद टूर्नामेंट में विशेषज्ञ गेंदबाजों पर दिए जाने वाले प्रीमियम को दर्शाती है। बेन स्टोक्स ने भी 2023 के बाद अपनी अनुपस्थिति के बाद आईपीएल में एक महत्वपूर्ण वापसी की, कोलकाता नाइट राइडर्स द्वारा 14 करोड़ रुपये में खरीदे गए। नीलामी ने सभी दस फ्रेंचाइजियों को कई उच्च-मूल्य की खरीद के साथ पुनर्गठित किया, जो आने वाले सीजन के लिए टीमों की रणनीतिक प्राथमिकताओं और भारतीय प्रीमियर लीग प्रतिभा अधिग्रहण के निरंतर वैश्वीकरण को दर्शाता है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/cricket/0.mp3"
+        "published_at": "Thu, 17 Dec 2026 10:34:42 GMT",
+        "image": "http://p.imgci.com/db/PICTURES/CMS/426400/426427.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/cricket/0.mp3"
       },
       {
-        "title": "Siddharth Joon breaks IPL auction record for most expensive uncapped player",
-        "summary": "Uncapped Indian wicket-keeper Siddharth Joon was purchased by Lucknow Super Giants for Rs 19.75 crore, establishing a new record for the highest price paid for an uncapped player in IPL auction history. This surpassed the previous record held by Andhra legspinner B Yeswanth, who was sold to Sunrisers Hyderabad for Rs 15.25 crore. Joon's record-breaking acquisition demonstrates franchises' willingness to invest heavily in emerging Indian talent with significant potential. The 2027 IPL auction saw multiple record-breaking purchases across various categories, reshaping squad compositions and reflecting evolving team strategies in the tournament.",
-        "url": "https://www.cricinfo.com/ci/content/story/1567274.html?ex_cid=OTC-RSS",
+        "title": "Starc brings Australia back after Latham and Conway hit fifties",
+        "summary": "New Zealand dominated the early exchanges of the Adelaide Test with Tom Latham scoring 82 and Devon Conway contributing 61 runs, establishing a strong batting position. However, Australia's Mitchell Starc delivered an effective bowling performance that helped the home side claw back into the match after New Zealand's strong start. This momentum shift highlights the competitive nature of the Test, with both teams demonstrating their capabilities. The balance between New Zealand's solid batting foundation and Australia's bowling response sets up an intriguing contest, with the match remaining finely poised as both teams vie for control.",
+        "url": "https://www.cricinfo.com/ci/content/story/1567400.html?ex_cid=OTC-RSS",
         "source": "Cricket news from Cricinfo.com",
-        "published_at": "Wed, 16 Dec 2026 14:01:20 GMT",
-        "image": "http://p.imgci.com/db/PICTURES/CMS/425800/425888.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/cricket/1.mp3",
-        "title_hi": "सिद्धार्थ जून आईपीएल नीलामी में सबसे महंगे अनकैप्ड खिलाड़ी का रिकॉर्ड तोड़ते हैं",
-        "summary_hi": "अनकैप्ड भारतीय विकेटकीपर सिद्धार्थ जून को लखनऊ सुपर जायंट्स द्वारा 19.75 करोड़ रुपये में खरीदा गया, जिससे आईपीएल नीलामी इतिहास में अनकैप्ड खिलाड़ी के लिए सर्वोच्च कीमत का नया रिकॉर्ड स्थापित हुआ। यह आंध्र लेगस्पिनर बी येस्वंत द्वारा पहले रखे गए रिकॉर्ड को पार करता है, जिन्हें सनराइजर्स हैदराबाद द्वारा 15.25 करोड़ रुपये में बेचा गया था। जून की रिकॉर्ड-तोड़ खरीद फ्रेंचाइजियों की महत्वपूर्ण संभावना वाली उभरती भारतीय प्रतिभा में भारी निवेश करने की इच्छा को प्रदर्शित करती है। 2027 आईपीएल नीलामी में विभिन्न श्रेणियों में कई रिकॉर्ड-तोड़ खरीद देखी गईं, जिससे स्क्वाड संरचना को पुनर्गठित किया गया और टूर्नामेंट में विकसित होती टीम रणनीतियों को दर्शाया गया।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/cricket/1.mp3"
+        "published_at": "Thu, 17 Dec 2026 08:36:38 GMT",
+        "image": "http://p.imgci.com/db/PICTURES/CMS/426700/426771.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/cricket/1.mp3"
       },
       {
-        "title": "Harmanpreet Kaur century puts India 1-0 up",
-        "summary": "India secured a dominant 80-run victory over South Africa in the opening match of their three-match ODI series in Paarl, with captain Harmanpreet Kaur scoring an unbeaten century. Kaur's ninth ODI century marked a strong return to form for the former captain. India's bowling attack proved decisive, with N Shree Charani and Sayali Satghare each claiming three wickets to restrict South Africa's chase. The victory gave India a 1-0 series lead against the reigning World Test champions, demonstrating their competitive strength in the ODI format and setting a positive tone for the remainder of the series.",
-        "url": "https://www.cricinfo.com/ci/content/story/1567340.html?ex_cid=OTC-RSS",
+        "title": "Tribe makes Test debut at Wanderers as Smith is ruled out with illness",
+        "summary": "England faced further squad upheaval as 22-year-old Tribe made a last-minute Test debut at the Wanderers, stepping in after Steve Smith was ruled out due to illness. This unexpected change reflects the challenges teams face managing player availability during international cricket schedules. Tribe's debut represents an opportunity for the young player to showcase his abilities at the highest level, though the circumstances highlight the unpredictability of Test cricket and the importance of squad depth. The absence of an established player like Smith necessitated this promotion, adding an element of uncertainty to England's team composition for this crucial match.",
+        "url": "https://www.cricinfo.com/ci/content/story/1567431.html?ex_cid=OTC-RSS",
         "source": "Cricket news from Cricinfo.com",
-        "published_at": "Wed, 16 Dec 2026 15:55:10 GMT",
-        "image": "http://p.imgci.com/db/PICTURES/CMS/426700/426720.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/cricket/2.mp3",
-        "title_hi": "हरमनप्रीत कौर की शतक से भारत 1-0 आगे",
-        "summary_hi": "भारत ने पारल में दक्षिण अफ्रीका के खिलाफ अपनी तीन मैचों की वनडे सीरीज के उद्घाटन मैच में 80 रन से प्रभावशाली जीत हासिल की, कप्तान हरमनप्रीत कौर ने एक अपराजेय शतक बनाया। कौर की नौवीं वनडे शतक पूर्व कप्तान के लिए फॉर्म में एक मजबूत वापसी को चिह्नित करती है। भारत के गेंदबाजी हमले ने निर्णायक साबित हुए, एन श्री चारणी और सायली सतघरे ने प्रत्येक ने तीन विकेट लेकर दक्षिण अफ्रीका के पीछा को सीमित किया। यह जीत भारत को विश्व टेस्ट चैंपियन के खिलाफ 1-0 की सीरीज लीड दिलाती है, जो वनडे प्रारूप में उनकी प्रतिस्पर्धी शक्ति को प्रदर्शित करती है और सीरीज के बाकी हिस्से के लिए सकारात्मक माहौल बनाती है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/cricket/2.mp3"
+        "published_at": "Thu, 17 Dec 2026 08:25:26 GMT",
+        "image": "http://p.imgci.com/db/PICTURES/CMS/426700/426788.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/cricket/2.mp3"
       },
       {
-        "title": "How Sonny Baker became the IPL's highest-paid Englishman",
-        "summary": "English fast bowler Sonny Baker secured a record-breaking IPL contract worth Rs 24 crore, becoming the highest-paid English player in the tournament's history. Despite initial hesitation regarding workload management concerns, Baker ultimately decided to participate in the auction and received the lucrative offer. His signing represents a significant investment by an IPL franchise in English fast-bowling talent. The deal carries implications for Baker's availability for England's upcoming Ashes series, as the IPL schedule may conflict with international commitments, potentially disrupting his preparation for the marquee Test series against Australia next summer.",
-        "url": "https://www.cricinfo.com/ci/content/story/1567339.html?ex_cid=OTC-RSS",
+        "title": "Rohit 179 makes it 1-1 after India survive Wellalage scare",
+        "summary": "India leveled their three-match ODI series against Sri Lanka at 1-1 with a total of 397 runs, anchored by Rohit Sharma's commanding 179-run innings. Despite a late-innings slowdown where India managed only 125 runs in the final 16 overs, their total proved sufficient to secure victory. Sri Lanka's Wellalage mounted a spirited challenge with 94 runs, but ultimately fell short in the chase. Rohit's century demonstrated his batting prowess and ability to construct a substantial innings, while India's resilience in defending their total despite the middle-order struggles showcased their competitive strength in the series.",
+        "url": "https://www.cricinfo.com/ci/content/story/1567361.html?ex_cid=OTC-RSS",
         "source": "Cricket news from Cricinfo.com",
-        "published_at": "Wed, 16 Dec 2026 15:58:13 GMT",
-        "image": "http://p.imgci.com/db/PICTURES/CMS/420200/420253.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/cricket/3.mp3",
-        "title_hi": "सोनी बेकर आईपीएल के सबसे अधिक वेतन वाले अंग्रेज कैसे बने",
-        "summary_hi": "अंग्रेज तेज गेंदबाज सोनी बेकर ने 24 करोड़ रुपये की रिकॉर्ड-तोड़ आईपीएल अनुबंध सुरक्षित किया, जिससे टूर्नामेंट के इतिहास में सबसे अधिक वेतन वाले अंग्रेज खिलाड़ी बन गए। कार्यभार प्रबंधन संबंधी चिंताओं के संबंध में प्रारंभिक संकोच के बावजूद, बेकर ने अंततः नीलामी में भाग लेने का निर्णय लिया और आकर्षक प्रस्ताव प्राप्त किया। उनके हस्ताक्षर एक आईपीएल फ्रेंचाइजी द्वारा अंग्रेज तेज गेंदबाजी प्रतिभा में एक महत्वपूर्ण निवेश का प्रतिनिधित्व करते हैं। यह सौदा बेकर की इंग्लैंड की आने वाली एशेज सीरीज के लिए उपलब्धता के लिए निहितार्थ रखता है, क्योंकि आईपीएल शेड्यूल अंतर्राष्ट्रीय प्रतिबद्धताओं के साथ टकरा सकता है, संभवतः अगली गर्मी में ऑस्ट्रेलिया के खिलाफ प्रतिष्ठित टेस्ट सीरीज की तैयारी को बाधित कर सकता है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/cricket/3.mp3"
+        "published_at": "Wed, 16 Dec 2026 18:15:23 GMT",
+        "image": "http://p.imgci.com/db/PICTURES/CMS/426700/426710.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/cricket/3.mp3"
       },
       {
-        "title": "'Doors to IPL and BCCI closed forever' - BCCI secretary on Jansen, Marsh, Livingstone",
-        "summary": "BCCI Secretary Devajit Saikia announced strict sanctions against foreign players who breach contracts or withdraw from IPL commitments at the last moment, stating their doors will be \"closed forever\" to future participation. The statement specifically referenced players including Marco Jansen, Mitchell Marsh, and Liam Livingstone who failed to honor their IPL obligations. Saikia indicated these bans would extend to other BCCI-backed leagues beyond the IPL. The announcement represents a significant enforcement action by Indian cricket's governing body to maintain contractual integrity and deter future breaches, establishing clear consequences for players who renege on their commitments to the tournament.",
-        "url": "https://www.cricinfo.com/ci/content/story/1567273.html?ex_cid=OTC-RSS",
+        "title": "Mark Alleyne departs as Gloucestershire head coach",
+        "summary": "Mark Alleyne has stepped down as Gloucestershire head coach following a mixed tenure with the county. During his leadership, Alleyne oversaw the team's success in the 2024 Blast competition, demonstrating his ability to guide the side in shorter formats. However, the club's disappointing Championship campaign, which resulted in finishing with the wooden spoon, highlighted struggles in the longer format. Alleyne's departure reflects the challenging nature of county cricket management, where success in one competition must be balanced against performance across all formats. His exit marks a significant change in Gloucestershire's coaching structure as the club seeks to improve its Championship standing.",
+        "url": "https://www.cricinfo.com/ci/content/story/1567453.html?ex_cid=OTC-RSS",
         "source": "Cricket news from Cricinfo.com",
-        "published_at": "Wed, 16 Dec 2026 10:34:34 GMT",
-        "image": "http://p.imgci.com/db/PICTURES/CMS/394600/394695.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/cricket/4.mp3",
-        "title_hi": "'आईपीएल और बीसीसीआई के दरवाजे हमेशा के लिए बंद' - जानसेन, मार्श, लिविंगस्टोन पर बीसीसीआई सचिव",
-        "summary_hi": "बीसीसीआई सचिव देवजीत सैकिया ने विदेशी खिलाड़ियों के खिलाफ कड़े प्रतिबंध की घोषणा की जो अनुबंध का उल्लंघन करते हैं या अंतिम समय में आईपीएल प्रतिबद्धताओं से पीछे हटते हैं, यह कहते हुए कि भविष्य की भागीदारी के लिए उनके दरवाजे 'हमेशा के लिए बंद' होंगे। यह बयान विशेष रूप से मार्को जानसेन, मिशेल मार्श और लियाम लिविंगस्टोन सहित खिलाड़ियों का संदर्भ देता है जिन्होंने अपनी आईपीएल बाध्यताओं को पूरा नहीं किया। सैकिया ने संकेत दिया कि ये प्रतिबंध आईपीएल से परे अन्य बीसीसीआई-समर्थित लीगों तक विस्तारित होंगे। यह घोषणा भारतीय क्रिकेट के शासी निकाय द्वारा अनुबंध अखंडता बनाए रखने और भविष्य के उल्लंघनों को रोकने के लिए एक महत्वपूर्ण प्रवर्तन कार्रवाई का प्रतिनिधित्व करती है, जो उन खिलाड़ियों के लिए स्पष्ट परिणाम स्थापित करती है जो टूर्नामेंट के लिए अपनी प्रतिबद्धताओं से पीछे हटते हैं।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/cricket/4.mp3"
+        "published_at": "Thu, 17 Dec 2026 10:20:55 GMT",
+        "image": "http://p.imgci.com/db/PICTURES/CMS/402900/402934.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/cricket/4.mp3"
       }
     ],
     "usa_stock": [
       {
-        "title": "Micron's stock zooms as the company reveals an $8.5 billion chip deal with Apple",
-        "summary": "Micron Technology announced an $8.5 billion chip deal with Apple, causing the company's stock to surge. The agreement is significant as Apple has previously cited rising memory-chip costs as a factor weighing on its profitability. This major contract represents a substantial commitment from the iPhone maker to secure memory chips from Micron, potentially providing the chipmaker with stable revenue and demonstrating strong demand for advanced memory solutions in the consumer electronics sector.",
-        "url": "https://www.marketwatch.com/story/microns-stock-zooms-higher-as-the-company-reveals-an-8-5-billion-chip-deal-with-apple-1fe7bc7a?mod=mw_rss_topstories",
+        "title": "Moderna's stock soars as cancer vaccine developed with Merck shows 'encouraging' results in bladder cancer",
+        "summary": "Moderna and Merck announced encouraging Phase 2 trial results for a jointly developed cancer vaccine targeting bladder cancer, driving Moderna's stock higher. The positive data represents a significant milestone in the companies' collaboration on immunotherapy treatments. Cancer vaccines represent a growing area of pharmaceutical development, with successful clinical trial results typically generating investor enthusiasm and potentially opening new revenue streams for both companies involved in the research and development effort.",
+        "url": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
         "source": "MarketWatch.com - Top Stories",
-        "published_at": "Wed, 16 Dec 2026 14:43:00 GMT",
-        "image": "https://images.mktw.net/im-55546163",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa_stock/0.mp3",
-        "title_hi": "माइक्रॉन का स्टॉक आसमान छूता है क्योंकि कंपनी ने Apple के साथ $8.5 बिलियन की चिप डील का खुलासा किया",
-        "summary_hi": "माइक्रॉन टेक्नोलॉजी ने Apple के साथ $8.5 बिलियन की चिप डील की घोषणा की, जिससे कंपनी का स्टॉक तेजी से बढ़ा। यह समझौता महत्वपूर्ण है क्योंकि Apple ने पहले मेमोरी-चिप की बढ़ती लागत को अपनी लाभप्रदता को प्रभावित करने वाले कारक के रूप में उद्धृत किया है। यह प्रमुख अनुबंध iPhone निर्माता की ओर से माइक्रॉन से मेमोरी चिप सुरक्षित करने के लिए एक बड़ी प्रतिबद्धता का प्रतिनिधित्व करता है, जो चिपमेकर को स्थिर राजस्व प्रदान कर सकता है और उपभोक्ता इलेक्ट्रॉनिक्स क्षेत्र में उन्नत मेमोरी समाधानों की मजबूत मांग को प्रदर्शित करता है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/usa_stock/0.mp3"
+        "published_at": "Thu, 17 Dec 2026 11:55:00 GMT",
+        "image": "https://images.mktw.net/im-463582",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa_stock/0.mp3"
       },
       {
-        "title": "Nvidia's stock rallies, but the company's challenges are mounting",
-        "summary": "Despite stock gains, Nvidia faces mounting challenges that could concern investors. Reports indicate a new investigation by the New York attorney general is underway, and additional extramarital relationships involving CEO Jensen Huang have surfaced. These developments add to an already difficult backdrop for the company's shareholders. The combination of regulatory scrutiny and leadership controversies presents significant headwinds for the semiconductor giant, which has been a market darling in the AI boom.",
-        "url": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
+        "title": "Amazon's CEO says AWS can become a $1 trillion business — if it can stomach a $220 billion bill first",
+        "summary": "Amazon CEO Andy Jassy outlined ambitious growth projections, stating that both AWS and Amazon's retail business could each generate $1 trillion in annual revenue within the next 10 to 20 years. However, achieving this scale would require substantial capital investment, with Jassy indicating a $220 billion expenditure would be necessary. This projection reflects the company's confidence in long-term growth potential while acknowledging the significant financial commitment required to support infrastructure expansion and competitive positioning in cloud computing and e-commerce markets.",
+        "url": "https://www.marketwatch.com/story/amazons-ceo-says-aws-can-become-a-1-trillion-business-if-it-can-stomach-a-220-billion-bill-first-5507d5e1?mod=mw_rss_topstories",
         "source": "MarketWatch.com - Top Stories",
-        "published_at": "Wed, 16 Dec 2026 15:55:00 GMT",
-        "image": "https://images.mktw.net/im-63949548",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa_stock/1.mp3",
-        "title_hi": "Nvidia का स्टॉक बढ़ता है, लेकिन कंपनी की चुनौतियां बढ़ रही हैं",
-        "summary_hi": "स्टॉक लाभ के बावजूद, Nvidia को बढ़ती चुनौतियों का सामना करना पड़ रहा है जो निवेशकों को चिंतित कर सकती हैं। रिपोर्टों से संकेत मिलता है कि न्यूयॉर्क के अटॉर्नी जनरल द्वारा एक नई जांच चल रही है, और CEO Jensen Huang से जुड़े अतिरिक्त वैवाहिक संबंध सामने आए हैं। ये विकास कंपनी के शेयरधारकों के लिए पहले से ही कठिन पृष्ठभूमि में जोड़ते हैं। नियामक जांच और नेतृत्व विवादों का संयोजन सेमीकंडक्टर दिग्गज के लिए महत्वपूर्ण बाधाएं प्रस्तुत करता है, जो AI बूम में बाजार का पसंदीदा रहा है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/usa_stock/1.mp3"
+        "published_at": "Thu, 17 Dec 2026 11:26:00 GMT",
+        "image": "https://images.mktw.net/im-99631959",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa_stock/1.mp3"
       },
       {
-        "title": "Not-so-merry Christmas? U.S. economy appears to stumble at the end of the year.",
-        "summary": "Surveys of top business executives reveal a pessimistic mood regarding the U.S. economy as 2026 concludes, suggesting the economy may be experiencing a significant slowdown. Multiple indicators point to weakness in the final month of the year, raising concerns about economic momentum heading into 2027. This glum sentiment among business leaders could signal reduced capital investment, hiring restraint, and lower consumer spending, potentially impacting stock market performance and corporate earnings in the near term.",
-        "url": "https://www.marketwatch.com/story/not-so-merry-christmas-u-s-economy-appears-to-stumble-at-the-end-of-the-year-db55f113?mod=mw_rss_topstories",
+        "title": "Bond investors aren't getting paid enough for deficit risks and the AI debt market is 'shaky,' warns the founder of a $21 billion hedge fund",
+        "summary": "A prominent hedge fund manager with $21 billion in assets under management warned that bond investors are receiving insufficient compensation for the risks they face, citing ballooning government deficits and persistent inflation concerns. The executive also expressed concerns about the stability of debt markets related to artificial intelligence investments. This warning highlights growing concerns among sophisticated investors about fixed-income valuations and the sustainability of current yield levels relative to macroeconomic risks, particularly regarding fiscal policy and inflation dynamics.",
+        "url": "https://www.marketwatch.com/story/bond-investors-arent-getting-paid-enough-for-deficit-risks-and-the-ai-debt-market-is-shaky-warns-the-founder-of-a-21-billion-hedge-fund-4b7120b9?mod=mw_rss_topstories",
         "source": "MarketWatch.com - Top Stories",
-        "published_at": "Wed, 16 Dec 2026 15:28:00 GMT",
-        "image": "https://images.mktw.net/im-40148056",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa_stock/2.mp3",
-        "title_hi": "क्या क्रिसमस उदास होगा? वर्ष के अंत में अमेरिकी अर्थव्यवस्था ठहरती दिख रही है",
-        "summary_hi": "शीर्ष व्यावसायिक कार्यकारियों के सर्वेक्षण से 2026 के समापन पर अमेरिकी अर्थव्यवस्था के बारे में निराशावादी मनोदशा का पता चलता है, जो सुझाता है कि अर्थव्यवस्था में महत्वपूर्ण मंदी का अनुभव हो रहा है। कई संकेतक वर्ष के अंतिम महीने में कमजोरी की ओर इशारा करते हैं, जो 2027 में आर्थिक गति के बारे में चिंताएं बढ़ाते हैं। व्यावसायिक नेताओं के बीच यह उदास भावना पूंजी निवेश में कमी, नियुक्ति में संयम, और उपभोक्ता खर्च में कमी का संकेत दे सकती है, जो निकट अवधि में स्टॉक मार्केट प्रदर्शन और कॉर्पोरेट आय को प्रभावित कर सकती है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/usa_stock/2.mp3"
+        "published_at": "Thu, 17 Dec 2026 11:26:00 GMT",
+        "image": "https://images.mktw.net/im-70723665",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa_stock/2.mp3"
       },
       {
-        "title": "Two battered silver miners are joining forces in a $2.6 billion deal. Here's what it means for the beaten-down metal.",
-        "summary": "Two major silver mining companies are merging in a $2.6 billion transaction, combining one of the world's largest silver producers with another top-ten producer. Both companies have experienced significant stock price declines throughout 2026, reflecting broader weakness in the silver market. The consolidation move suggests industry players are seeking operational efficiencies and cost synergies to navigate challenging commodity prices and market conditions, potentially signaling a bottom in the beaten-down precious metals sector.",
-        "url": "https://www.marketwatch.com/story/two-battered-silver-miners-are-joining-forces-in-a-2-6-billion-deal-heres-what-it-means-for-the-beaten-down-metal-ab6c102d?mod=mw_rss_topstories",
+        "title": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
+        "summary": "JPMorgan strategists led by Nikolaos Panigirtzoglou observed a significant divergence between market pricing and economist expectations regarding recession probability. The decline in bank stocks and other cyclical equities suggests markets are incorporating substantially higher recession risk than Wall Street economists currently forecast. This disconnect raises questions about market sentiment versus professional economic forecasts, potentially indicating either excessive market pessimism or economist underestimation of downside risks in the economic outlook.",
+        "url": "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a?mod=mw_rss_topstories",
         "source": "MarketWatch.com - Top Stories",
-        "published_at": "Wed, 16 Dec 2026 14:59:00 GMT",
-        "image": "https://images.mktw.net/im-78340744",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa_stock/3.mp3",
-        "title_hi": "दो कमजोर चांदी खनन कंपनियां $2.6 बिलियन की डील में एक साथ आ रही हैं। इसका मतलब इस कमजोर धातु के लिए क्या है",
-        "summary_hi": "दो प्रमुख चांदी खनन कंपनियां $2.6 बिलियन के लेनदेन में विलय कर रही हैं, जो दुनिया के सबसे बड़े चांदी उत्पादकों में से एक को शीर्ष दस उत्पादकों में से एक के साथ जोड़ती है। दोनों कंपनियों ने 2026 भर में महत्वपूर्ण स्टॉक मूल्य में गिरावट का अनुभव किया है, जो चांदी बाजार में व्यापक कमजोरी को दर्शाता है। समेकन कदम से संकेत मिलता है कि उद्योग के खिलाड़ी चुनौतीपूर्ण वस्तु कीमतों और बाजार की स्थितियों को नेविगेट करने के लिए परिचालन दक्षता और लागत तालमेल की तलाश कर रहे हैं, संभवतः कमजोर कीमती धातु क्षेत्र में एक तल का संकेत दे रहे हैं।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/usa_stock/3.mp3"
+        "published_at": "Thu, 17 Dec 2026 09:51:00 GMT",
+        "image": "https://images.mktw.net/im-99927231",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa_stock/3.mp3"
       },
       {
-        "title": "Google unveils new AI cybersecurity model that it says is so powerful you aren't allowed to use it",
-        "summary": "Google has unveiled an advanced artificial intelligence cybersecurity model that surpasses its other Gemini offerings in capability, particularly in identifying software vulnerabilities at accelerated speeds. However, the company has restricted public access to the model due to its power and potential risks. This development highlights the dual nature of advanced AI technology—while offering significant security benefits through faster vulnerability detection, it also presents safety concerns that necessitate controlled deployment and access restrictions.",
-        "url": "https://www.marketwatch.com/story/google-unveils-new-ai-cybersecurity-model-that-it-says-is-so-powerful-you-arent-allowed-to-use-it-614789e0?mod=mw_rss_topstories",
-        "source": "MarketWatch.com - Top Stories",
-        "published_at": "Wed, 16 Dec 2026 16:04:00 GMT",
-        "image": "https://images.mktw.net/im-40108785",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa_stock/4.mp3",
-        "title_hi": "Google ने नया AI साइबरसिक्योरिटी मॉडल का अनावरण किया जो इतना शक्तिशाली है कि आपको इसका उपयोग करने की अनुमति नहीं है",
-        "summary_hi": "Google ने एक उन्नत कृत्रिम बुद्धिमत्ता साइबरसिक्योरिटी मॉडल का अनावरण किया है जो अपनी अन्य Gemini पेशकशों से क्षमता में आगे निकल जाता है, विशेष रूप से त्वरित गति से सॉफ्टवेयर कमजोरियों की पहचान करने में। हालांकि, कंपनी ने इसकी शक्ति और संभावित जोखिमों के कारण मॉडल तक जनता की पहुंच को प्रतिबंधित किया है। यह विकास उन्नत AI तकनीक की दोहरी प्रकृति को उजागर करता है—तेजी से कमजोरी का पता लगाने के माध्यम से महत्वपूर्ण सुरक्षा लाभ प्रदान करते हुए, यह सुरक्षा चिंताएं भी प्रस्तुत करता है जो नियंत्रित तैनाती और पहुंच प्रतिबंध की आवश्यकता है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/usa_stock/4.mp3"
+        "title": "US stocks rise toward their biggest gain since the day after Thanksgiving as tech leads the way",
+        "summary": "U.S. stock markets rallied significantly, with the S&P 500 climbing 1.2% on Wednesday, marking its largest single-day gain since the day after Thanksgiving. Technology stocks led the recovery, with futures indicating continued strength across major indexes including the Dow Jones and Nasdaq. The rebound followed earlier volatility and represents renewed investor confidence, particularly in the technology sector, which has been a key driver of market performance amid ongoing economic and geopolitical considerations.",
+        "url": "https://wtop.com/world/2026/12/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/",
+        "source": "WTOP",
+        "published_at": "2026-12-16T14:56:00+00:00",
+        "image": "https://wtop.com/wp-content/uploads/2026/12/South_Korea_Financial_Markets_7668_-scaled.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa_stock/4.mp3"
       }
     ],
     "ai": [
       {
+        "title": "These 10 charts show what changed in AI in 2026",
+        "summary": "MIT Technology Review presents a comprehensive visual analysis of major AI developments throughout 2026. The report documents how artificial intelligence has been deployed for diverse applications, from launching cyberattacks globally to solving complex mathematical problems and enabling self-improvement capabilities. A significant finding is that the AI boom continues concentrating power among a handful of countries and companies, with China rapidly closing the technological gap. The charts illustrate the year's transformative impact on the AI landscape, highlighting both the technology's expanding applications and the geopolitical implications of its uneven distribution across nations and corporations.",
+        "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+        "source": "MIT Technology Review",
+        "published_at": "Thu, 17 Dec 2026 09:40:09 +0000",
+        "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_YearInAICharts.jpg?resize=1200,600",
+        "audio": ""
+      },
+      {
         "title": "Bots have taken over the internet. The data confirms it",
-        "summary": "According to Cloudflare's latest yearly review, bots now outnumber humans on the internet for the first time, marking a significant shift in online activity. While the internet has never been busier, this development creates a paradoxical sense of loneliness in digital spaces. The finding highlights how automated systems have become dominant forces in web traffic and interactions, fundamentally changing the nature of internet usage patterns and raising questions about the implications for human-centered online experiences and digital ecosystems.",
+        "summary": "According to Cloudflare's latest yearly internet review, bots now outnumber humans on the internet for the first time, marking a significant shift in online activity. While the internet has never been busier, this proliferation of automated systems creates a paradoxical sense of isolation and loneliness in digital spaces. The finding represents a watershed moment in internet history, with implications for content authenticity, user experience, and the nature of online interaction. Cloudflare's comprehensive data analysis provides empirical evidence of this bot takeover, offering insights comparable to annual trend reviews that capture the year's defining technological shifts.",
         "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
         "source": "MIT Technology Review",
         "published_at": "Wed, 16 Dec 2026 14:00:00 +0000",
         "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/bot-traffic1a.jpg?resize=1200,600",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/ai/0.mp3",
-        "title_hi": "बॉट्स ने इंटरनेट पर कब्जा कर लिया है। डेटा इसकी पुष्टि करता है",
-        "summary_hi": "क्लाउडफ्लेयर की नवीनतम वार्षिक समीक्षा के अनुसार, बॉट्स पहली बार इंटरनेट पर मनुष्यों की संख्या से अधिक हो गए हैं, जो ऑनलाइन गतिविधि में एक महत्वपूर्ण बदलाव को दर्शाता है। हालांकि इंटरनेट कभी इतना व्यस्त नहीं रहा, यह विकास डिजिटल स्थानों में एक विरोधाभासी अकेलेपन की भावना पैदा करता है। यह खोज दर्शाती है कि कैसे स्वचालित प्रणालियां वेब ट्रैफिक और इंटरैक्शन में प्रमुख शक्तियां बन गई हैं, जो इंटरनेट उपयोग के पैटर्न की प्रकृति को मौलिक रूप से बदल रही हैं और मानव-केंद्रित ऑनलाइन अनुभवों और डिजिटल इकोसिस्टम के लिए निहितार्थों के बारे में सवाल उठा रही हैं।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/ai/0.mp3"
-      },
-      {
-        "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-        "summary": "Startups are offering doctors $500 per hour to create AI clones of themselves, disrupting the pharmaceutical industry's traditional market research practices. Rather than paying billions annually for direct doctor consultations, drug companies are exploring cheaper and faster alternatives by interviewing AI replicas trained on individual physicians' expertise and decision-making patterns. This emerging business model raises questions about the economics of AI-driven professional services, the authenticity of AI representations, and potential implications for how pharmaceutical companies conduct research and gather medical insights.",
-        "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-        "source": "MIT Technology Review",
-        "published_at": "Mon, 14 Dec 2026 10:00:00 +0000",
-        "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_DoctorsTrainingClones.jpg?resize=1200,600",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/ai/1.mp3",
-        "title_hi": "डॉक्टरों को अपने एआई क्लोन बनाने के लिए $500 प्रति घंटा का भुगतान किया जा रहा है",
-        "summary_hi": "स्टार्टअप्स डॉक्टरों को अपने एआई क्लोन बनाने के लिए $500 प्रति घंटे की पेशकश कर रहे हैं, जो फार्मास्यूटिकल उद्योग की पारंपरिक बाजार अनुसंधान प्रथाओं को बाधित कर रहे हैं। सीधे डॉक्टर परामर्श के लिए सालाना अरबों का भुगतान करने के बजाय, दवा कंपनियां व्यक्तिगत चिकित्सकों की विशेषज्ञता और निर्णय लेने के पैटर्न पर प्रशिक्षित एआई प्रतिकृतियों का साक्षात्कार लेकर सस्ते और तेजी से विकल्प तलाश रही हैं। यह उभरता हुआ व्यावसायिक मॉडल एआई-संचालित पेशेवर सेवाओं की अर्थव्यवस्था, एआई प्रतिनिधित्व की प्रामाणिकता, और फार्मास्यूटिकल कंपनियों द्वारा अनुसंधान संचालित करने और चिकित्सा अंतर्दृष्टि एकत्र करने के तरीके के संभावित निहितार्थों के बारे में सवाल उठाता है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/ai/1.mp3"
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/ai/1.mp3"
       },
       {
         "title": "AI taught robots to think. Now they need to learn to move.",
-        "summary": "While AI has successfully enabled robots to develop planning and semantic understanding capabilities, current robots struggle with reliable and fast physical execution of these plans. According to MIT CSAIL researchers, watching videos of humans or accessing internet data cannot solve this execution gap. Instead, robots must practice and learn through their own physical bodies to develop effective movement strategies. This research highlights a critical limitation in current AI-robotics integration and points toward the necessity of embodied learning for practical robotic applications.",
+        "summary": "MIT researchers, including Pulkit Agrawal from the Improbable AI Lab at MIT CSAIL, highlight a critical gap in current robotics development. While AI has successfully enabled robots to plan and think strategically, they struggle with reliable and fast execution of these plans. The research demonstrates that semantic understanding, internet data, and video examples of human tasks are insufficient for solving movement challenges. Instead, each robot must practice on its own body to develop reliable motor skills. This work addresses a fundamental limitation in robotics, showing that cognitive advancement alone cannot substitute for embodied learning and physical practice.",
         "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
         "source": "MIT Technology Review",
         "published_at": "Tue, 15 Dec 2026 08:24:23 +0000",
         "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/261124_robotmovement2.jpg?resize=1200,600",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/ai/2.mp3",
-        "title_hi": "एआई ने रोबोट को सोचना सिखाया। अब उन्हें चलना सीखना होगा।",
-        "summary_hi": "जबकि एआई ने रोबोट को योजना और सिमांटिक समझ क्षमताओं को विकसित करने में सफलतापूर्वक सक्षम किया है, वर्तमान रोबोट इन योजनाओं के विश्वसनीय और तेजी से भौतिक निष्पादन में संघर्ष करते हैं। एमआईटी सीएसएआईएल शोधकर्ताओं के अनुसार, मनुष्यों के वीडियो देखना या इंटरनेट डेटा तक पहुंचना इस निष्पादन अंतराल को हल नहीं कर सकता। इसके बजाय, रोबोट को प्रभावी आंदोलन रणनीतियों को विकसित करने के लिए अपने स्वयं के भौतिक निकायों के माध्यम से अभ्यास और सीखना चाहिए। यह अनुसंधान वर्तमान एआई-रोबोटिक्स एकीकरण में एक महत्वपूर्ण सीमा को उजागर करता है और व्यावहारिक रोबोटिक अनुप्रयोगों के लिए मूर्त शिक्षा की आवश्यकता की ओर इशारा करता है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/ai/2.mp3"
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/ai/2.mp3"
       },
       {
-        "title": "Modernizing enterprise infrastructure for AI",
-        "summary": "Enterprise IT leaders are reassessing the cloud-first strategy that dominated for 15 years, with many now seeking to keep business-critical systems on-premises or in hybrid environments. Gartner has identified hybrid computing as the top trend reshaping enterprise infrastructure, reflecting a shift in how organizations approach AI workload deployment. This change suggests that companies are prioritizing data security, latency reduction, and operational control over the previous assumption that all new workloads should default to cloud environments, fundamentally altering enterprise technology architecture decisions.",
-        "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+        "title": "We might be easier to clone than we think",
+        "summary": "MIT Technology Review explores the emerging \"AI clone economy,\" examining how artificial intelligence can replicate human identity and behavior with surprising ease. The article features an account of a phone conversation between the author and Brian Michel, a semi-retired nephrologist from New Jersey, raising unsettling questions about personal digital replication. The piece investigates the technological and ethical implications of AI systems that can convincingly mimic individual human characteristics, voices, and communication patterns. This development raises significant concerns about identity theft, fraud, and the authenticity of digital interactions in an era where AI-generated clones of real people become increasingly indistinguishable from originals.",
+        "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
         "source": "MIT Technology Review",
-        "published_at": "Wed, 16 Dec 2026 13:30:00 +0000",
-        "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/HitachiSocialCard-1200-2.png?resize=1200,600",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/ai/3.mp3",
-        "title_hi": "एआई के लिए एंटरप्राइज बुनियादी ढांचे का आधुनिकीकरण",
-        "summary_hi": "एंटरप्राइज आईटी नेताओं 15 वर्षों तक हावी रहने वाली क्लाउड-प्रथम रणनीति का पुनर्मूल्यांकन कर रहे हैं, कई अब व्यावसायिक-महत्वपूर्ण प्रणालियों को ऑन-प्रिमाइसेस या हाइब्रिड वातावरण में रखना चाहते हैं। गार्टनर ने हाइब्रिड कंप्यूटिंग को एंटरप्राइज बुनियादी ढांचे को पुनर्गठित करने वाली शीर्ष प्रवृत्ति के रूप में पहचाना है, जो संगठन एआई वर्कलोड तैनाती के दृष्टिकोण में बदलाव को दर्शाता है। यह परिवर्तन सुझाता है कि कंपनियां पिछली धारणा के बजाय डेटा सुरक्षा, विलंबता में कमी, और परिचालन नियंत्रण को प्राथमिकता दे रही हैं कि सभी नई वर्कलोड डिफ़ॉल्ट रूप से क्लाउड वातावरण में जानी चाहिए, जो एंटरप्राइज प्रौद्योगिकी आर्किटेक्चर निर्णयों को मौलिक रूप से बदल रहा है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/ai/3.mp3"
+        "published_at": "Mon, 14 Dec 2026 18:07:49 +0000",
+        "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/medical-care2a.jpg?resize=1200,600",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/ai/3.mp3"
       },
       {
-        "title": "Making data security an advantage in the AI era",
-        "summary": "Organizations face a fundamental challenge balancing AI's potential to extract value from data with security risks and post-quantum cryptography mandates. As companies expand AI usage, they must determine how to make more data accessible for analytics and model training without increasing exposure of sensitive information. This tension between data utility and security represents a critical consideration for enterprises implementing AI systems, requiring new approaches to data governance, encryption, and access controls that can support advanced AI capabilities while maintaining robust protection against emerging threats.",
-        "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-        "source": "MIT Technology Review",
-        "published_at": "Wed, 16 Dec 2026 13:00:00 +0000",
-        "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR-Capital-One-Software-social-card-1-v2.png?resize=1200,600",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/ai/4.mp3",
-        "title_hi": "एआई युग में डेटा सुरक्षा को एक लाभ बनाना",
-        "summary_hi": "संगठनों को डेटा से मूल्य निकालने के लिए एआई की क्षमता को सुरक्षा जोखिमों और पोस्ट-क्वांटम क्रिप्टोग्राफी जनादेशों के साथ संतुलित करने की एक मौलिक चुनौती का सामना करना पड़ता है। जैसे-जैसे कंपनियां एआई उपयोग का विस्तार करती हैं, उन्हें यह निर्धारित करना चाहिए कि विश्लेषण और मॉडल प्रशिक्षण के लिए अधिक डेटा को कैसे सुलभ बनाया जाए बिना संवेदनशील जानकारी के जोखिम को बढ़ाए। डेटा उपयोगिता और सुरक्षा के बीच यह तनाव एआई सिस्टम लागू करने वाले एंटरप्राइजों के लिए एक महत्वपूर्ण विचार का प्रतिनिधित्व करता है, जिसके लिए डेटा गवर्नेंस, एन्क्रिप्शन, और एक्सेस नियंत्रण के नए दृष्टिकोण की आवश्यकता होती है जो उन्नत एआई क्षमताओं का समर्थन कर सकते हैं जबकि उभरते खतरों के खिलाफ मजबूत सुरक्षा बनाए रख सकते हैं।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/ai/4.mp3"
+        "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+        "summary": "US technology companies discovered that Russian military recruiters have been exploiting AI and social media tools from major Silicon Valley firms, including Anthropic, OpenAI, and Meta, to recruit foreign fighters for Russia's war in Ukraine. This represents a significant misuse of commercial AI platforms for military recruitment purposes. The discovery highlights vulnerabilities in how AI tools can be weaponized for geopolitical objectives and raises questions about content moderation, platform responsibility, and the unintended consequences of deploying powerful AI systems without adequate safeguards against malicious actors. The incident underscores tensions between technological innovation and national security concerns.",
+        "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+        "source": "AI - Ars Technica",
+        "published_at": "Wed, 16 Dec 2026 18:47:34 +0000",
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Russian-military-recruitment-ad-1152x648.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/ai/4.mp3"
       }
     ],
     "quantum": [
       {
         "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
-        "summary": "Artificial intelligence has achieved dramatic breakthroughs in quantum field theory, partially solving the Yang-Mills Millennium Problem, a major open question in mathematical physics. These AI-driven advances have revived a previously dormant area of research and are fundamentally changing how scientists approach their work. Researchers are rapidly adapting their methodologies to keep pace with AI's capabilities in solving complex theoretical physics problems that have resisted traditional mathematical approaches for decades.",
+        "summary": "Artificial intelligence has achieved dramatic breakthroughs in quantum field theory, partially solving the Yang-Mills Millennium Problem, a major unsolved question in mathematical physics. These AI-driven advances have revived a previously dormant area of research and are fundamentally changing how scientists approach their work. Researchers are rapidly adapting their methodologies to keep pace with these developments, signaling a transformative shift in how theoretical physics problems are being tackled and solved using machine learning approaches.",
         "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
         "source": "Quanta Magazine",
         "published_at": "Wed, 09 Dec 2026 17:05:25 +0000",
         "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/YangMillsAI-crKristinaArmtiage-Default.webp",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/quantum/0.mp3",
-        "title_hi": "कृत्रिम बुद्धिमत्ता यांग-मिल्स सहस्राब्दी समस्या को आंशिक रूप से हल करते हुए क्वांटम क्षेत्र सिद्धांत में आती है",
-        "summary_hi": "कृत्रिम बुद्धिमत्ता ने क्वांटम क्षेत्र सिद्धांत में नाटकीय सफलताएं हासिल की हैं, यांग-मिल्स सहस्राब्दी समस्या को आंशिक रूप से हल किया है, जो गणितीय भौतिकी में एक प्रमुख खुला प्रश्न है। ये कृत्रिम बुद्धिमत्ता-संचालित प्रगति पहले से निष्क्रिय अनुसंधान के क्षेत्र को पुनः जीवित कर रही हैं और वैज्ञानिकों के अपने काम के दृष्टिकोण को मौलिक रूप से बदल रही हैं। शोधकर्ता जटिल सैद्धांतिक भौतिकी समस्याओं को हल करने में कृत्रिम बुद्धिमत्ता की क्षमताओं के साथ तालमेल रखने के लिए तेजी से अपनी कार्यप्रणाली को अनुकूलित कर रहे हैं जो दशकों से पारंपरिक गणितीय दृष्टिकोणों का प्रतिरोध कर रही हैं।",
-        "audio_hi": ""
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/quantum/0.mp3"
       },
       {
         "title": "Google will spin up quantum computer at MIT in 2028",
-        "summary": "Google has announced plans to build and operate a quantum computer at MIT, with deployment expected in 2028. The technology company will receive an undisclosed sum to construct and manage the quantum system for the prestigious research institution. This partnership represents a significant collaboration between industry and academia in advancing quantum computing capabilities and accessibility for research purposes.",
+        "summary": "Google has announced plans to build and operate a quantum computer at MIT, with deployment expected in 2028. The technology company will receive an undisclosed sum to construct and manage the quantum system for the prestigious research institution. This partnership represents a significant collaboration between industry and academia in advancing quantum computing capabilities, positioning MIT as a major hub for quantum research and development while leveraging Google's expertise in quantum hardware and software systems.",
         "url": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/",
         "source": "Science - Ars Technica",
         "published_at": "Wed, 09 Dec 2026 20:36:12 +0000",
         "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Google-MIT-quantum-computer-1152x648.png",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/quantum/1.mp3",
-        "title_hi": "गूगल 2028 में MIT में क्वांटम कंप्यूटर स्थापित करेगा",
-        "summary_hi": "गूगल ने MIT में एक क्वांटम कंप्यूटर बनाने और संचालित करने की योजना की घोषणा की है, जिसके 2028 में तैनाती की उम्मीद है। प्रौद्योगिकी कंपनी को इस प्रतिष्ठित अनुसंधान संस्थान के लिए क्वांटम प्रणाली का निर्माण और प्रबंधन करने के लिए एक अनिर्दिष्ट राशि प्राप्त होगी। यह साझेदारी क्वांटम कंप्यूटिंग क्षमताओं और अनुसंधान उद्देश्यों के लिए पहुंच को आगे बढ़ाने में उद्योग और शिक्षा के बीच एक महत्वपूर्ण सहयोग का प्रतिनिधित्व करता है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/quantum/1.mp3"
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/quantum/1.mp3"
+      },
+      {
+        "title": "Hackers are coming for quantum computers, warns the FBI",
+        "summary": "The FBI has issued a warning to quantum computing researchers about the growing threat of hacking and cyberattacks targeting quantum computers. As the quantum computing industry expands and matures, security vulnerabilities are becoming an increasingly serious concern for researchers and organizations developing quantum systems. The warning highlights the need for enhanced security measures and awareness within the quantum computing community to protect sensitive research, intellectual property, and quantum infrastructure from malicious actors seeking to exploit emerging quantum technologies.",
+        "url": "https://www.newscientist.com/article/2605032-hackers-are-coming-for-quantum-computers-warns-the-fbi/",
+        "source": "New Scientist",
+        "published_at": "2026-12-17T11:26:00+00:00",
+        "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI324212267.jpg?crop=0px,261px,2520px,1419px&resize=245,138&quality=75",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/quantum/2.mp3"
+      },
+      {
+        "title": "ORCA Computing Raises £32 Million in Series B Funding",
+        "summary": "ORCA Computing has successfully raised £32 million in Series B funding to accelerate the deployment of its photonic quantum computers across enterprise data centers worldwide. The funding will support the company's expansion efforts as it scales its quantum computing technology for commercial applications. This investment demonstrates growing confidence in photonic quantum computing approaches and reflects the increasing momentum in the quantum computing sector as companies work to bring practical quantum systems to enterprise customers globally.",
+        "url": "https://thequantuminsider.com/2026/12/17/orca-computing-raises-32-million-series-b-funding/",
+        "source": "The Quantum Insider",
+        "published_at": "2026-12-17T09:07:00+00:00",
+        "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-17_14-04.png",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/quantum/3.mp3"
       },
       {
         "title": "QphoX Announces €25 Million Series A to Connect and Scale Quantum Computers",
-        "summary": "Netherlands-based quantum technology company QphoX has secured €25 million in Series A funding to develop interconnects essential for connecting and scaling distributed quantum computers. The investment supports the commercialization of technology that enables multiple quantum systems to work together, addressing a critical infrastructure challenge in quantum computing. This funding round reflects growing investor confidence in solutions that bridge individual quantum processors into larger, more powerful networked systems.",
+        "summary": "Netherlands-based QphoX has announced €25 million in Series A funding to develop and commercialize quantum interconnects essential for connecting and scaling distributed quantum computers. The company's technology addresses a critical infrastructure need in the quantum computing ecosystem by enabling multiple quantum systems to work together seamlessly. This funding round underscores the importance of quantum networking solutions and reflects investor confidence in QphoX's approach to solving the interconnectivity challenges that will be crucial for realizing the full potential of distributed quantum computing architectures.",
         "url": "https://www.jsonline.com/press-release/story/280458/qphox-announces-e25-million-series-a-to-connect-and-scale-quantum-computers/",
         "source": "Milwaukee Journal Sentinel",
         "published_at": "2026-12-16T13:57:00+00:00",
         "image": "https://d2c0db5b8fb27c1c9887-9b32efc83a6b298bb22e7a1df0837426.ssl.cf2.rackcdn.com/31144667-qphox-logo-1920x816.png",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/quantum/2.mp3",
-        "title_hi": "QphoX ने क्वांटम कंप्यूटर को जोड़ने और स्केल करने के लिए €25 मिलियन सीरीज A की घोषणा की",
-        "summary_hi": "नीदरलैंड स्थित क्वांटम प्रौद्योगिकी कंपनी QphoX ने वितरित क्वांटम कंप्यूटर को जोड़ने और स्केल करने के लिए आवश्यक इंटरकनेक्ट विकसित करने के लिए €25 मिलियन की सीरीज A फंडिंग सुरक्षित की है। निवेश उस प्रौद्योगिकी के व्यावसायीकरण का समर्थन करता है जो कई क्वांटम प्रणालियों को एक साथ काम करने में सक्षम बनाता है, क्वांटम कंप्यूटिंग में एक महत्वपूर्ण बुनियादी ढांचे की चुनौती को संबोधित करता है। यह फंडिंग राउंड उन समाधानों में निवेशक के आत्मविश्वास की बढ़ती प्रवृत्ति को दर्शाता है जो व्यक्तिगत क्वांटम प्रोसेसर को बड़ी, अधिक शक्तिशाली नेटवर्क प्रणालियों में जोड़ते हैं।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/quantum/2.mp3"
-      },
-      {
-        "title": "Nanographene simulations may narrow the gap to fault-tolerant quantum computing",
-        "summary": "New simulations of nanographenes are exploring Trotter error cancellation, a critical technique for achieving fault-tolerant quantum computing. These computational studies represent an important step toward building quantum computers that can reliably perform calculations despite inherent quantum errors. Fault tolerance remains one of the primary technical hurdles preventing quantum computers from reaching practical, large-scale applications across industry and research.",
-        "url": "https://quantumzeitgeist.com/copenhagen-fault-tolerant-quantum-nanographene-simulations/",
-        "source": "quantumzeitgeist",
-        "published_at": "2026-12-16T12:56:00+00:00",
-        "image": "https://quantumzeitgeist.com/wp-content/smush-webp/nanographene-simulations-may-narrow-the-gap-to-fault.png.webp",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/quantum/3.mp3",
-        "title_hi": "नैनोग्राफीन सिमुलेशन दोष-सहिष्णु क्वांटम कंप्यूटिंग के लिए अंतर को कम कर सकते हैं",
-        "summary_hi": "नैनोग्राफीन के नए सिमुलेशन ट्रॉटर त्रुटि रद्दीकरण की खोज कर रहे हैं, जो दोष-सहिष्णु क्वांटम कंप्यूटिंग प्राप्त करने के लिए एक महत्वपूर्ण तकनीक है। ये कम्प्यूटेशनल अध्ययन क्वांटम कंप्यूटर बनाने की ओर एक महत्वपूर्ण कदम का प्रतिनिधित्व करते हैं जो अंतर्निहित क्वांटम त्रुटियों के बावजूद विश्वसनीय रूप से गणना कर सकते हैं। दोष सहिष्णुता क्वांटम कंप्यूटर को उद्योग और अनुसंधान में व्यावहारिक, बड़े पैमाने पर अनुप्रयोगों तक पहुंचने से रोकने वाली प्राथमिक तकनीकी बाधाओं में से एक बनी हुई है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/quantum/3.mp3"
-      },
-      {
-        "title": "QuantumCore Contracts National Research Council of Canada to Advance Foundry Manufacturing of Single-Photon Detector Chips for Quantum Computing",
-        "summary": "QuantumCore has contracted Canada's National Research Council to advance scalable foundry manufacturing of single-photon detector chips for quantum computing applications. The initiative aims to transition from batch production of hundreds of detectors to industrial-scale manufacturing of thousands of chips for quantum computing arrays. The company plans to begin selling samples of its first 100 detectors in the first quarter of 2027, marking progress toward commercializing critical quantum hardware components.",
-        "url": "https://finance.yahoo.com/technology/ai/articles/quantumcore-contracts-national-research-council-120000668.html",
-        "source": "Yahoo Finance",
-        "published_at": "2026-12-16T12:00:00+00:00",
-        "image": "https://s.yimg.com/lo/mysterio/api/150afeec82b96c8edfb05d7e98a23e7e5f1e6917dc328e2c1a7c8ecc4d4736fe/lightyear_networkapi/resizefill_w1200;quality_80;format_webp/https://s.yimg.com/cv/apiv2/social/images/yahoo_default_logo-1200x1200.png",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/quantum/4.mp3",
-        "title_hi": "QuantumCore ने क्वांटम कंप्यूटिंग के लिए सिंगल-फोटॉन डिटेक्टर चिप्स की फाउंड्री विनिर्माण को आगे बढ़ाने के लिए कनाडा की राष्ट्रीय अनुसंधान परिषद के साथ अनुबंध किया",
-        "summary_hi": "QuantumCore ने क्वांटम कंप्यूटिंग अनुप्रयोगों के लिए सिंगल-फोटॉन डिटेक्टर चिप्स की स्केलेबल फाउंड्री विनिर्माण को आगे बढ़ाने के लिए कनाडा की राष्ट्रीय अनुसंधान परिषद के साथ अनुबंध किया है। यह पहल सैकड़ों डिटेक्टर के बैच उत्पादन से क्वांटम कंप्यूटिंग सरणियों के लिए हजारों चिप्स के औद्योगिक पैमाने पर विनिर्माण में संक्रमण का लक्ष्य रखता है। कंपनी 2027 की पहली तिमाही में अपने पहले 100 डिटेक्टर के नमूने बेचना शुरू करने की योजना बना रही है, जो महत्वपूर्ण क्वांटम हार्डवेयर घटकों के व्यावसायीकरण की ओर प्रगति को चिह्नित करता है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/quantum/4.mp3"
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/quantum/4.mp3"
       }
     ],
     "trump": [
       {
-        "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-        "summary": "As Trump's two-day G20 summit in Miami concluded, Ukraine dominated discussions but yielded little progress on AI regulation. Trump stated that Russian President Putin expressed willingness to negotiate an end to the war in Ukraine, while Ukrainian President Zelensky did not. The summit, hosted at Trump's South Florida golf resort, exposed significant divisions among world leaders over Russia's invasion of Ukraine rather than focusing on global economic growth. These disagreements highlighted tensions between the US and its closest allies regarding the conflict and diplomatic approaches to resolving it.",
-        "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+        "title": "Trump vetoes Epstein files bill minutes before deadline",
+        "summary": "President Donald Trump vetoed legislation mandating the release of additional Jeffrey Epstein records, exercising his veto power approximately 20 minutes before the bill was set to become law. The veto was announced in a letter read to the House of Representatives. Despite Trump's action, the bill could still become law if Congress votes to override the presidential veto. This represents Trump's rejection of bipartisan demands for transparency regarding records related to the convicted sex offender and former acquaintance. The veto has prompted scrutiny over Trump's stance on document disclosure and accountability.",
+        "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
-        "published_at": "Wed, 16 Dec 2026 10:02:36 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a2b/live/785240d0-f937-11f1-8195-9b194497d3ab.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/trump/0.mp3",
-        "title_hi": "ट्रम्प ने जी20 शिखर सम्मेलन को बंद करते हुए कहा कि पुतिन एक समझौता चाहते हैं, लेकिन ज़ेलेंस्की नहीं",
-        "summary_hi": "जैसे ही ट्रम्प के दो दिवसीय जी20 शिखर सम्मेलन का मियामी में समापन हुआ, यूक्रेन चर्चाओं पर हावी रहा लेकिन कृत्रिम बुद्धिमत्ता विनियमन पर बहुत कम प्रगति हुई। ट्रम्प ने कहा कि रूसी राष्ट्रपति पुतिन ने यूक्रेन में युद्ध को समाप्त करने के लिए बातचीत करने की इच्छा व्यक्त की, जबकि यूक्रेनी राष्ट्रपति ज़ेलेंस्की ने नहीं की। शिखर सम्मेलन, जो ट्रम्प के दक्षिण फ्लोरिडा गोल्फ रिसॉर्ट में आयोजित किया गया था, ने वैश्विक आर्थिक वृद्धि पर ध्यान केंद्रित करने के बजाय रूस के यूक्रेन आक्रमण पर विश्व नेताओं के बीच महत्वपूर्ण विभाजन को उजागर किया। इन असहमतियों ने संघर्ष और इसे हल करने के लिए राजनयिक दृष्टिकोण के संबंध में अमेरिका और इसके सबसे करीबी सहयोगियों के बीच तनाव को उजागर किया।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/trump/0.mp3"
+        "published_at": "Thu, 17 Dec 2026 09:31:08 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/93dd/live/4eaed790-f9ee-11f1-b462-6bbda1ac84cb.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/trump/0.mp3"
       },
       {
-        "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-        "summary": "President Trump has agreed to sit for a deposition in a BBC defamation lawsuit after lawyers reached an agreement on Tuesday. Trump is expected to answer questions under oath beginning January 19. The case involves defamation allegations brought by the BBC against the US president. This legal proceeding represents a significant development in ongoing litigation affecting Trump personally. The deposition will require Trump to provide testimony regarding statements at issue in the defamation claim, marking a notable moment in the lawsuit's progression through the legal system.",
-        "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+        "title": "Trump envoy Witkoff stalls wrongful detention designations for Americans in Russia, sources say",
+        "summary": "US President Donald Trump's special envoy Steve Witkoff has been delaying wrongful detention designations for Americans imprisoned in Russia, according to three sources familiar with the matter. Witkoff's stalling appears connected to efforts to pressure Moscow into negotiating an end to its war in Ukraine. The move raises questions about prioritizing diplomatic negotiations over advocating for detained American citizens. This strategy reflects the Trump administration's approach to balancing multiple foreign policy objectives, particularly regarding Ukraine and US-Russia relations during ongoing conflict.",
+        "url": "https://www.reuters.com/world/us/trump-envoy-witkoff-stalls-wrongful-detention-designations-americans-russia-2026-12-17/",
+        "source": "Reuters",
+        "published_at": "2026-12-17T11:22:00+00:00",
+        "image": "",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/trump/1.mp3"
+      },
+      {
+        "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+        "summary": "The US Supreme Court has agreed to review the legal judgment against President Trump in the E. Jean Carroll defamation case. Trump was ordered in 2024 to pay $83 million to writer E. Jean Carroll for defaming her. The Supreme Court's decision to hear the case provides Trump an opportunity to challenge and potentially overturn the substantial jury award. This development represents a significant legal proceeding for the sitting president and raises questions about the outcome of high-profile defamation litigation involving sitting government officials.",
+        "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
-        "published_at": "Tue, 15 Dec 2026 18:22:58 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/211b/live/d8a80ed0-f8a9-11f1-94a5-a7bbb50a8a75.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/trump/1.mp3",
-        "title_hi": "ट्रम्प बीबीसी मानहानि मुकदमे में शपथ के तहत सवालों का जवाब देने के लिए सहमत हुए",
-        "summary_hi": "राष्ट्रपति ट्रम्प ने मंगलवार को वकीलों द्वारा एक समझौते तक पहुंचने के बाद बीबीसी मानहानि मुकदमे में जमानत के लिए सहमति दी है। ट्रम्प से 19 जनवरी से शुरू होकर शपथ के तहत सवालों का जवाब देने की उम्मीद है। यह मामला बीबीसी द्वारा अमेरिकी राष्ट्रपति के खिलाफ लाए गए मानहानि आरोपों से संबंधित है। यह कानूनी कार्यवाही ट्रम्प को व्यक्तिगत रूप से प्रभावित करने वाली चल रही मुकदमेबाजी में एक महत्वपूर्ण विकास का प्रतिनिधित्व करती है। जमानत के लिए ट्रम्प को मानहानि दावे में शामिल बयानों के संबंध में गवाही प्रदान करनी होगी, जो मुकदमे की कानूनी प्रणाली के माध्यम से प्रगति में एक उल्लेखनीय क्षण है।",
-        "audio_hi": ""
+        "published_at": "Wed, 16 Dec 2026 21:50:42 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/trump/2.mp3"
       },
       {
-        "title": "Judge throws out classified leak case against former FBI boss James Comey",
-        "summary": "A federal judge dismissed the criminal case against former FBI Director James Comey, who is a prominent critic of President Trump. The case involved allegations of classified information leaks. This marks the third classified leak case filed by the Department of Justice against Comey. Trump has indicated the case will be refiled. The dismissal represents a legal setback for the administration's prosecution efforts against the former FBI leader, though Trump's statement suggests the government may pursue additional charges against Comey in the future.",
-        "url": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News",
-        "published_at": "Tue, 15 Dec 2026 02:06:56 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a06e/live/e00668a0-f829-11f1-bbd8-0b4d8c18bdd2.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/trump/2.mp3",
-        "title_hi": "न्यायाधीश ने पूर्व एफबीआई प्रमुख जेम्स कोमी के खिलाफ वर्गीकृत रिसाव मामले को खारिज कर दिया",
-        "summary_hi": "एक संघीय न्यायाधीश ने पूर्व एफबीआई निदेशक जेम्स कोमी के खिलाफ आपराधिक मामले को खारिज कर दिया, जो राष्ट्रपति ट्रम्प के एक प्रमुख आलोचक हैं। इस मामले में वर्गीकृत सूचना रिसाव के आरोप शामिल थे। यह न्याय विभाग द्वारा कोमी के खिलाफ दायर किया गया तीसरा वर्गीकृत रिसाव मामला है। ट्रम्प ने संकेत दिया है कि मामले को फिर से दायर किया जाएगा। यह खारिजी प्रशासन के पूर्व एफबीआई नेता के खिलाफ अभियोजन प्रयासों के लिए एक कानूनी झटका है, हालांकि ट्रम्प के बयान से पता चलता है कि सरकार भविष्य में कोमी के खिलाफ अतिरिक्त आरोप लगा सकती है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/trump/2.mp3"
+        "title": "Zelenskyy calls Trump claim Ukraine doesn't want peace \"nonsense\"",
+        "summary": "Ukrainian President Volodymyr Zelenskyy has rejected President Trump's assertion that Ukraine is unwilling to pursue a peace agreement, calling the claim \"nonsense.\" Zelenskyy stated he is prepared to negotiate a \"fair compromise\" to end the conflict with Russia. This public disagreement highlights tensions between Trump's characterization of Ukraine's negotiating position and Zelenskyy's stated willingness to engage in peace talks. The exchange reflects ongoing diplomatic complexities surrounding potential Ukraine-Russia negotiations and differing perspectives on peace settlement terms between the US administration and Ukrainian leadership.",
+        "url": "https://www.msn.com/en-us/news/other/zelenskyy-calls-trump-claim-ukraine-doesnt-want-peace-nonsense/ar-AA2jM6r8",
+        "source": "CBS News",
+        "published_at": "2026-12-17T11:30:09+00:00",
+        "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/17/1453e0c8-029e-42b7-ad2c-af9d3901cf12/thumbnail/620x413/59caef82b826c98e3267e3410aa09639/zelenskyy-brussels-summit-eu.jpg#",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/trump/3.mp3"
       },
       {
-        "title": "Supreme Court agrees to hear Trump's bid to toss $83 million E Jean Carroll verdict",
-        "summary": "The Supreme Court has agreed to hear Trump's appeal challenging an $83 million verdict against him for defaming writer E. Jean Carroll. The case involves allegations that Trump made defamatory statements about Carroll. The Supreme Court's decision to take up the appeal means the justices will review whether the verdict should be overturned. This represents a significant development in the high-profile defamation litigation, as the nation's highest court will now examine the legal issues surrounding the case and potentially determine the outcome of the substantial damages award.",
-        "url": "https://www.msn.com/en-us/news/other/supreme-court-agrees-to-hear-trump-s-bid-to-toss-83-million-e-jean-carroll-verdict/ar-AA2jGBrL",
-        "source": "NBC News",
-        "published_at": "2026-12-16T14:39:13+00:00",
-        "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA222yfI.img?w=768&amp;h=512&amp;m=6&amp;x=338&amp;y=171&amp;s=281&amp;d=281",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/trump/3.mp3",
-        "title_hi": "सर्वोच्च न्यायालय ने ट्रम्प की 83 मिलियन डॉलर की ई. जीन कैरोल निर्णय को खारिज करने की अपील सुनने के लिए सहमति दी",
-        "summary_hi": "सर्वोच्च न्यायालय ने लेखक ई. जीन कैरोल को मानहानि के लिए ट्रम्प के खिलाफ 83 मिलियन डॉलर के निर्णय को चुनौती देने वाली ट्रम्प की अपील सुनने के लिए सहमति दी है। यह मामला इस बात से संबंधित है कि ट्रम्प ने कैरोल के बारे में मानहानिकारक बयान दिए। सर्वोच्च न्यायालय का अपील सुनने का निर्णय इसका मतलब है कि न्यायाधीश यह समीक्षा करेंगे कि क्या निर्णय को पलटा जाना चाहिए। यह उच्च-प्रोफाइल मानहानि मुकदमेबाजी में एक महत्वपूर्ण विकास का प्रतिनिधित्व करता है, क्योंकि राष्ट्र का सर्वोच्च न्यायालय अब मामले के आसपास के कानूनी मुद्दों की जांच करेगा और संभवतः पर्याप्त नुकसान पुरस्कार के परिणाम को निर्धारित करेगा।",
-        "audio_hi": ""
-      },
-      {
-        "title": "Trump told Xi he was 'willing to export' more chips to China, Beijing's foreign ministry says",
-        "summary": "During Tuesday evening talks with Chinese leader Xi Jinping at Trump's Doral resort in Florida, President Trump expressed willingness to export more semiconductor chips to China, according to Beijing's foreign ministry. This statement represents a significant shift in US-China trade relations regarding advanced technology exports, which have been heavily restricted under previous administrations. The announcement came during the G20 summit and signals potential changes to export control policies governing semiconductor technology. AMD shares rose 4% following the announcement, reflecting market optimism about expanded chip export opportunities to China.",
-        "url": "https://www.cnn.com/2026/12/16/asia/china-xi-trump-ai-chips-intl",
-        "source": "CNN",
-        "published_at": "2026-12-16T13:16:00+00:00",
-        "image": "https://media.cnn.com/api/v1/images/stellar/prod/shutterstock-editorial-17513420a.jpg?c=original&q=w_860,c_fill",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/trump/4.mp3",
-        "title_hi": "ट्रम्प ने शी को कहा कि वह चीन को अधिक चिप्स 'निर्यात करने के लिए तैयार' हैं, बीजिंग के विदेश मंत्रालय का कहना है",
-        "summary_hi": "मंगलवार की शाम को ट्रम्प के डोरल रिसॉर्ट में फ्लोरिडा में चीनी नेता शी जिनपिंग के साथ बातचीत के दौरान, राष्ट्रपति ट्रम्प ने चीन को अधिक अर्धचालक चिप्स निर्यात करने की इच्छा व्यक्त की, बीजिंग के विदेश मंत्रालय के अनुसार। यह बयान उन्नत प्रौद्योगिकी निर्यात के संबंध में अमेरिका-चीन व्यापार संबंधों में एक महत्वपूर्ण बदलाव का प्रतिनिधित्व करता है, जिन्हें पिछले प्रशासनों के तहत भारी प्रतिबंधित किया गया है। यह घोषणा जी20 शिखर सम्मेलन के दौरान आई और अर्धचालक प्रौद्योगिकी को नियंत्रित करने वाली निर्यात नीति में संभावित परिवर्तनों का संकेत देती है। घोषणा के बाद एएमडी शेयर 4% बढ़े, जो चीन को विस्तारित चिप निर्यात अवसरों के बारे में बाजार के आशावाद को दर्शाता है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/trump/4.mp3"
+        "title": "Trump allies who secretly accessed voting machines largely went unpunished",
+        "summary": "Trump allies who secretly accessed voting machines faced minimal legal consequences despite serious charges, according to reporting on election-related incidents. Security cameras documented the unauthorized access, and prosecutors charged four individuals, including former Trump attorney Sidney Powell, with multiple felony counts including conspiracy to commit election fraud, computer theft, racketeering, and conspiracy to defraud the state. However, many of those charged reportedly received lenient treatment or avoided significant punishment. This case raises concerns about accountability for election-related misconduct and the legal outcomes for individuals involved in unauthorized voting system access.",
+        "url": "https://www.ajc.com/politics/2026/12/trump-allies-2021-election-data-breach/",
+        "source": "The Atlanta Journal-Constitution",
+        "published_at": "2026-12-17T10:00:00+00:00",
+        "image": "https://images.ajc.com/resizer/v2/5CGZ2CFAGZAIBJ4ZZFYXVRLFYQ.png?auth=484e060a2caee5ca272a8039e2dd899f7a4d32efe0e172ba0662d4478c176fc2&width=3840&height=2160&focal=1195,655",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/trump/4.mp3"
       }
     ],
     "local": [
       {
-        "title": "Melissa ISD employee fired after 'inappropriate' communication with student",
-        "summary": "A Melissa Independent School District employee was terminated following an investigation by the district's police department that uncovered inappropriate electronic communications with a student. The incident highlights ongoing concerns about professional conduct and student safety within the school system. The specific nature of the communications and the employee's position were not detailed in the available information, but the swift action by the district demonstrates its commitment to protecting students from potential misconduct and maintaining appropriate boundaries between staff and students.",
-        "url": "https://www.fox4news.com/news/melissa-isd-employee-fired-high-school",
-        "source": "FOX 4 News",
-        "published_at": "",
-        "image": "https://images.foxtv.com/static.fox4news.com/www.fox4news.com/content/uploads/2019/08/1200/630/8362b09b-Melissa20HS_1440458562544_121015_ver1.0.jpg?ve=1&tl=1",
+        "title": "Melissa, Texas police officer on leave after fatal shooting",
+        "summary": "A Melissa police officer has been placed on administrative leave following a fatal shooting incident during a disturbance call. An armed man was shot and killed by the officer, with the Texas Rangers investigating the officer-involved shooting. The incident occurred late Sunday night, and the officer remains on leave pending the outcome of the investigation into the circumstances surrounding the fatal encounter.",
+        "url": "/go/v1/AeoEWgqvSKriayPOhAGTh56xdVsn6fWLU4h8nscXioWyV4NGQUp2etd854PWlsst14kf6NbtXU9e5-qJvrbuuWe3uInWo0eeci6jPZXaMfEOlKEihjAJZwqZKZz0WQgnXDx0UfKv25VUh4nMg35IzV88MO_4G--7lemaNyrXMWslALcmyCP3yNWU-zMI-jeQ3kJ2VXmqcaz3AIxKoFx2jHa-eYVA2KSOVq91osmDhsu7-HyjA7-AMPidCA",
+        "source": "NBC 5 Dallas-Fort Worth",
+        "published_at": "June 22, 2026",
+        "image": "",
         "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/local/0.mp3"
       },
       {
-        "title": "Melissa Police Seek Public's Help in Vehicle Burglary Investigations",
-        "summary": "The Melissa Police Department is actively investigating multiple burglary of motor vehicle incidents and is requesting assistance from residents. Police are asking community members to provide any relevant home or vehicle camera footage from specific locations and times related to the incidents. This public appeal represents an effort to solve the crimes through community cooperation and surveillance evidence. The department's outreach demonstrates a collaborative approach to addressing property crime in the city and highlights the importance of residents' vigilance in reporting suspicious activity and providing video documentation.",
-        "url": "https://www.greenvillechronicle.com/s/4573/Melissa-Police-Seek-Publics-Help-in-Vehicle-Burglary-Investigations.php",
-        "source": "Greenville Chronicle",
+        "title": "Residents evacuated after gas main damaged by construction crews in Melissa",
+        "summary": "Residents in Melissa were evacuated Tuesday afternoon after construction crews damaged a gas main in the area. The incident prompted emergency response and evacuation procedures as a safety precaution. Details regarding the extent of the damage, the duration of the evacuation, and when residents were able to return to their homes were not specified in the available information about this infrastructure incident.",
+        "url": "/go/v1/AeoEWgqvSKriayPOhAGTh56xdVsn6fWLU4h8nscXg_vPF9W_t6S2l0f8aEwz6x5eT0iJyM4Bou3aa96VfjyHsv0E3ItyswsVXbGRWUYUa_qvN8dpqZLZYhvfuUiMfXv4jrXqY46KP-ZtxccqB_IfXtQQRjEctUnZARR2Gul-JcieXY3p3BwlEqpx3_zitFSs673zmF03eQPmvl6pEGtrziqI9I48cAKqUzcF",
+        "source": "FOX 4 News Dallas-Fort Worth",
         "published_at": "",
-        "image": "https://www.greenvillechronicle.com/irving_images/stories/melissa-police-unit.jpg",
+        "image": "",
         "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/local/1.mp3"
       },
       {
-        "title": "Melissa's third Citizens Police Academy class starts Jan. 28",
-        "summary": "Melissa is launching its third Citizens Police Academy class beginning January 28, offering residents an educational opportunity to learn about law enforcement operations. The program covers multiple aspects of police work including patrol procedures, traffic enforcement, drone technology, crime scene investigation, and includes a tour of the Collin County jail facility. The academy concludes with a graduation ceremony on April 22. This initiative aims to build community understanding of police operations and foster stronger relationships between residents and the Melissa Police Department through hands-on education and direct engagement with law enforcement professionals.",
-        "url": "https://melissaweekly.news/",
-        "source": "Melissa Weekly",
-        "published_at": "1.0 days ago",
-        "image": "https://melissaweekly.news/brand/og.png",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/local/2.mp3"
-      },
-      {
-        "title": "Police investigating after unidentified person found dead in Melissa",
-        "summary": "Police in Melissa are investigating the death of an unidentified person discovered in the city. The incident represents a significant law enforcement matter requiring investigation to determine the circumstances surrounding the death. Details about the location of discovery, time of incident, and preliminary findings were not provided in the available information. This investigation is ongoing as authorities work to identify the deceased individual and establish the cause and circumstances of death, which are critical steps in any death investigation conducted by local law enforcement.",
-        "url": "/go/v1/AQjQPp1g2oDuayK6qAFlVaV0HhxgjaRZhg6ZeRZfgJuZjm4ytJDMRzVkrdlPckhDC9ndYKmLjDtliDTiDKjQBfQ1UE6TYG9y6N_mz2fpUhGivJIO2sbc2NeJ_jyUn3x-y4hzRIUkCzILI-dBeF4v7NyAK0AyjdgKZfGYw8UIEeEiPz3d24wPioeeT1u3nycJ8Lrj-RBlDw",
+        "title": "Police investigating unidentified person found dead in Melissa",
+        "summary": "Police in Melissa are investigating after an unidentified person was found dead in the city. The discovery prompted a police investigation into the circumstances surrounding the death. Details about the location where the body was found, the estimated time of death, and the cause of death were not disclosed in the available information about this ongoing investigation.",
+        "url": "/go/v1/AeoEWgqvSKriayPOhAGTh56xdVsn6fWLU4h8nscXhNwB9WF-JinHVTs_9QhANMsdLV4WSod28rx0aG_Q4SGzULctyN7xCxVHT5NTrZPQv6ghz-A9l1QYYR_0koG-FhWL45-Mz0q2__gnY0GERmK2nlSwmx2T25LgdO5OF4Aqb_iDmo1s9-Bv0wx0KImAdJb4aDUY6NcCDQ",
         "source": "Ground News",
         "published_at": "",
         "image": "",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/local/2.mp3"
+      },
+      {
+        "title": "City of Melissa warns residents of increased scam activity targeting North Texas",
+        "summary": "The City of Melissa has issued a public alert reminding residents to remain vigilant following a reported increase in scam activity targeting North Texas communities. The scams include attempts by fraudsters to impersonate local officials and organizations. The city's warning aims to help residents identify and avoid falling victim to these deceptive schemes that have been circulating throughout the region.",
+        "url": "/go/v1/AeoEWgqvSKriayPOhAGTh56xdVsn6fWLU4h8nscXhYy8hqIJlgb_tjIeEu8B1642V2eSmptbzc-NpIN-Sq1MQmSXu4V2CHR33Qh0kApo59JZhhO-0PweSVbB5wrI32A6d_zaMO9QAmu4K1yDKvYm4NkcKtUXTI0M70JOFOiWxvT0IZ2Fyrc5pB-aQNueQMWYg-aBwRlzmgAXm6aNgf1n2DUJ",
+        "source": "News Flash • Melissa, TX",
+        "published_at": "",
+        "image": "",
         "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/local/3.mp3"
-      },
-      {
-        "title": "Former Melissa Fire Department member arrested in connection with indecency allegations",
-        "summary": "The City of Melissa announced the arrest of a former member of the Melissa Fire Department in connection with allegations of indecency with a child involving sexual contact. The arrest represents a serious criminal matter involving a former public safety employee. The city's public acknowledgment of the arrest demonstrates transparency regarding law enforcement actions affecting city personnel. Such allegations are treated with utmost seriousness by local authorities and the community, as they involve potential harm to minors and breach of public trust by someone who previously held a position of authority and responsibility in the fire department.",
-        "url": "/go/v1/AQjQPp1g2oDuayK6qAFlVaV0HhxgjaRZhg6ZeRZfgihGyXBptFnW8dKHJgRDAQ6DAd4QVQn0ARvPzEXX1Z9lN2YzlbyHI9GwLgAP1OLZ0Cu6Z20bSi1v8-c7nsW9oUlszaFI-DPI4_yeJjGDUMoCsyTq20nsdRkosVduDnlVINEqjGP-aMoYa2q13QH_EqGCWjnCYJupHogbZ_QhAlN5PfsB",
-        "source": "News Flash",
-        "published_at": "",
-        "image": "",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/local/4.mp3"
-      },
-      {
-        "title": "Primrose School in Melissa closed as police investigate shooting threat",
-        "summary": "The Primrose School in Melissa closed Monday following a shooting threat investigation by police. The threat was reportedly made by a former resident against the private preschool facility. The school's closure represents a precautionary measure taken to ensure student and staff safety while law enforcement investigates the credibility and nature of the threat. Such incidents prompt immediate response from school administrators and police to protect vulnerable populations, particularly young children in educational settings. The investigation aims to identify the individual responsible and determine appropriate legal and safety measures.",
-        "url": "/go/v1/AQjQPp1g2oDuayK6qAFlVaV0HhxgjaRZhg6ZeRZfg9sVLh-_TkxCdFe4DkfVVt-fw8XpGEV1f2mM9kbAT7hUSH351uCa5FfIfepByLKWgLq6RVntNzJ5XklnJCHZhjbCq00YVAw-ckTSFXS3iy9ScueqRPV1FOmwqI1447z9GzxR7FE19FcvfDOQwDzXJmVcvIFNCl6jMGjyToYFc86-7ijRXn7uCgTctQgN",
-        "source": "FOX 4 News",
-        "published_at": "",
-        "image": "",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/local/5.mp3"
-      },
-      {
-        "title": "Melissa Police investigating reported threat",
-        "summary": "The Melissa Police Department has continued its investigation into a reported threat affecting the community. The ongoing investigation represents law enforcement's commitment to addressing safety concerns and protecting residents. While specific details about the nature of the threat were not provided in the available information, the police department's continued focus on the matter indicates its seriousness and the department's dedication to thorough investigation. Community safety remains a priority as authorities work to resolve the situation and determine appropriate responses to ensure resident protection and public security.",
-        "url": "/go/v1/AQjQPp1g2oDuayK6qAFlVaV0HhxgjaRZhg6ZeRZfhZrQ0L2OYcOihy_HoCT_pskuYdmb6Sg2rWp5Maf5gpAY3QrCM7jyPRjJXkseun3v-jl6Vh7M5cdEl9-txAcsCbR5wdbBwwkWg8QZ0DYIaQ7deMza5V8L_jc5uiWTugkxgGrcBUf43TlT0K7C3GVysDm1opkRL5J5ySF_b5YG",
-        "source": "News Flash",
-        "published_at": "",
-        "image": "",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/local/6.mp3"
-      },
-      {
-        "title": "Melissa Public Library earns statewide excellence award",
-        "summary": "The Melissa Public Library has quietly become one of the city's most-used civic buildings and recently earned a statewide excellence award recognizing its contributions to the community. The library's achievement reflects its importance as a community resource and its effectiveness in serving residents. The statewide recognition indicates that the library meets high standards for service quality, programming, and community engagement. This accomplishment demonstrates the library's value beyond traditional book lending, likely encompassing educational programs, technology access, and community gathering spaces that have made it an essential civic institution in Melissa.",
-        "url": "/go/v1/AQjQPp1g2oDuayK6qAFlVaV0HhxgjaRZhg6ZeRZfhpoljv_5BXQyCDMr_nnrcc9nabyjGtA4d9raM6cxD-rz-YhC4JtA5sV5kyM8inwsyKeDY4L33pgzJvBKuJN62AvnhVyXUO5XmEJaQTnl-nW0nN8UMgeHB10bpO51KUfW6JPoWJ8ZhBKAGYiBtA-uXZdgs55XgwA",
-        "source": "The Melissa Gazette",
-        "published_at": "",
-        "image": "",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/local/7.mp3"
-      },
-      {
-        "title": "City of Melissa begins next phase of long-term downtown vision",
-        "summary": "The City of Melissa has begun the next phase of its long-term downtown development vision, marking a new chapter in the city's urban planning and revitalization efforts. This initiative represents the city's commitment to enhancing its downtown area through strategic planning and development. The phased approach indicates a comprehensive, thoughtful strategy to improve downtown infrastructure, aesthetics, and economic vitality. Such downtown development projects typically aim to attract businesses, increase foot traffic, enhance community gathering spaces, and improve the overall quality of life for residents while preserving the character and identity of the downtown district.",
-        "url": "/go/v1/AQjQPp1g2oDuayK6qAFlVaV0HhxgjaRZhg6ZeRZfh3Gmcd0mJtqema5RbAksjQnrKJY40r6FQjs3FwtB0LW_JZcI9Hdawt2_jsmejYXEmwnIhVwgJCL7HNrD6ATnwzFnsmjIKnS3D6x7f4JzfbLAyNGsgv0cMp5o0LAW0t5vuxV9-CYeZcfGvtcpfJliZgXKDA",
-        "source": "City of Melissa Official Website",
-        "published_at": "",
-        "image": "",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/local/8.mp3"
-      },
-      {
-        "title": "Texas Comptroller allocation shows Melissa received 16.4% year-over-year increase",
-        "summary": "According to Texas Comptroller allocation data, the City of Melissa received $117,087.40 more in funding compared to the same period last November, representing a significant 16.4 percent year-over-year increase. This financial growth reflects increased tax revenues or state allocations to the city, providing additional resources for municipal operations and services. The substantial increase demonstrates economic growth within Melissa and suggests expanding business activity and property values. These additional funds enable the city to invest in infrastructure improvements, public services, and community programs that support resident quality of life and continued municipal development.",
-        "url": "/go/v1/AQjQPp1g2oDuayK6qAFlVaV0HhxgjaRZhg6ZeRZfgchDruBY3zCVF1N6wWtWnwtjPBBFL6ZeswjEtVY4SrilF0AGxfI0LBy_dBffUa8NkE8_GuSOI-YPM96yHFmpd1O3t1oPgzHu6QOrPS0kBLq6m8YjZwwH6ZVYjNZq2ICD5dG2RZ0BbxqxD8BbZn2JSur9-ouZAA",
-        "source": "The Melissa Chronicle",
-        "published_at": "",
-        "image": "",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/local/9.mp3"
       }
     ],
     "local_events": [
       {
         "title": "Music Bingo",
-        "summary": "Music Bingo event hosted by North Texas Social Club. A fun game night experience featuring music-themed bingo gameplay for participants looking for entertainment and social connection.",
-        "url": "/go/v1/ATlTXqNo08dUayK6qAHgc4iHCfDf0saV4tzbPx2hhEIQuYT9LjZ4bJwmCmEeGZm3-TAUTaIe79GgdxUyBBXy182vl0Z8AhcU42_W7-D0geDKUrBG2r6BdeHlQHsH-LCQpOpJnvVF7QlKyuQVLfZh8HB7kaaXScN5PuNF1jwrG5UTMrP75xcuw_vh6cKqS8hJRXYsaaNEhNxPVPowbEH",
+        "summary": "Music Bingo event hosted by North Texas Social Club. Thursday night games at Game Nerdz in nearby Allen, offering an interactive music-themed gaming experience for participants.",
+        "url": "/go/v1/Ae3xtkZNT2e7ayPOSAG74IOecz2Sbd4bHt_vAIxvhGIpV7Nc0eWxxejTSvurdpDUbXBG5WosAJJ7WccC5qt-UVyes27lUTFWBNy_NqI27R4SgOKuEgHGfjXyEpkmoI6o3Kqf9PNKDDTOwQK4eTAaXXGAdZ5BMZI0bIEzA-XyodvyQcu5UqGD7SlX33jR-BgeWcaDl03L8vrOl3sczT4A",
         "source": "Game Nerdz - Allen",
         "published_at": "Thu, Dec 17, 7:00 PM CST",
         "image": "",
         "category": "community",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/local_events/0.mp3",
-        "title_hi": "म्यूजिक बिंगो",
-        "summary_hi": "नॉर्थ टेक्सास सोशल क्लब द्वारा आयोजित म्यूजिक बिंगो इवेंट। संगीत-थीम्ड बिंगो गेमप्ले की विशेषता वाली एक मजेदार गेम नाइट अनुभव जो मनोरंजन और सामाजिक जुड़ाव की तलाश में भाग लेने वालों के लिए है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/local_events/0.mp3"
+        "audio": ""
       },
       {
         "title": "Christmas Light Sun Catcher",
-        "summary": "A holiday-themed craft activity event happening this week in Melissa. The program is first come, first serve with limited space and supplies. Admittance may be denied after the start time.",
-        "url": "/go/v1/ATlTXqNo08dUayK6qAHgc4iHCfDf0saV4tzbPx2hhvndSxybN4JvizksChrZT3qiFAQ4NugVhUUpsDclhAyBWNbJ5cCvMJP5_hJAACXihIxwsCv2C0KaUM73S3ZVjAtJLXnlMxJmh9WsX4780P-raBmVhgzDND7gOWtElmTTuuPnWsapvnPAX-vIpyd1-5YJaR7JSEJIAKDQGAlfkgXQupRmX4fp66OAZEpKNZkObQw",
+        "summary": "Christmas-themed craft activity featuring light sun catchers. First come, first serve event with limited space and supplies. Admittance may be denied after start time.",
+        "url": "/go/v1/Ae3xtkZNT2e7ayPOSAG74IOecz2Sbd4bHt_vAIxvhZwwN44QyHiNDoJrL2sbssmmRE_bEC_0QgtVQZthnCNT9LyKrT0UoCzODMfWLNM9f3kIO9avdVuhup0vXRC7l68waHKsJxoc8IeTQg3C9QXVOHaoUgipk_u1K7VkNcLDtWGg4ZGZIvUiKbDmuYEH8moatwUXXkhk6Ql7a7150T--44EMaAVx8UgRKVVkIOXaXgI",
         "source": "Melissa, TX",
         "published_at": "This week",
         "image": "",
         "category": "community",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/local_events/1.mp3",
-        "title_hi": "क्रिसमस लाइट सन कैचर",
-        "summary_hi": "मेलिसा में इस हफ्ते होने वाली एक छुट्टी-थीम्ड शिल्प गतिविधि इवेंट। यह कार्यक्रम पहले आओ, पहले जाओ के आधार पर सीमित स्थान और आपूर्ति के साथ है। शुरुआत के समय के बाद प्रवेश से इनकार किया जा सकता है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/local_events/1.mp3"
-      },
-      {
-        "title": "The Melissa Market",
-        "summary": "Weekly farmers market and community gathering at The Melissa Market. Open Saturday mornings 10AM-2PM or evenings 5PM-9PM, featuring local vendors, goods, and crafts for the community.",
-        "url": "/go/v1/ATlTXqNo08dUayK6qAHgc4iHCfDf0saV4tzbPx2hi_jQz4T44KY1Eg4k7tOV4YR8rg6fCz3hfaBDfRqe_lX7u_e_b0yB3sMLzUoM_a72cfogOU4kwOm7pWnErA1p4ZhV5h2tx8Qj9ebMG1xq-KTyP5LjcU34NpzmN12lsj-MiOB6R-rvP71abeqWHwQFp_e-IysP",
-        "source": "4101 Liberty Way, Melissa TX",
-        "published_at": "Saturday",
-        "image": "",
-        "category": "market",
-        "audio": "",
-        "title_hi": "द मेलिसा मार्केट",
-        "summary_hi": "द मेलिसा मार्केट में साप्ताहिक किसान बाजार और सामुदायिक सभा। शनिवार की सुबह 10 बजे से 2 बजे तक या शाम 5 बजे से 9 बजे तक खुला, जिसमें समुदाय के लिए स्थानीय विक्रेता, सामान और शिल्प कार्य की विशेषता है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/local_events/2.mp3"
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/local_events/1.mp3"
       }
     ],
     "local_weather": [
       {
         "title": "Weather in Melissa, Texas",
-        "summary": "Clear sky, 50°F (feels like 47°F). Today's range: 49°F to 54°F. Humidity 44%, wind 16 mph.",
+        "summary": "Clear sky, 40°F (feels like 32°F). Today's range: 38°F to 42°F. Humidity 83%, wind 14 mph.",
         "url": "",
         "source": "OpenWeatherMap",
-        "published_at": "2026-12-16T16:22:29.830098+00:00",
+        "published_at": "2026-12-17T11:58:46.477030+00:00",
         "image": "",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/local_weather/0.mp3",
-        "title_hi": "मेलिसा, टेक्सास में मौसम",
-        "summary_hi": "साफ आसमान, 50°F (महसूस होता है 47°F)। आज की रेंज: 49°F से 54°F। नमी 44%, हवा 16 mph।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/local_weather/0.mp3"
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/local_weather/0.mp3"
       }
     ]
-  },
-  "hindi_generated_at": "2026-12-16T16:29:05.150413+00:00"
+  }
 }
