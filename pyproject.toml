@@ -18,6 +18,7 @@ dependencies = [
     "langchain_ollama>=1.0.0",
     "langchain_google_genai>=3.0.3",
     "langchain_groq>=1.0.1",
+    "langchain_openrouter>=0.2.7",
     # =======================
     # LANGCHAIN / LANGGRAPH
     # =======================
@@ -57,6 +58,7 @@ dependencies = [
     "pypdf2>=3.0.1",
     "arxiv>=2.3.1",
     "wikipedia>=1.4.0",
+    "langchain-azure-ai",
     # =======================
     # AUTOGEN
     # =======================
