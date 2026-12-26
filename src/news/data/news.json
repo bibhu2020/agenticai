@@ -1,717 +1,557 @@
 {
-  "generated_at": "2026-12-25T12:45:49.948627+00:00",
+  "generated_at": "2026-12-26T12:02:30.437404+00:00",
   "categories": {
     "world": [
       {
-        "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-        "summary": "A Christmas ceasefire between Russia and Ukraine entered its second day with both sides accusing each other of violations, though neither reported major strikes. The temporary truce is one of three scheduled short ceasefires. The Kremlin has resisted international calls to extend the ceasefire beyond its planned duration. Troops near the front line remain on high alert, prepared to respond immediately if Russian forces show signs of preparing attacks. The fragile nature of the ceasefire reflects ongoing tensions despite the temporary pause in hostilities.",
-        "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+        "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+        "summary": "Russia resumed military strikes across Ukraine following the expiration of a 48-hour ceasefire on Friday. The attacks targeted multiple cities including Kyiv, Zaporizhzhia, and Odessa. In Kyiv alone, one person was killed and 13 others injured in strikes that left much of the capital without water according to officials. Both sides had largely observed the temporary truce during the ceasefire period. The resumption of hostilities marks a significant escalation in the ongoing conflict between Russia and Ukraine.",
+        "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
-        "published_at": "Fri, 25 Dec 2026 12:09:52 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/972d/live/811d0a00-0059-11f2-a018-bd4753dcd909.png",
-        "audio": "",
-        "title_hi": "रूस और यूक्रेन के बीच क्रिसमस休ष्टि बनी रहती है लेकिन क्रेमलिन इसे बढ़ाने के आह्वान का विरोध करता है",
-        "summary_hi": "रूस और यूक्रेन के बीच क्रिसमस युद्धविराम अपने दूसरे दिन में प्रवेश कर गया, दोनों पक्षों ने एक-दूसरे पर उल्लंघन का आरोप लगाया, हालांकि किसी ने भी बड़ी हमलों की सूचना नहीं दी। यह अस्थायी युद्धविराम तीन निर्धारित अल्पकालीन युद्धविरामों में से एक है। क्रेमलिन ने युद्धविराम को इसकी योजनाबद्ध अवधि से परे बढ़ाने के लिए अंतर्राष्ट्रीय आह्वानों का विरोध किया है। मोर्चे के पास की सेनाएं उच्च सतर्कता पर बनी हुई हैं, यदि रूसी सेनाएं हमलों की तैयारी के संकेत दिखाएं तो तुरंत प्रतिक्रिया देने के लिए तैयार हैं। युद्धविराम की नाजुक प्रकृति शत्रुता में अस्थायी विराम के बावजूद चल रहे तनाव को प्रतिबिंबित करती है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/world/0.mp3"
+        "published_at": "Sat, 26 Dec 2026 09:35:19 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/world/0.mp3"
       },
       {
-        "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-        "summary": "A suicide bombing at a funeral in Pakistan's Khyber Pakhtunkhwa province killed at least 19 people, with local media reports suggesting the death toll may rise further. The attack occurred during funeral proceedings, targeting a gathering of mourners. The incident represents a significant security incident in the volatile region. Authorities have not yet released details about the perpetrators or motives behind the bombing. The attack underscores ongoing security challenges in Pakistan's northwestern province, which has experienced previous militant violence and terrorist attacks.",
-        "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+        "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+        "summary": "Boko Haram militants killed 56 soldiers from Chad's military in an attack near the Niger border in the Lake Chad region. The assault represents a significant loss of life for Chad's armed forces and occurs amid a broader resurgence of jihadist violence affecting multiple West African nations. The Lake Chad region has become increasingly unstable as various extremist groups expand their operations across the Sahel. This attack underscores the growing security challenges facing governments in West Africa as they struggle to combat well-organized militant organizations with significant military capabilities.",
+        "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
-        "published_at": "Thu, 24 Dec 2026 15:31:12 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/772b/live/26495bd0-ffa3-11f1-857b-116d6e26972c.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/world/1.mp3",
-        "title_hi": "पाकिस्तान में अंतिम संस्कार पर आत्मघाती बम विस्फोट में कम से कम 19 लोग मारे गए",
-        "summary_hi": "पाकिस्तान के खैबर पख्तूनख्वा प्रांत में एक अंतिम संस्कार पर आत्मघाती बम विस्फोट में कम से कम 19 लोग मारे गए, स्थानीय मीडिया रिपोर्टों से संकेत मिलता है कि मृत्यु दर और भी बढ़ सकती है। हमला अंतिम संस्कार की कार्यवाही के दौरान हुआ, जिसमें शोकग्रस्त लोगों की भीड़ को निशाना बनाया गया। यह घटना अस्थिर क्षेत्र में एक महत्वपूर्ण सुरक्षा घटना का प्रतिनिधित्व करती है। अधिकारियों ने अभी तक बम विस्फोट के पीछे के कारकों या प्रेरणा के बारे में विवरण जारी नहीं किए हैं। यह हमला पाकिस्तान के उत्तरपश्चिमी प्रांत में चल रही सुरक्षा चुनौतियों को रेखांकित करता है, जिसने पहले आतंकवादी हिंसा और आतंकवादी हमलों का अनुभव किया है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/world/1.mp3"
+        "published_at": "Sat, 26 Dec 2026 08:34:20 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/world/1.mp3"
       },
       {
-        "title": "US and China agree to extend trade truce by six months",
-        "summary": "The United States and China have agreed to extend their trade war truce for an additional six months, providing temporary relief from escalating trade tensions. The agreement comes amid growing trade friction, with Congress recently passing legislation requiring chipmakers to track advanced semiconductor exports and urging allies to limit chipmaking equipment sales to China. Beijing has threatened retaliation against these restrictions. The six-month extension allows both nations time to negotiate further while tensions over semiconductor technology and trade practices remain significant underlying issues in their bilateral relationship.",
-        "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+        "title": "DR Congo floods kill at least 115 in Kinshasa",
+        "summary": "Heavy flooding in Kinshasa, the capital of the Democratic Republic of Congo, has claimed at least 115 lives. The disaster resulted in deaths through multiple mechanisms including drowning, electrocution, and building collapses. The flooding occurred during the week preceding the report and affected numerous residents across the city. Kinshasa, situated along the Congo River, is vulnerable to seasonal flooding, though the scale of this particular disaster highlights the vulnerability of the densely populated urban area to natural disasters and the challenges authorities face in disaster response and prevention.",
+        "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o",
         "source": "BBC News",
-        "published_at": "Thu, 24 Dec 2026 14:25:11 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/world/2.mp3",
-        "title_hi": "अमेरिका और चीन व्यापार युद्धविराम को छह महीने के लिए बढ़ाने पर सहमत हुए",
-        "summary_hi": "संयुक्त राज्य अमेरिका और चीन ने अपने व्यापार युद्ध के युद्धविराम को अतिरिक्त छह महीने के लिए बढ़ाने पर सहमति व्यक्त की है, जो बढ़ते व्यापार तनाव से अस्थायी राहत प्रदान करता है। यह समझौता बढ़ते व्यापार घर्षण के बीच आता है, कांग्रेस ने हाल ही में चिपमेकर्स को उन्नत अर्धचालक निर्यात को ट्रैक करने के लिए आवश्यक कानून पारित किया है और सहयोगियों को चीन को चिपमेकिंग उपकरण की बिक्री को सीमित करने के लिए प्रोत्साहित किया है। बीजिंग ने इन प्रतिबंधों के खिलाफ प्रतिशोध की धमकी दी है। छह महीने का विस्तार दोनों राष्ट्रों को आगे बातचीत करने का समय देता है जबकि अर्धचालक प्रौद्योगिकी और व्यापार प्रथाओं पर तनाव उनके द्विपक्षीय संबंधों में महत्वपूर्ण अंतर्निहित मुद्दे बने रहते हैं।",
-        "audio_hi": ""
-      },
-      {
-        "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-        "summary": "Severe Christmas Eve storms disrupted travel across the United States, causing widespread flight cancellations and delays. Flood warnings were issued for coastal areas of the US and Canada, including parts of Connecticut and other vulnerable regions. The severe weather system brought dangerous conditions that impacted holiday travel plans for millions of people. Coastal communities faced particular risk from storm surge and flooding. The storms demonstrated the vulnerability of holiday travel infrastructure to severe winter weather events, affecting both air transportation and ground-based travel during one of the year's busiest travel periods.",
-        "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News",
-        "published_at": "Fri, 25 Dec 2026 01:21:15 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/world/3.mp3",
-        "title_hi": "क्रिसमस की पूर्व संध्या पर तूफान अमेरिका में उड़ान में अराजकता और बाढ़ की चेतावनी लाते हैं",
-        "summary_hi": "क्रिसमस की पूर्व संध्या पर गंभीर तूफान ने संयुक्त राज्य अमेरिका में यात्रा को बाधित किया, जिससे व्यापक उड़ान रद्दीकरण और देरी हुई। अमेरिका और कनाडा के तटीय क्षेत्रों के लिए बाढ़ की चेतावनी जारी की गई, जिसमें कनेक्टिकट के कुछ हिस्से और अन्य असुरक्षित क्षेत्र शामिल हैं। गंभीर मौसम प्रणाली ने खतरनाक स्थितियां लाईं जिन्होंने लाखों लोगों की छुट्टी की यात्रा योजनाओं को प्रभावित किया। तटीय समुदायों को तूफान की लहरों और बाढ़ से विशेष जोखिम का सामना करना पड़ा। तूफान ने गंभीर सर्दियों के मौसम की घटनाओं के लिए छुट्टी की यात्रा बुनियादी ढांचे की कमजोरी को प्रदर्शित किया, जिसने वर्ष की सबसे व्यस्त यात्रा अवधि के दौरान वायु परिवहन और जमीन-आधारित यात्रा दोनों को प्रभावित किया।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/world/3.mp3"
+        "published_at": "Thu, 24 Dec 2026 23:14:26 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/18ac/live/65202da0-0009-11f2-83aa-1be806eb3ef7.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/world/2.mp3"
       },
       {
         "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-        "summary": "Sheikh Hasina, Bangladesh's ousted leader, has declared she will return imminently despite being sentenced to death after conviction on crimes against humanity charges. Her statements have sparked widespread concerns about potential violence and instability in the country. The situation reflects deep political divisions and uncertainty about Bangladesh's future governance. Hasina's defiant stance and promised return have heightened tensions among the population, with many fearing renewed conflict. The case represents a significant political crisis in Bangladesh, with the ousted leader's determination to return contrasting sharply with the legal proceedings against her and public anxiety about potential consequences.",
+        "summary": "Sheikh Hasina, Bangladesh's ousted leader, has declared she will return to the country imminently despite being sentenced to death following conviction on crimes against humanity charges. Her statements have sparked widespread concern among the population about potential violence and instability. Hasina's ouster represents a significant political upheaval in Bangladesh, and her insistence on returning has created tension and uncertainty about the country's political future. The situation reflects deep divisions within Bangladeshi society and raises questions about the stability of the current interim government and the possibility of renewed conflict.",
         "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
         "published_at": "Fri, 25 Dec 2026 00:22:28 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f34/live/43824a60-ffe2-11f1-857b-116d6e26972c.png",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/world/4.mp3",
-        "title_hi": "जैसे ही बांग्लादेश की पदच्युत नेता कहती है कि वह किसी भी क्षण लौटेंगी, लोग हिंसा से डरते हैं",
-        "summary_hi": "शेख हसीना, बांग्लादेश की पदच्युत नेता, ने घोषणा की है कि वह मानवता के विरुद्ध अपराधों के आरोप में दोषसिद्धि के बाद मृत्यु की सजा दिए जाने के बावजूद तुरंत लौटेंगी। उनके बयानों ने देश में संभावित हिंसा और अस्थिरता के बारे में व्यापक चिंताएं पैदा की हैं। यह स्थिति गहरे राजनीतिक विभाजन और बांग्लादेश के भविष्य के शासन के बारे में अनिश्चितता को प्रतिबिंबित करती है। हसीना का आत्मविश्वासी रुख और वादा किया गया लौटना जनसंख्या के बीच तनाव को बढ़ा गया है, कई लोग नवीकृत संघर्ष के संभावित परिणामों से डरते हैं। यह मामला बांग्लादेश में एक महत्वपूर्ण राजनीतिक संकट का प्रतिनिधित्व करता है, पदच्युत नेता के लौटने का दृढ़ संकल्प उसके खिलाफ कानूनी कार्यवाही और संभावित परिणामों के बारे में जनता की चिंता के साथ तीव्र विपरीतता में है।",
-        "audio_hi": ""
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/world/3.mp3"
+      },
+      {
+        "title": "Al Jazeera network banned from operating in Pakistan",
+        "summary": "Pakistan has banned the Al Jazeera news network from operating within the country. The broadcaster attributes the ban partly to its coverage of a militant attack, characterizing the decision as undermining press freedom and journalistic independence. The move represents a significant restriction on media operations in Pakistan and raises concerns about government control over news coverage. Al Jazeera's reporting on sensitive security matters appears to have triggered the ban, reflecting tensions between Pakistani authorities and international media organizations over coverage of militant activities and national security issues.",
+        "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News",
+        "published_at": "Sat, 26 Dec 2026 07:05:51 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6144/live/3b3918f0-00f2-11f2-90a9-3de1c2e05833.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/world/4.mp3"
       }
     ],
     "usa": [
       {
-        "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-        "summary": "Severe Christmas Eve storms disrupted travel across the United States, causing widespread flight delays and cancellations. Flood warnings were issued for coastal areas of the US and Canada, including parts of Connecticut. The North East and North West regions experienced heavy rain, with some areas potentially receiving around six inches of precipitation. The expansive storm system swept hazards northward, creating significant travel disruption for millions of Americans during the busy holiday period and posing risks to infrastructure and communities in affected regions.",
-        "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+        "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+        "summary": "Severe winter storms swept across the United States during Christmas, with the Northeast experiencing the most significant impact. More than 2,700 flights were delayed and 400 cancelled as the severe weather disrupted holiday travel plans for millions of Americans. Hundreds of thousands of residents lost power, with additional flood warnings issued for the North East and North West regions. The storms continued into the long weekend, compounding travel disruptions during the peak holiday period when many Americans were attempting to reach their destinations for family gatherings and celebrations.",
+        "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
-        "published_at": "Fri, 25 Dec 2026 01:21:15 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa/0.mp3",
-        "title_hi": "क्रिसमस की पूर्व संध्या पर तूफान से उड़ानों में अराजकता और बाढ़ की चेतावनी अमेरिका में",
-        "summary_hi": "क्रिसमस की पूर्व संध्या पर आए गंभीर तूफानों ने संयुक्त राज्य अमेरिका में यात्रा को बाधित किया, जिससे उड़ानों में व्यापक देरी और रद्दीकरण हुए। तटीय क्षेत्रों में बाढ़ की चेतावनी जारी की गई, जिनमें कनेडा और अमेरिका के कुछ हिस्से शामिल हैं, विशेष रूप से कनेक्टिकट के कुछ भाग। उत्तर-पूर्व और उत्तर-पश्चिम क्षेत्रों में भारी बारिश हुई, कुछ क्षेत्रों में लगभग छह इंच तक वर्षा हुई। इस विशाल तूफान प्रणाली ने खतरों को उत्तर की ओर ले जाया, जिससे छुट्टियों की व्यस्त अवधि में लाखों अमेरिकियों के लिए यात्रा में महत्वपूर्ण व्यवधान पैदा हुआ और प्रभावित क्षेत्रों में बुनियादी ढांचे और समुदायों को जोखिम में डाला।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/usa/0.mp3"
+        "published_at": "Fri, 25 Dec 2026 21:15:05 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa/0.mp3"
       },
       {
         "title": "US-China trade truce extended by six months",
-        "summary": "The United States and China have extended their trade truce for an additional six months, providing temporary relief from escalating trade tensions between the two economic superpowers. The extension comes amid ongoing concerns about US chip restrictions that Trump is considering implementing, measures that have drawn criticism from Beijing. The trade agreement represents a significant diplomatic development, as both nations navigate complex economic and technological competition. The extension provides a window for negotiations while uncertainty remains regarding future US policy on semiconductor exports and broader trade relations with China.",
+        "summary": "The United States and China have extended their trade truce for an additional six months, providing temporary relief from escalating trade tensions between the two economic superpowers. The extension comes amid ongoing concerns about Trump administration plans to implement tighter restrictions on US chip sales to China, a move that has drawn criticism from Beijing. The agreement represents a continuation of negotiations aimed at managing bilateral trade disputes, though underlying tensions over technology exports and national security concerns remain unresolved. The chip restrictions under consideration represent a significant point of contention in US-China relations.",
         "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
         "published_at": "Thu, 24 Dec 2026 14:25:11 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa/1.mp3",
-        "title_hi": "अमेरिका-चीन व्यापार समझौता छह महीने के लिए बढ़ाया गया",
-        "summary_hi": "संयुक्त राज्य अमेरिका और चीन ने अपने व्यापार समझौते को अतिरिक्त छह महीने के लिए बढ़ाया है, जिससे दोनों आर्थिक महाशक्तियों के बीच बढ़ते व्यापार तनाव से अस्थायी राहत मिली है। यह विस्तार अमेरिकी चिप प्रतिबंधों के बारे में चिंताओं के बीच आया है जिन्हें ट्रम्प लागू करने पर विचार कर रहे हैं, ये उपाय बीजिंग की आलोचना का विषय रहे हैं। व्यापार समझौता एक महत्वपूर्ण राजनयिक विकास का प्रतिनिधित्व करता है, क्योंकि दोनों राष्ट्र जटिल आर्थिक और तकनीकी प्रतिस्पर्धा को नेविगेट कर रहे हैं। यह विस्तार बातचीत के लिए एक खिड़की प्रदान करता है जबकि अमेरिकी नीति के भविष्य के बारे में अनिश्चितता बनी रहती है, विशेष रूप से अर्धचालक निर्यात और चीन के साथ व्यापक व्यापार संबंधों के संबंध में।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/usa/1.mp3"
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa/1.mp3"
       },
       {
         "title": "Why are tensions high between the US and Cuba right now?",
-        "summary": "Tensions between the United States and Cuba have reached new heights due to a combination of economic sanctions and escalating military threats from the Trump administration. The deteriorating relationship reflects broader geopolitical concerns and represents a significant shift in US-Cuba relations. Economic sanctions continue to strain Cuba's economy, while Trump's threats of military action have intensified diplomatic friction. The situation underscores ongoing Cold War-era tensions and contemporary policy disagreements between the two nations, with potential implications for regional stability and humanitarian concerns in the Caribbean region.",
+        "summary": "Tensions between the United States and Cuba have reached new heights due to a combination of economic sanctions and escalating military threats from the Trump administration. The US has maintained and intensified its long-standing sanctions regime against Cuba while simultaneously threatening potential military action against the island nation. These developments represent a significant escalation in bilateral relations and reflect broader geopolitical tensions in the Western Hemisphere. The situation underscores ongoing diplomatic challenges between Washington and Havana, with military posturing adding a dangerous dimension to already strained economic and political relations between the two countries.",
         "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
-        "published_at": "Thu, 24 Dec 2026 21:56:13 GMT",
+        "published_at": "Fri, 25 Dec 2026 14:55:53 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa/2.mp3",
-        "title_hi": "अभी अमेरिका और क्यूबा के बीच तनाव क्यों अधिक है?",
-        "summary_hi": "संयुक्त राज्य अमेरिका और क्यूबा के बीच तनाव आर्थिक प्रतिबंधों और ट्रम्प प्रशासन की ओर से बढ़ती सैन्य धमकियों के कारण नई ऊंचाइयों पर पहुंच गया है। बिगड़ते संबंध व्यापक भू-राजनीतिक चिंताओं को दर्शाते हैं और अमेरिका-क्यूबा संबंधों में एक महत्वपूर्ण बदलाव का प्रतिनिधित्व करते हैं। आर्थिक प्रतिबंध क्यूबा की अर्थव्यवस्था को तनाव में डाल रहे हैं, जबकि ट्रम्प की सैन्य कार्रवाई की धमकियों ने राजनयिक घर्षण को तीव्र किया है। यह स्थिति शीत युद्ध के युग के तनाव और दोनों राष्ट्रों के बीच समकालीन नीति असहमति को रेखांकित करती है, जिसके कैरिबियन क्षेत्र में क्षेत्रीय स्थिरता और मानवीय चिंताओं के लिए संभावित प्रभाव हैं।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/usa/2.mp3"
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa/2.mp3"
       },
       {
-        "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-        "summary": "Two astronauts conducted an urgent spacewalk outside the International Space Station on Christmas Eve but encountered technical difficulties during the mission. The astronauts were unable to disconnect one of four ammonia lines on a failing coolant pump, which was the primary objective of the spacewalk. The technical malfunction with the connector prevented completion of the critical maintenance task needed to repair the station's cooling system. Despite the setback, the astronauts successfully floated outside to attempt the repair, highlighting the challenges of conducting complex maintenance operations in the harsh environment of space.",
-        "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News",
-        "published_at": "Thu, 24 Dec 2026 20:54:43 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6f8/live/525d6c80-ffd4-11f1-857b-116d6e26972c.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa/3.mp3",
-        "title_hi": "क्रिसमस की पूर्व संध्या पर अंतर्राष्ट्रीय अंतरिक्ष स्टेशन पर 'मुश्किल' कनेक्टर से अंतरिक्ष यात्रा बाधित",
-        "summary_hi": "दो अंतरिक्ष यात्रियों ने क्रिसमस की पूर्व संध्या पर अंतर्राष्ट्रीय अंतरिक्ष स्टेशन के बाहर एक आपातकालीन अंतरिक्ष यात्रा का संचालन किया लेकिन मिशन के दौरान तकनीकी कठिनाइयों का सामना किया। अंतरिक्ष यात्री एक विफल शीतलन पंप पर चार अमोनिया लाइनों में से एक को डिस्कनेक्ट करने में असमर्थ रहे, जो अंतरिक्ष यात्रा का प्राथमिक उद्देश्य था। कनेक्टर के साथ तकनीकी खराबी ने स्टेशन की शीतलन प्रणाली की मरम्मत के लिए आवश्यक महत्वपूर्ण रखरखाव कार्य को पूरा करने से रोका। इस बाधा के बावजूद, अंतरिक्ष यात्री मरम्मत का प्रयास करने के लिए सफलतापूर्वक बाहर निकले, जो अंतरिक्ष के कठोर वातावरण में जटिल रखरखाव संचालन करने की चुनौतियों को उजागर करता है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/usa/3.mp3"
-      },
-      {
-        "title": "California encourages Colorado River states to follow its lead",
-        "summary": "California has proposed a strategy to address the critical water deficit affecting the seven states that depend on the Colorado River for water resources. California claims it can cover the substantial water shortfall for at least a couple of years, offering a potential solution to the ongoing water crisis. The proposal represents California's attempt to lead regional efforts in managing the Colorado River's diminishing water supply, a challenge exacerbated by drought and climate change. However, questions remain about the long-term viability and sustainability of California's strategy, and whether upstream states will adopt similar conservation measures to address the persistent water shortage affecting the entire region.",
-        "url": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis",
+        "title": "Faith leaders warn AI personhood would harm society",
+        "summary": "Religious and political leaders across the faith spectrum have issued a joint warning against granting artificial intelligence legal personhood status, arguing such action would fundamentally harm society. In an open letter, these leaders contend that \"human identity and human destiny are at stake\" if AI systems are granted legal rights equivalent to persons. The statement reflects growing concerns about the implications of advancing AI technology and the need for careful ethical consideration before establishing new legal frameworks. The coalition of faith leaders represents a rare bipartisan effort to address emerging technological challenges and their potential societal consequences.",
+        "url": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
         "source": "NPR Topics: National",
-        "published_at": "Fri, 25 Dec 2026 00:01:00 -0500",
-        "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x3375+0+313/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F63%2F4e0370bf4909aae6f31cdff14add%2Fap22346694223115.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa/4.mp3",
-        "title_hi": "कैलिफोर्निया कोलोराडो नदी के राज्यों को अपना नेतृत्व अपनाने के लिए प्रोत्साहित करता है",
-        "summary_hi": "कैलिफोर्निया ने कोलोराडो नदी पर निर्भर सात राज्यों को प्रभावित करने वाली गंभीर जल कमी को संबोधित करने के लिए एक रणनीति का प्रस्ताव दिया है। कैलिफोर्निया का दावा है कि वह कम से कम कुछ वर्षों के लिए पर्याप्त जल कमी को कवर कर सकता है, जो चल रहे जल संकट के लिए एक संभावित समाधान प्रदान करता है। यह प्रस्ताव कोलोराडो नदी की घटती जल आपूर्ति को प्रबंधित करने में क्षेत्रीय प्रयासों का नेतृत्व करने के लिए कैलिफोर्निया का प्रयास है, एक चुनौती जो सूखे और जलवायु परिवर्तन से बढ़ी है। हालांकि, कैलिफोर्निया की रणनीति की दीर्घकालिक व्यवहार्यता और स्थिरता के बारे में सवाल बने हुए हैं, और क्या अपस्ट्रीम राज्य पूरे क्षेत्र को प्रभावित करने वाली लगातार जल कमी को संबोधित करने के लिए समान संरक्षण उपाय अपनाएंगे।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/usa/4.mp3"
+        "published_at": "Fri, 25 Dec 2026 17:23:20 -0500",
+        "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1372x772+0+72/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fee%2F8b%2F7ab6a7224ada98ab634663532d01%2Fap25254644570367.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa/3.mp3"
+      },
+      {
+        "title": "Christmas coal: Trump signs 100% tariff on anthracite imports, citing national security",
+        "summary": "President Donald Trump signed a 100% tariff on imported anthracite coal on Christmas Eve, invoking national security powers to protect Pennsylvania's domestic coal mining industry. The tariff represents a significant protectionist measure aimed at shielding American coal producers from foreign competition. By framing the tariff as a national security issue, the administration justified the trade barrier under existing legal authorities that allow such measures for defense purposes. The move reflects the administration's broader trade policy approach emphasizing domestic industry protection and represents a substantial increase in import costs for anthracite coal entering the United States market.",
+        "url": "https://www.msn.com/en-us/news/other/christmas-coal-trump-signs-100-tariff-on-anthracite-imports-citing-national-security/ar-AA2kka33",
+        "source": "Fox Business",
+        "published_at": "2026-12-25T14:38:04+00:00",
+        "image": "https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/854081161001/38eb279f-9a2c-4133-9d00-4f6efffa34d0/78b918bb-70d9-4a94-ba06-8b7acc265822/1280x720/match/676/380/image.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa/4.mp3"
       }
     ],
     "india": [
       {
-        "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
-        "summary": "Former Bangladesh Prime Minister Sheikh Hasina, who fled into exile following a violent crackdown on anti-government protests, has signaled her intention to return within days. Her potential return marks a significant development in India-Bangladesh relations, as Hasina's government had maintained close ties with India before her departure. The situation reflects broader regional tensions and political instability in Bangladesh, with implications for bilateral diplomatic relations and regional security dynamics in South Asia.",
-        "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News",
-        "published_at": "Wed, 23 Dec 2026 01:18:57 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e950/live/5292eb70-fe13-11f1-946f-6352b676968a.jpg",
-        "audio": "",
-        "title_hi": "भारत-बांग्लादेश तनाव बढ़ता है क्योंकि हसीना लौटने का संकेत देती हैं",
-        "summary_hi": "पूर्व बांग्लादेश प्रधानमंत्री शेख हसीना, जो सरकार विरोधी प्रदर्शनों की हिंसक कार्रवाई के बाद निर्वासन में चली गईं, ने कुछ दिनों में लौटने का इरादा जताया है। उनकी संभावित वापसी भारत-बांग्लादेश संबंधों में एक महत्वपूर्ण विकास है, क्योंकि हसीना की सरकार ने उनके प्रस्थान से पहले भारत के साथ घनिष्ठ संबंध बनाए रखे थे। यह स्थिति बांग्लादेश में व्यापक क्षेत्रीय तनाव और राजनीतिक अस्थिरता को दर्शाती है, जिसका द्विपक्षीय राजनयिक संबंधों और दक्षिण एशिया में क्षेत्रीय सुरक्षा गतिविधियों पर प्रभाव है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/india/0.mp3"
-      },
-      {
-        "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-        "summary": "Punjab faces a growing crisis as unmanned drones ferry heroin across the Pakistan-India border, fueling widespread drug addiction and devastating families throughout the region. The use of drone technology to smuggle narcotics represents an escalation in cross-border drug trafficking, enabling traffickers to bypass traditional security measures. Communities are experiencing alarming rates of overdose deaths and addiction among youth, creating significant public health and social challenges. The situation underscores vulnerabilities in border security and the urgent need for coordinated counter-narcotics strategies.",
-        "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News",
-        "published_at": "Mon, 21 Dec 2026 00:12:22 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8ad7/live/c531a1d0-fd19-11f1-83aa-1be806eb3ef7.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/india/1.mp3",
-        "title_hi": "ड्रोन से ड्रग तस्करी से पंजाब में भय और नशे की समस्या बढ़ रही है",
-        "summary_hi": "पंजाब एक बढ़ते संकट का सामना कर रहा है क्योंकि मानवरहित ड्रोन पाकिस्तान-भारत सीमा के पार हेरोइन ले जा रहे हैं, जिससे व्यापक नशीली दवाओं की लत और पूरे क्षेत्र में परिवारों का विनाश हो रहा है। नशीली दवाओं की तस्करी के लिए ड्रोन तकनीक का उपयोग सीमा पार ड्रग तस्करी में एक वृद्धि का प्रतिनिधित्व करता है, जो तस्करों को पारंपरिक सुरक्षा उपायों को दरकिनार करने में सक्षम बनाता है। समुदाय युवाओं में ओवरडोज मृत्यु और नशे की चिंताजनक दरों का अनुभव कर रहे हैं, जिससे महत्वपूर्ण सार्वजनिक स्वास्थ्य और सामाजिक चुनौतियां पैदा हो रही हैं। यह स्थिति सीमा सुरक्षा में कमजोरियों और समन्वित नशीली दवाओं विरोधी रणनीतियों की तत्काल आवश्यकता को रेखांकित करती है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/india/1.mp3"
-      },
-      {
-        "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
-        "summary": "A hydropower development initiative in India's Western Ghats region is raising significant environmental concerns regarding the preservation of one of the world's most biodiverse ecosystems. The push for clean energy expansion conflicts with conservation efforts to protect forests and indigenous communities dependent on the region's natural resources. The Western Ghats, recognized as a biodiversity hotspot, faces potential ecological damage from infrastructure development. This tension between renewable energy goals and environmental protection highlights the complex trade-offs in India's energy transition strategy.",
-        "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News",
-        "published_at": "Tue, 22 Dec 2026 12:25:25 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e294/live/28ab1560-f857-11f1-8532-635291c868b6.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/india/2.mp3",
-        "title_hi": "जलविद्युत परियोजना भारत के सबसे समृद्ध जैव विविधता हॉटस्पॉट को खतरे में डाल रही है",
-        "summary_hi": "भारत के पश्चिमी घाट क्षेत्र में एक जलविद्युत विकास पहल विश्व के सबसे जैव विविध पारिस्थितिकी तंत्र में से एक के संरक्षण के संबंध में महत्वपूर्ण पर्यावरणीय चिंताएं बढ़ा रही है। स्वच्छ ऊर्जा विस्तार का दबाव वनों और क्षेत्र के प्राकृतिक संसाधनों पर निर्भर स्वदेशी समुदायों की सुरक्षा के प्रयासों के साथ टकराता है। पश्चिमी घाट, जिसे जैव विविधता हॉटस्पॉट के रूप में मान्यता दी गई है, बुनियादी ढांचे के विकास से संभावित पारिस्थितिक क्षति का सामना कर रहा है। नवीकरणीय ऊर्जा लक्ष्यों और पर्यावरण संरक्षण के बीच यह तनाव भारत की ऊर्जा संक्रमण रणनीति में जटिल व्यापार-बंद को उजागर करता है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/india/2.mp3"
-      },
-      {
-        "title": "India mine blast toll rises to 42 as search for missing workers continues",
-        "summary": "A catastrophic explosion at an Indian coal mine has claimed 42 lives, with rescue operations continuing to locate additional missing workers. The disaster has prompted investigations into safety protocols and worker accountability, particularly regarding the actual number of personnel present during the incident. The incident raises critical questions about mining safety standards, regulatory oversight, and workplace conditions in India's extractive industries. Families of victims await updates as search and rescue teams work to recover remaining workers and determine the explosion's cause.",
-        "url": "https://www.bbc.co.uk/news/articles/c9zr55xdvexlo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News",
-        "published_at": "Fri, 18 Dec 2026 06:13:25 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d387/live/72435fa0-faa2-11f1-adf2-2fe89d6085c8.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/india/3.mp3",
-        "title_hi": "भारतीय खदान विस्फोट में मृत्यु दर 42 तक पहुंची, लापता कर्मचारियों की खोज जारी है",
-        "summary_hi": "एक भारतीय कोयला खदान में एक विनाशकारी विस्फोट ने 42 लोगों की जान ले ली है, और बचाव अभियान अतिरिक्त लापता कर्मचारियों को खोजने के लिए जारी है। इस आपदा ने सुरक्षा प्रोटोकॉल और कर्मचारी जवाबदेही में जांच को प्रेरित किया है, विशेष रूप से घटना के दौरान मौजूद कर्मचारियों की वास्तविक संख्या के संबंध में। यह घटना भारत के खनन उद्योग में खनन सुरक्षा मानकों, नियामक निरीक्षण और कार्यस्थल की स्थितियों के बारे में महत्वपूर्ण प्रश्न उठाती है। पीड़ितों के परिवार अपडेट की प्रतीक्षा कर रहे हैं क्योंकि खोज और बचाव दल शेष कर्मचारियों को पुनः प्राप्त करने और विस्फोट के कारण का निर्धारण करने के लिए काम कर रहे हैं।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/india/3.mp3"
-      },
-      {
         "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-        "summary": "India and the European Union have concluded a landmark trade agreement, significantly reshaping bilateral economic relations and market access between the two entities. The deal represents a strategic response to evolving global trade dynamics, particularly amid the Trump administration's protectionist tariff policies affecting international commerce. The agreement aims to open new market opportunities for both parties and strengthen economic ties during a period of global trade uncertainty. This major trade pact reflects India's efforts to diversify partnerships and secure favorable terms amid shifting geopolitical and economic conditions worldwide.",
+        "summary": "India and the European Union have signed a landmark trade deal that opens markets and reshapes bilateral ties amid global economic uncertainty caused by Trump's tariff policies. This significant agreement represents a strategic pivot for India as it navigates changing international trade dynamics. The deal aims to strengthen economic cooperation between India and the EU, creating new opportunities for businesses and trade flows between the two regions. The timing is notable given the broader context of trade tensions and protectionist measures reshaping global commerce, positioning India as an important player in reshaping international economic relationships during a period of significant geopolitical and trade uncertainty.",
         "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
         "published_at": "Thu, 17 Dec 2026 06:22:05 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1dd/live/5387bf90-f9dd-11f1-84f5-b94b3c47d8c3.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/india/4.mp3",
-        "title_hi": "भारत और यूरोपीय संघ ने 'सभी सौदों का सौदा' पर हस्ताक्षर किए क्योंकि ट्रम्प वैश्विक व्यापार को नया आकार दे रहे हैं",
-        "summary_hi": "भारत और यूरोपीय संघ ने एक ऐतिहासिक व्यापार समझौते का समापन किया है, जो दोनों संस्थाओं के बीच द्विपक्षीय आर्थिक संबंधों और बाजार पहुंच को महत्वपूर्ण रूप से नया आकार दे रहा है। यह समझौता विकसित वैश्विक व्यापार गतिविधियों के प्रति एक रणनीतिक प्रतिक्रिया का प्रतिनिधित्व करता है, विशेष रूप से ट्रम्प प्रशासन की संरक्षणवादी टैरिफ नीतियों के बीच जो अंतर्राष्ट्रीय वाणिज्य को प्रभावित कर रही हैं। यह समझौता दोनों पक्षों के लिए नई बाजार के अवसर खोलने और वैश्विक व्यापार अनिश्चितता की अवधि के दौरान आर्थिक संबंधों को मजबूत करने का लक्ष्य रखता है। यह प्रमुख व्यापार समझौता विश्वव्यापी बदलती भू-राजनीतिक और आर्थिक स्थितियों के बीच भारत की साझेदारी में विविधता लाने और अनुकूल शर्तें सुरक्षित करने के प्रयासों को दर्शाता है।",
-        "audio_hi": ""
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/india/0.mp3"
+      },
+      {
+        "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+        "summary": "Drug-carrying drones are ferrying heroin across the India-Pakistan border into Punjab, creating a public health crisis as families lose children to drug overdoses. The use of unmanned aerial vehicles to smuggle narcotics represents a new challenge for border security and law enforcement agencies. The crisis is devastating communities in Punjab, with addiction rates rising and families struggling with the loss of loved ones. This emerging smuggling method highlights vulnerabilities in border security infrastructure and the evolving tactics of drug trafficking networks. The situation reflects broader concerns about transnational organized crime and the need for enhanced surveillance and interdiction capabilities to combat this growing threat to public health and security.",
+        "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News",
+        "published_at": "Mon, 21 Dec 2026 00:12:22 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8ad7/live/c531a1d0-fd19-11f1-83aa-1be806eb3ef7.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/india/1.mp3"
+      },
+      {
+        "title": "How India became the world's 'protest capital'",
+        "summary": "India recorded more protests than any country globally in 2026, driven by economic hardship, political grievances, and activism from a new generation of citizens. The surge in demonstrations reflects widespread discontent over economic conditions and governance issues affecting diverse segments of society. This trend underscores India's vibrant democratic culture where citizens actively engage in civic participation through street protests and demonstrations. The protests span various causes and regions, indicating systemic concerns across the nation. The emergence of new activist movements and youth-led campaigns demonstrates evolving forms of political engagement and dissent. This phenomenon highlights both the strength of democratic freedoms in India and underlying tensions within society regarding economic opportunity, political representation, and social justice.",
+        "url": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News",
+        "published_at": "Tue, 15 Dec 2026 00:31:52 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c258/live/b5c11ad0-f703-11f1-8356-f92457f632dc.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/india/2.mp3"
+      },
+      {
+        "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+        "summary": "A hydropower project in India's Western Ghats is raising significant environmental concerns as it threatens one of the country's most biodiverse regions. The push for clean energy development is creating tension between renewable energy goals and ecological preservation. The Western Ghats, recognized for exceptional biodiversity and endemic species, faces potential habitat destruction and ecosystem disruption from the project. Local communities dependent on forest resources and traditional livelihoods are also at risk from the development. Environmental advocates warn that the project could irreversibly damage unique ecosystems and displace indigenous populations. This situation exemplifies the broader challenge India faces in balancing climate change mitigation through renewable energy expansion with the imperative to protect critical natural habitats and preserve biodiversity for future generations.",
+        "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News",
+        "published_at": "Tue, 22 Dec 2026 12:25:25 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e294/live/28ab1560-f857-11f1-8532-635291c868b6.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/india/3.mp3"
+      },
+      {
+        "title": "The doctor taking on India's healthcare giants to save children",
+        "summary": "An Indian paediatrician has emerged as a prominent public figure by challenging powerful pharmaceutical companies in the healthcare sector. The doctor's advocacy work focuses on protecting children's health and ensuring access to affordable, safe medications. By confronting major pharmaceutical corporations, the physician is addressing issues of drug pricing, safety standards, and corporate accountability in India's healthcare system. This individual's activism represents a broader movement toward consumer protection and ethical practices in the pharmaceutical industry. The doctor's efforts highlight systemic problems within India's healthcare landscape, including corporate influence over medical practices and pricing structures. This story underscores the importance of medical professionals using their expertise and platforms to advocate for public health interests against powerful commercial entities.",
+        "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News",
+        "published_at": "Wed, 23 Dec 2026 22:54:43 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7432/live/350b4a70-fd41-11f1-ad09-436e17b59a2d.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/india/4.mp3"
       }
     ],
     "odisha": [
       {
-        "title": "Union Cabinet approves ₹21,507 crore infrastructure projects: New Odisha railway lines and six-lane Hyderabad-Vijayawada highway",
-        "summary": "The Union Cabinet, chaired by Prime Minister Narendra Modi, has approved three major infrastructure projects totaling ₹21,507 crore investment. The approved initiatives include two new railway lines in Odisha and the expansion of the Hyderabad-Vijayawada National Highway to six lanes. These projects are expected to significantly boost economic development, create employment opportunities, and improve connectivity in the region. The railway projects, valued at ₹11,220 crore, will enhance transportation infrastructure and support industrial growth in Odisha.",
-        "url": "https://www.msn.com/en-in/news/other/union-cabinet-approves-21-507-crore-infrastructure-projects-new-odisha-railway-lines-and-six-lane-hyderabad-vijayawada-highway/ar-AA2kj6ZD",
-        "source": "Newspoint",
-        "published_at": "2026-12-25T07:32:30+00:00",
-        "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kjSvD.img?w=640&h=360&m=6&x=335&y=41&s=61&d=61",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/odisha/0.mp3",
-        "title_hi": "संघीय मंत्रिमंडल ने ₹21,507 करोड़ की बुनियादी ढांचा परियोजनाओं को मंजूरी दी: ओडिशा की नई रेलवे लाइनें और हैदराबाद-विजयवाड़ा छह-लेन राजमार्ग",
-        "summary_hi": "प्रधानमंत्री नरेंद्र मोदी की अध्यक्षता में संघीय मंत्रिमंडल ने कुल ₹21,507 करोड़ के निवेश वाली तीन प्रमुख बुनियादी ढांचा परियोजनाओं को मंजूरी दी है। अनुमोदित पहल में ओडिशा में दो नई रेलवे लाइनें और हैदराबाद-विजयवाड़ा राष्ट्रीय राजमार्ग को छह लेन में विस्तारित करना शामिल है। इन परियोजनाओं से क्षेत्र में आर्थिक विकास में उल्लेखनीय वृद्धि, रोजगार के अवसर और कनेक्टिविटी में सुधार की उम्मीद है। ₹11,220 करोड़ की मूल्य वाली रेलवे परियोजनाएं परिवहन बुनियादी ढांचे को बेहतर बनाएंगी और ओडिशा में औद्योगिक विकास को समर्थन देंगी।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/odisha/0.mp3"
-      },
-      {
-        "title": "Odisha Law Commission proposes Uniform Civil Code bill for state adoption",
-        "summary": "The Odisha State Law Commission has recommended implementing a Uniform Civil Code named Saman Nagarika Samhita Odisha Vidheyak to standardize personal laws across regions and religions, with exemptions for Scheduled Tribe communities. The proposal aims to create civil law uniformity throughout the state and has been forwarded to the state Cabinet for further consideration and approval. This recommendation positions Odisha among states moving toward UCC implementation, marking a significant policy development in the state's legal framework and governance structure.",
-        "url": "https://www.msn.com/en-in/news/other/odisha-law-commission-proposes-uniform-civil-code-bill-for-state-adoption/ar-AA2kjp2o",
-        "source": "Asianet Newsable",
-        "published_at": "2026-12-25T09:30:03+00:00",
-        "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kjE6w.img?w=768&h=432&m=6&x=317&y=153&s=256&d=256",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/odisha/1.mp3",
-        "title_hi": "ओडिशा विधि आयोग ने राज्य द्वारा अपनाने के लिए समान नागरिक संहिता विधेयक का प्रस्ताव दिया",
-        "summary_hi": "ओडिशा राज्य विधि आयोग ने समान नागरिक संहिता नामक सामान नागरिक संहिता ओडिशा विधेयक को लागू करने की सिफारिश की है ताकि क्षेत्रों और धर्मों में व्यक्तिगत कानूनों को मानकीकृत किया जा सके, अनुसूचित जनजाति समुदायों के लिए छूट के साथ। यह प्रस्ताव पूरे राज्य में नागरिक कानून की एकरूपता बनाने का लक्ष्य रखता है और आगे विचार और अनुमोदन के लिए राज्य मंत्रिमंडल को भेजा गया है। यह सिफारिश ओडिशा को यूसीसी कार्यान्वयन की ओर बढ़ने वाले राज्यों में स्थान देती है, जो राज्य के कानूनी ढांचे और शासन संरचना में एक महत्वपूर्ण नीति विकास को चिह्नित करता है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/odisha/1.mp3"
-      },
-      {
-        "title": "GRIDCO and GGGI Identify Harabhangi and Ramial Reservoirs for 200 MW of Floating Solar Projects in Odisha",
-        "summary": "Odisha has identified two priority reservoirs for developing 200 MW of floating solar power projects as part of its renewable energy expansion strategy. Harabhangi Reservoir in Gajapati district and Ramial Reservoir have been selected for these floating solar installations. This initiative represents a significant step toward sustainable energy generation and environmental conservation in the state. The floating solar projects will leverage existing water bodies for clean energy production, contributing to Odisha's renewable energy goals and reducing carbon emissions while utilizing land efficiently.",
-        "url": "https://indianmasterminds.com/news/gridco-gggi-200-mw-floating-solar-projects-odisha-reservoirs-261380/",
-        "source": "Indian Masterminds",
-        "published_at": "2026-12-25T08:55:00+00:00",
-        "image": "https://indianmasterminds.com/wp-content/uploads/2026/12/Odisha-Floating-Solar-Projects.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/odisha/2.mp3",
-        "title_hi": "ग्रिडको और जीजीजीआई ने ओडिशा में 200 मेगावाट की फ्लोटिंग सौर परियोजनाओं के लिए हरभंगी और रामियाल जलाशयों की पहचान की",
-        "summary_hi": "ओडिशा ने अपनी नवीकरणीय ऊर्जा विस्तार रणनीति के हिस्से के रूप में फ्लोटिंग सौर शक्ति परियोजनाओं के विकास के लिए 200 मेगावाट के लिए दो प्राथमिकता जलाशयों की पहचान की है। गजपति जिले में हरभंगी जलाशय और रामियाल जलाशय को इन फ्लोटिंग सौर स्थापनाओं के लिए चुना गया है। यह पहल राज्य में टिकाऊ ऊर्जा उत्पादन और पर्यावरण संरक्षण की ओर एक महत्वपूर्ण कदम का प्रतिनिधित्व करता है। फ्लोटिंग सौर परियोजनाएं स्वच्छ ऊर्जा उत्पादन के लिए मौजूदा जल निकायों का लाभ उठाएंगी, ओडिशा के नवीकरणीय ऊर्जा लक्ष्यों में योगदान देंगी और कार्बन उत्सर्जन को कम करते हुए भूमि का कुशलतापूर्वक उपयोग करेंगी।",
-        "audio_hi": ""
-      },
-      {
-        "title": "Odisha woman arrested over committing job fraud posing as RI, cheats jewellery shop of over 900g gold",
-        "summary": "An Odisha woman has been arrested for perpetrating job fraud by impersonating a Revenue Inspector (RI) and defrauding people with false employment promises. The accused allegedly cheated a jewellery shop of over 900 grams of gold through this fraudulent scheme. This case highlights the growing menace of identity fraud and employment scams in the state. The arrest underscores law enforcement's efforts to combat organized fraud networks that exploit public trust by assuming official identities to perpetrate financial crimes and theft.",
-        "url": "https://odishatv.in/odisha/odisha-woman-arrested-over-committing-job-fraud-posing-as-ri-cheats-jewellery-shop-of-over-900g-gold-12947718",
+        "title": "Nipah virus scare in Odisha after Telangana reports seven cases, five deaths",
+        "summary": "Following seven confirmed Nipah virus cases and five deaths reported in Telangana, Odisha's Health Department has implemented heightened precautionary measures across Malkangiri and other districts of the undivided Koraput region. The state has activated surveillance protocols and monitoring systems to prevent potential spread of the virus into Odisha. Health officials are coordinating with neighboring states and conducting awareness campaigns in vulnerable areas. The Nipah virus, a zoonotic pathogen with high mortality rates, poses significant public health concerns. Odisha's proactive response aims to contain any potential outbreak through early detection, isolation procedures, and community engagement to mitigate transmission risks.",
+        "url": "https://odishatv.in/odisha/nipah-virus-scare-in-odisha-after-telangana-reports-seven-cases-five-deaths-12950993",
         "source": "Odisha TV",
-        "published_at": "2026-12-25T10:36:00+00:00",
-        "image": "https://img-cdn.publive.online/fit-in/1280x960/filters:format(webp)/odishatv/media/media_files/2026/12/25/police-escort-the-accused-woman-as-seized-gold-ornaments-are-displayed-in-sambalpur-2026-12-25-16-05-01.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/odisha/3.mp3",
-        "title_hi": "ओडिशा की महिला को राजस्व निरीक्षक का रूप धारण करके नौकरी धोखाधड़ी के लिए गिरफ्तार किया गया, गहने की दुकान से 900 ग्राम से अधिक सोना ठगा",
-        "summary_hi": "एक ओडिशा महिला को राजस्व निरीक्षक (आरआई) का प्रतिरूपण करके नौकरी धोखाधड़ी करने और झूठे रोजगार वादों से लोगों को धोखा देने के लिए गिरफ्तार किया गया है। आरोपी ने इस धोखाधड़ी योजना के माध्यम से एक गहने की दुकान से 900 ग्राम से अधिक सोना ठगा है। यह मामला राज्य में पहचान धोखाधड़ी और रोजगार घोटालों के बढ़ते खतरे को उजागर करता है। गिरफ्तारी कानून प्रवर्तन के संगठित धोखाधड़ी नेटवर्क से लड़ने के प्रयासों को रेखांकित करती है जो वित्तीय अपराध और चोरी करने के लिए आधिकारिक पहचान ग्रहण करके जनता के विश्वास का दुरुपयोग करते हैं।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/odisha/3.mp3"
+        "published_at": "2026-12-02T12:00:23+00:00",
+        "image": "https://www.bing.com/th?id=ONUT.KT-WTvmNxJt0zBA-lDFpwg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/odisha/0.mp3"
       },
       {
-        "title": "Odisha's Chhena Poda among world's 100 best cakes, ranks 97th in TasteAtlas awards",
-        "summary": "Odisha's traditional dessert Chhena Poda has achieved global recognition by ranking 97th among the world's 100 best cakes in the TasteAtlas awards. This iconic caramelized sweet, made from cottage cheese and jaggery, represents Odisha's rich culinary heritage and has gained international acclaim. The recognition highlights the cultural significance and gastronomic excellence of traditional Odia cuisine on the world stage. This achievement brings pride to the state and promotes Odisha's food culture globally, potentially boosting culinary tourism and traditional food industry recognition.",
-        "url": "https://www.cnbctv18.com/lifestyle/food-and-drinks/odisha-chhena-poda-among-world-100-best-cakes-ranks-97th-in-tasteatlas-awards-20060444.htm",
-        "source": "CNBCTV18",
-        "published_at": "2026-12-24T12:59:00+00:00",
-        "image": "https://images.cnbctv18.com/uploads/2026/12/chhena-poda-2026-12-89e7377ffec2567fbc2cb98788de8457.jpg?impolicy=website&width=416&height=234",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/odisha/4.mp3",
-        "title_hi": "ओडिशा की छेना पोड़ा विश्व की 100 सर्वश्रेष्ठ केकों में शामिल, टेस्टएटलस पुरस्कारों में 97वें स्थान पर रैंक की गई",
-        "summary_hi": "ओडिशा की पारंपरिक मिठाई छेना पोड़ा ने टेस्टएटलस पुरस्कारों में विश्व की 100 सर्वश्रेष्ठ केकों में 97वें स्थान पर रैंक करके वैश्विक मान्यता प्राप्त की है। यह प्रतिष्ठित कारमेलाइज्ड मिठाई, जो छेना और गुड़ से बनी है, ओडिशा की समृद्ध पाक विरासत का प्रतिनिधित्व करती है और अंतर्राष्ट्रीय प्रशंसा प्राप्त की है। यह मान्यता विश्व मंच पर पारंपरिक ओड़िया व्यंजनों की सांस्कृतिक महत्ता और गैस्ट्रोनॉमिक उत्कृष्टता को उजागर करती है। यह उपलब्धि राज्य को गर्व से भर देती है और ओडिशा की खाद्य संस्कृति को विश्व स्तर पर बढ़ावा देती है, जिससे पाक पर्यटन और पारंपरिक खाद्य उद्योग की मान्यता में वृद्धि की संभावना है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/odisha/4.mp3"
+        "title": "Tusker found dead with both tusks missing in Odisha's Nayagarh, poaching suspected",
+        "summary": "A decomposed elephant carcass was discovered in Sapua reserved forest near Rupapalli mouza under Khandapada forest range in Nayagarh district, Odisha. Both tusks were missing from the tusker, indicating suspected poaching activity. Forest officials have launched investigations into the incident, examining evidence at the site and reviewing patrol records. The discovery highlights ongoing wildlife trafficking concerns in Odisha's forest reserves. Elephant poaching remains a critical conservation challenge, driven by illegal ivory trade demand. Authorities are intensifying anti-poaching operations and strengthening forest protection measures to combat wildlife crime and preserve endangered elephant populations in the region.",
+        "url": "https://odishatv.in/odisha/tusker-found-dead-with-both-tusks-missing-in-odishas-nayagarh-poaching-suspected-12950935",
+        "source": "Odisha TV",
+        "published_at": "2026-11-17T12:00:23+00:00",
+        "image": "https://www.bing.com/th?id=ONUT.HNhcxOZC4ucyTc5D1oOgkQ",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/odisha/1.mp3"
+      },
+      {
+        "title": "Down but not out: Naveen Patnaik eyes 2029 comeback, targets BJP's 'double-engine' government",
+        "summary": "Former Odisha Chief Minister Naveen Patnaik has signaled his intention to lead the Biju Janata Dal's comeback bid in the 2029 state elections. Addressing party members, Patnaik criticized the current BJP-led government's performance, characterizing it as a 'double-engine' administration that has disappointed citizens and pushed Odisha backward. After leading the BJD for over two decades, Patnaik remains committed to the party's helm and is mobilizing support for electoral revival. He is highlighting governance failures, economic concerns, and inflation issues affecting the state. The BJD aims to reclaim power by presenting an alternative vision and reconnecting with voters through grassroots engagement and policy-focused campaigns.",
+        "url": "https://indianexpress.com/article/india/naveen-patnaik-bjd-foundation-day-odisha-2029-double-engine-government-inflation-11021936/",
+        "source": "The Indian Express",
+        "published_at": "2026-12-04T12:00:23+00:00",
+        "image": "https://www.bing.com/th?id=ONUT.dujk4blku0QGnp89jPIp7w",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/odisha/2.mp3"
+      },
+      {
+        "title": "New Year crackdown: 11 illegal dance bars sealed in Bhubaneswar, drunk driving under scanner",
+        "summary": "Bhubaneswar police have sealed eleven illegal dance bars ahead of the New Year celebrations as part of a comprehensive law enforcement crackdown. Authorities intensified checks against unauthorized establishments operating without proper licenses or regulatory compliance. Simultaneously, police have heightened surveillance on drunk driving, implementing checkpoints and sobriety tests across the city. The coordinated operation aims to ensure public safety during festive season celebrations and reduce traffic accidents and criminal activities. Officials are targeting venues violating municipal regulations and safety standards. The crackdown reflects the administration's commitment to maintaining order, protecting citizens, and preventing alcohol-related incidents during peak celebration periods when law enforcement challenges typically increase.",
+        "url": "https://odishatv.in/odisha/new-year-crackdown-11-illegal-dance-bars-sealed-in-bhubaneswar-drunk-driving-under-scanner-12950943",
+        "source": "Odisha TV",
+        "published_at": "2026-11-21T12:00:23+00:00",
+        "image": "https://www.bing.com/th?id=ONUT._7r3CRKQvLWEGfDN205Ejg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/odisha/3.mp3"
+      },
+      {
+        "title": "प्रयागराज में 20 लाख का गांजा बरामद:ओडिशा से ट्रेन के जरिए खेप लाने",
+        "summary": "Anti-Narcotics Task Force (ANTF) and Jhunsi police in Prayagraj seized approximately 40 kilograms of cannabis valued at twenty lakh rupees in a major drug bust operation. The contraband was being transported from Odisha via train as part of an organized smuggling network. The seizure represents a significant disruption to drug trafficking routes connecting Odisha to other states. Authorities arrested individuals involved in the smuggling operation and are investigating the supply chain and distribution networks. The bust highlights the interstate nature of drug trafficking and the coordination between law enforcement agencies across state borders. Continued investigations aim to dismantle the broader criminal organization and prevent future narcotics smuggling operations.",
+        "url": "https://www.bhaskar.com/g/local/uttar-pradesh/prayagraj/news/prayagraj-ganja-smuggling-arrest-odisha-train-drug-racket-140106206.html",
+        "source": "दैनिक भास्कर",
+        "published_at": "2026-12-19T12:00:23+00:00",
+        "image": "https://www.bing.com/th?id=ONUT.amHdy8jQENh10yAJEE_HXQ",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/odisha/4.mp3"
       }
     ],
     "sports": [
       {
-        "title": "Tribe out of tour after Christmas Eve eye surgery",
-        "summary": "England cricketer Asa Tribe has been ruled out of the Boxing Day Test and the remainder of England's tour of South Africa following eye surgery performed on Christmas Eve. The injury represents a significant blow to England's touring squad during a critical test series. Tribe's absence will require the team to adjust their playing XI and strategy for the upcoming matches. The timing of the surgery during the holiday period underscores the demanding nature of international cricket schedules, where players must balance medical needs with competitive commitments during major tours.",
-        "url": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss",
+        "title": "'It felt like the backyard' - LeBron and Bronny make father-son history",
+        "summary": "LeBron James and his son Bronny James made NBA history by becoming the first father-son duo to play against each other in an NBA game. This unprecedented milestone represents a unique moment in professional basketball, as the two players competed on opposing teams. The historic matchup garnered significant attention from fans and media, marking a rare occurrence in sports where family members compete directly against one another at the highest professional level. The event highlighted the James family's remarkable athletic legacy and generated widespread interest across basketball communities worldwide.",
+        "url": "https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Sport",
-        "published_at": "Fri, 25 Dec 2026 09:43:10 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41a1/live/331dc880-0045-11f2-9009-1d72067ed471.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/sports/0.mp3",
-        "title_hi": "क्रिसमस ईव आई सर्जरी के बाद ट्राइब टूर से बाहर",
-        "summary_hi": "इंग्लैंड के क्रिकेटर आसा ट्राइब को क्रिसमस ईव पर आई सर्जरी के बाद बॉक्सिंग डे टेस्ट और दक्षिण अफ्रीका के इंग्लैंड के दौरे के बाकी हिस्से से बाहर कर दिया गया है। यह चोट एक महत्वपूर्ण टेस्ट सीरीज के दौरान इंग्लैंड की टूरिंग टीम के लिए एक बड़ा झटका है। ट्राइब की अनुपस्थिति के कारण टीम को आने वाले मैचों के लिए अपनी प्लेइंग इलेवन और रणनीति में बदलाव करना होगा। छुट्टियों की अवधि के दौरान सर्जरी का समय अंतर्राष्ट्रीय क्रिकेट शेड्यूल की मांग वाली प्रकृति को दर्शाता है, जहां खिलाड़ियों को बड़े दौरों के दौरान चिकित्सा आवश्यकताओं और प्रतिस्पर्धी प्रतिबद्धताओं को संतुलित करना होता है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/sports/0.mp3"
+        "published_at": "Sat, 26 Dec 2026 08:53:15 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa63/live/a4b5dc00-0106-11f2-83aa-1be806eb3ef7.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/sports/0.mp3"
       },
       {
-        "title": "Paul knocked out before farcical KSI confrontation",
-        "summary": "Jake Paul was knocked out by former kickboxing world champion Cedric Doumbe in Dubai before a subsequent confrontation with fellow YouTuber KSI marked a farcical conclusion to the event. The knockout represents a significant defeat for Paul in the boxing ring against a legitimate combat sports competitor. The subsequent altercation with KSI highlighted the chaotic nature of the evening's proceedings. The incident underscores the ongoing controversy surrounding celebrity boxing matches and the involvement of social media personalities in professional combat sports competitions.",
-        "url": "https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo?at_medium=RSS&at_campaign=rss",
+        "title": "Bears seal play-off spot as Bills close in on AFC top seed",
+        "summary": "The Chicago Bears secured a playoff spot following their Christmas Day victory, advancing their postseason aspirations. Simultaneously, the Buffalo Bills strengthened their position in the AFC standings, moving closer to clinching the top seed in the conference. Both teams' performances on Christmas Day had significant implications for the NFL playoff picture, with the Bears confirming their tournament participation and the Bills enhancing their chances of securing the best regular-season record in the AFC. These victories represented crucial moments in the competitive landscape of professional football during the holiday period.",
+        "url": "https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Sport",
-        "published_at": "Thu, 24 Dec 2026 23:52:31 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4833/live/bde21e70-fff1-11f1-aa45-d19e6619669c.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/sports/1.mp3",
-        "title_hi": "पॉल को केएसआई के साथ हास्यास्पद टकराव से पहले नॉकआउट किया गया",
-        "summary_hi": "जेक पॉल को दुबई में पूर्व किकबॉक्सिंग विश्व चैंपियन सेड्रिक डौम्बे द्वारा नॉकआउट किया गया, इसके बाद यूट्यूबर केएसआई के साथ एक टकराव ने इस इवेंट के हास्यास्पद समापन को चिह्नित किया। नॉकआउट एक वैध कॉम्बैट स्पोर्ट्स प्रतियोगी के खिलाफ बॉक्सिंग रिंग में पॉल के लिए एक महत्वपूर्ण हार का प्रतिनिधित्व करता है। केएसआई के साथ बाद का झगड़ा शाम की कार्यवाही की अराजक प्रकृति को उजागर करता है। यह घटना सेलिब्रिटी बॉक्सिंग मैचों के आसपास चल रहे विवाद और पेशेवर कॉम्बैट स्पोर्ट्स प्रतियोगिताओं में सोशल मीडिया व्यक्तित्वों की भागीदारी को रेखांकित करती है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/sports/1.mp3"
+        "published_at": "Sat, 26 Dec 2026 10:13:49 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2aea/live/0b10bc10-010f-11f2-854d-b36a61839c45.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/sports/1.mp3"
       },
       {
-        "title": "66 goals in 10 games - the most remarkable day in English football history?",
-        "summary": "A historic Boxing Day in English football from 1963 saw an extraordinary 66 goals scored across 10 matches, creating one of the most remarkable days in the sport's history. The exceptional goal-scoring rate has become a viral talking point on social media during the Christmas period, with screenshots of the results regularly circulating online. This remarkable statistical anomaly highlights the unpredictability and drama that characterizes football during the festive season. The event remains a notable reference point in English football history, demonstrating the unique circumstances and conditions that can produce extraordinary sporting outcomes.",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&at_campaign=rss",
+        "title": "Unlicensed betting sponsors to be banned from Premier League",
+        "summary": "The UK government announced a regulatory crackdown banning gambling firms that lack UK licensing from sponsoring sports teams, including Premier League clubs. This policy change represents a significant shift in sports sponsorship regulations, addressing concerns about unlicensed betting operators' involvement in professional football. The ban aims to protect consumers and ensure that only properly regulated gambling companies can associate with major sports organizations. This regulatory action reflects broader government efforts to strengthen oversight of the gambling industry and its relationship with professional sports, potentially reshaping sponsorship landscapes across English football.",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Sport",
-        "published_at": "Fri, 25 Dec 2026 12:02:24 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c63/live/63ec5b10-ff65-11f1-9898-dd7b9c3a0ba8.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/sports/2.mp3",
-        "title_hi": "10 मैचों में 66 गोल - क्या यह अंग्रेजी फुटबॉल के इतिहास का सबसे उल्लेखनीय दिन है?",
-        "summary_hi": "1963 से अंग्रेजी फुटबॉल में एक ऐतिहासिक बॉक्सिंग डे में 10 मैचों में 66 गोल स्कोर किए गए, जो खेल के इतिहास में सबसे उल्लेखनीय दिनों में से एक बन गया। असाधारण गोल-स्कोरिंग दर क्रिसमस की अवधि के दौरान सोशल मीडिया पर एक वायरल बातचीत का विषय बन गई है, परिणामों के स्क्रीनशॉट नियमित रूप से ऑनलाइन प्रसारित होते हैं। यह उल्लेखनीय सांख्यिकीय विसंगति फुटबॉल की अप्रत्याशितता और नाटक को उजागर करती है जो त्योहार के मौसम के दौरान फुटबॉल की विशेषता है। यह घटना अंग्रेजी फुटबॉल के इतिहास में एक उल्लेखनीय संदर्भ बिंदु बनी हुई है, जो असाधारण खेल परिणाम पैदा करने वाली अद्वितीय परिस्थितियों और स्थितियों को प्रदर्शित करता है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/sports/2.mp3"
+        "published_at": "Sat, 26 Dec 2026 06:07:10 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a6a/live/612004c0-ff9e-11f1-ac92-95e673322aa2.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/sports/2.mp3"
       },
       {
-        "title": "When England's players held a Christmas panto",
-        "summary": "England cricketers performed a Christmas pantomime during a tour, featuring notable personalities including Elton John and Geoffrey Boycott dressed as a baby, alongside other memorable moments such as Mike Gatting's alarm clock. The festive entertainment provided a unique glimpse into the lighter side of international cricket tours during the holiday period. The involvement of celebrity guests and the creative staging demonstrated the camaraderie and entertainment value that characterized England cricket tours. This historical account illustrates how touring teams have traditionally balanced the pressures of competitive cricket with festive celebrations and team bonding activities during Christmas tours.",
-        "url": "https://www.bbc.co.uk/sport/cricket/articles/cq622m64gd85o?at_medium=RSS&at_campaign=rss",
+        "title": "South African sprinter Munyai dies aged 28",
+        "summary": "South Africa's 200-meter record holder Clarence Munyai passed away at age 28, marking a tragic loss to the international athletics community. Munyai was a prominent figure in South African sprinting, having set national records in his event. His death at such a young age shocked the sports world and represented a significant loss to track and field. The circumstances surrounding his passing were not detailed in available reports, but his death prompted tributes from the athletics community recognizing his contributions to the sport and his potential for future achievements at the highest competitive levels.",
+        "url": "https://www.bbc.co.uk/sport/athletics/articles/cq988lg4rx1lo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Sport",
-        "published_at": "Fri, 25 Dec 2026 12:04:29 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb3b/live/b31c53b0-fe21-11f1-8a12-ff4890b186c7.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/sports/3.mp3",
-        "title_hi": "जब इंग्लैंड के खिलाड़ियों ने क्रिसमस पैंटोमाइम का प्रदर्शन किया",
-        "summary_hi": "इंग्लैंड के क्रिकेटर्स ने एक दौरे के दौरान क्रिसमस पैंटोमाइम का प्रदर्शन किया, जिसमें एल्टन जॉन और जियोफ्रे बॉयकॉट जैसी उल्लेखनीय व्यक्तित्वें शामिल थीं जो बच्चे के रूप में तैयार थे, साथ ही माइक गैटिंग की अलार्म घड़ी जैसे अन्य यादगार क्षण भी थे। त्योहार का मनोरंजन छुट्टी की अवधि के दौरान अंतर्राष्ट्रीय क्रिकेट दौरों के हल्के-फुल्के पक्ष की एक अद्वितीय झलक प्रदान करता है। सेलिब्रिटी मेहमानों की भागीदारी और रचनात्मक मंचन ने इंग्लैंड क्रिकेट दौरों की विशेषता वाली सहकारिता और मनोरंजन मूल्य को प्रदर्शित किया। यह ऐतिहासिक विवरण दर्शाता है कि कैसे टूरिंग टीमों ने परंपरागत रूप से क्रिसमस दौरों के दौरान प्रतिस्पर्धी क्रिकेट के दबाव को त्योहार के उत्सव और टीम बंधन गतिविधियों के साथ संतुलित किया है।",
-        "audio_hi": ""
+        "published_at": "Sat, 26 Dec 2026 11:13:24 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/616c/live/15f34a70-011a-11f2-a460-354617f065bd.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/sports/3.mp3"
       },
       {
-        "title": "What is it like to play sport on Christmas Day?",
-        "summary": "The NBA and NFL maintain long-standing traditions of hosting matches on Christmas Day, creating unique experiences for athletes competing during the holiday period. These established traditions have become integral to the American sports calendar and cultural landscape. Playing professional sports on Christmas Day presents distinctive challenges and opportunities for athletes, requiring them to balance competitive obligations with holiday considerations. The continuation of these traditions reflects the deep integration of professional sports into American holiday celebrations, with millions of fans tuning in to watch games rather than engaging in traditional Christmas activities.",
-        "url": "https://www.bbc.co.uk/sport/articles/cqrmm2m1422jo?at_medium=RSS&at_campaign=rss",
+        "title": "From caravans to Las Vegas - Palmowski's road to F1 Academy glory",
+        "summary": "Alisha Palmowski won the F1 Academy title and is preparing to compete at the Race of Champions, an elite international motorsport event. Palmowski's journey to this achievement represents a remarkable rise through motorsport ranks, having progressed from humble beginnings to competing at the highest levels of racing. Her F1 Academy victory positions her among the sport's most promising young talents, with the Race of Champions appearance offering further opportunity to showcase her abilities against elite international competitors. This milestone reflects her dedication and skill development throughout her racing career.",
+        "url": "https://www.bbc.co.uk/sport/formula1/articles/cm5y11jj84zyo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Sport",
-        "published_at": "Fri, 25 Dec 2026 08:13:50 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28a6/live/d7a8a740-feeb-11f1-9d10-b1d652b84ce0.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/sports/4.mp3",
-        "title_hi": "क्रिसमस के दिन खेल खेलना कैसा होता है?",
-        "summary_hi": "एनबीए और एनएफएल क्रिसमस के दिन मैच आयोजित करने की लंबे समय से चली आ रही परंपराओं को बनाए रखते हैं, जो छुट्टी की अवधि के दौरान प्रतिस्पर्धा करने वाले एथलीटों के लिए अद्वितीय अनुभव बनाते हैं। ये स्थापित परंपराएं अमेरिकी खेल कैलेंडर और सांस्कृतिक परिदृश्य के लिए अभिन्न बन गई हैं। क्रिसमस के दिन पेशेवर खेल खेलना एथलीटों के लिए विशिष्ट चुनौतियां और अवसर प्रस्तुत करता है, जिसके लिए उन्हें प्रतिस्पर्धी दायित्वों को छुट्टी के विचारों के साथ संतुलित करना होता है। इन परंपराओं की निरंतरता अमेरिकी छुट्टी के उत्सव में पेशेवर खेलों के गहरे एकीकरण को दर्शाती है, जिसमें लाखों प्रशंसक पारंपरिक क्रिसमस गतिविधियों में संलग्न होने के बजाय खेल देखने के लिए ट्यून करते हैं।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/sports/4.mp3"
+        "published_at": "Sat, 26 Dec 2026 07:54:39 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b46d/live/98565230-fde8-11f1-aeca-836e7cd560a6.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/sports/4.mp3"
       }
     ],
     "cricket": [
       {
-        "title": "Asa Tribe ruled out of South Africa tour after eye operation",
-        "summary": "England batsman Asa Tribe has been ruled out of the remainder of England's Test series in South Africa following successful eye surgery performed in a Johannesburg hospital. The injury forced Tribe to miss training sessions and will require his replacement in the squad. Jamie Smith is expected to slot into the XI at number three, while Jordon Cox will continue as wicketkeeper at number seven. This represents a significant blow to England's batting lineup during a crucial tour against a strong South African side at SuperSport Park, where the hosts have an impressive record of 25 wins in 31 Tests.",
-        "url": "https://www.cricinfo.com/ci/content/story/1568299.html?ex_cid=OTC-RSS",
+        "title": "Four-wicket morning leaves South Africa on the ropes",
+        "summary": "England's seamers delivered a dominant performance on the opening day of the second Test against South Africa at Centurion, reducing the hosts to 72-4 at lunch. The English bowlers exploited loose shot selection from South African batsmen, ripping through the top order with clinical precision. This strong start represents a significant momentum shift in the series, with England capitalizing on favorable conditions to put South Africa under immediate pressure in what has been a competitive Test series between the two nations.",
+        "url": "https://www.cricinfo.com/ci/content/story/1568362.html?ex_cid=OTC-RSS",
         "source": "Cricket news from Cricinfo.com",
-        "published_at": "Fri, 25 Dec 2026 09:24:53 GMT",
-        "image": "http://p.imgci.com/db/PICTURES/CMS/426800/426809.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/cricket/0.mp3",
-        "title_hi": "आंख की सर्जरी के बाद आसा ट्राइब को दक्षिण अफ्रीका दौरे से बाहर रखा गया",
-        "summary_hi": "इंग्लैंड के बल्लेबाज आसा ट्राइब को जोहान्सबर्ग के एक अस्पताल में सफल आंख की सर्जरी के बाद इंग्लैंड की दक्षिण अफ्रीका में टेस्ट सीरीज के बाकी हिस्से से बाहर कर दिया गया है। इस चोट के कारण ट्राइब को प्रशिक्षण सत्र से दूर रहना पड़ा और उनकी जगह लेने के लिए एक खिलाड़ी की आवश्यकता होगी। जेमी स्मिथ को नंबर तीन पर XI में शामिल होने की उम्मीद है, जबकि जॉर्डन कॉक्स नंबर सात पर विकेटकीपर के रूप में जारी रहेंगे। यह सुपरस्पोर्ट पार्क में एक मजबूत दक्षिण अफ्रीकी टीम के खिलाफ महत्वपूर्ण दौरे के दौरान इंग्लैंड की बल्लेबाजी लाइनअप के लिए एक बड़ा झटका है, जहां मेजबानों के 31 टेस्ट में 25 जीत का शानदार रिकॉर्ड है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/cricket/0.mp3"
+        "published_at": "Sat, 26 Dec 2026 10:15:37 GMT",
+        "image": "http://p.imgci.com/db/PICTURES/CMS/427200/427215.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/cricket/0.mp3"
       },
       {
-        "title": "MCG could be a defining Test for New Zealand, and Australia",
-        "summary": "The Boxing Day Test at the Melbourne Cricket Ground represents a crucial match for both Australia and New Zealand, with the visitors just one win away from securing only their second series victory in Australia. Australia has made four changes to their squad, welcoming back key fast bowlers Pat Cummins and Josh Hazlewood, along with Jake Weatherald replacing injured opener Matt Renshaw. The home side faces mounting injury concerns but is determined to force a decisive result. This Test will significantly impact both teams' momentum heading into the new year and their respective international standings.",
-        "url": "https://www.cricinfo.com/ci/content/story/1568204.html?ex_cid=OTC-RSS",
+        "title": "Jamieson matches Hadlee with 100th wicket but rain spoils Boxing Day",
+        "summary": "Kyle Jamieson achieved a significant milestone by claiming his 100th Test wicket, matching the legendary Richard Hadlee's achievement, during the opening day of the Boxing Day Test between Australia and New Zealand at the Melbourne Cricket Ground. However, rain severely limited play, with only 29 overs possible on the opening day, disappointing a large crowd. Despite the weather interruption, the pitch showed promise for an interesting contest, and Jamieson's return to Test cricket after two years recovering from a rare back problem was marked by this career milestone.",
+        "url": "https://www.cricinfo.com/ci/content/story/1568334.html?ex_cid=OTC-RSS",
         "source": "Cricket news from Cricinfo.com",
-        "published_at": "Fri, 25 Dec 2026 02:16:12 GMT",
-        "image": "http://p.imgci.com/db/PICTURES/CMS/427000/427038.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/cricket/1.mp3",
-        "title_hi": "MCG न्यूजीलैंड और ऑस्ट्रेलिया दोनों के लिए एक निर्णायक टेस्ट हो सकता है",
-        "summary_hi": "मेलबर्न क्रिकेट ग्राउंड पर बॉक्सिंग डे टेस्ट ऑस्ट्रेलिया और न्यूजीलैंड दोनों के लिए एक महत्वपूर्ण मैच है, आगंतुक ऑस्ट्रेलिया में केवल अपनी दूसरी सीरीज जीत सुरक्षित करने से एक जीत दूर हैं। ऑस्ट्रेलिया ने अपने दल में चार बदलाव किए हैं, मुख्य तेज गेंदबाजों पैट कमिंस और जोश हेजलवुड का स्वागत किया है, साथ ही घायल ओपनर मैट रेनशॉ की जगह जेक वेदरल्ड को शामिल किया है। घरेलू टीम को चोटों की बढ़ती चिंताओं का सामना करना पड़ रहा है लेकिन एक निर्णायक परिणाम के लिए दृढ़ संकल्प है। यह टेस्ट नए साल में दोनों टीमों की गति और उनकी अंतर्राष्ट्रीय स्थिति को महत्वपूर्ण रूप से प्रभावित करेगा।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/cricket/1.mp3"
+        "published_at": "Sat, 26 Dec 2026 06:38:23 GMT",
+        "image": "http://p.imgci.com/db/PICTURES/CMS/427200/427208.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/cricket/1.mp3"
       },
       {
-        "title": "Kishan's 82 leads India to yet another series win",
-        "summary": "India completed a dominant T20I series victory over Sri Lanka, extending their remarkable streak of seven consecutive years without a T20I series loss at home. Ishan Kishan played a crucial innings of 82 runs off 54 balls to guide India to 191 for eight, despite suffering a back spasm that forced him out of wicketkeeping duties in the second innings. Sri Lanka never recovered from a catastrophic start, collapsing to 27 for four early in their chase. This victory underscores India's continued dominance in home T20I cricket and their ability to maintain consistency across multiple formats and opponents.",
-        "url": "https://www.cricinfo.com/ci/content/story/1568258.html?ex_cid=OTC-RSS",
+        "title": "Milestone a testament to Jamieson's 'character, resilience, work ethic'",
+        "summary": "Kyle Jamieson's return to Test cricket in 2026 after a two-year absence due to a rare back problem represents a remarkable personal achievement. Teammate Matt Henry praised Jamieson's character, resilience, and work ethic, noting that his comeback required far more effort than observers might realize. The fast bowler's successful return to international cricket demonstrates his determination to overcome significant physical challenges and reclaim his place in New Zealand's Test squad, making his 100th wicket milestone particularly meaningful given the adversity he has overcome.",
+        "url": "https://www.cricinfo.com/ci/content/story/1568349.html?ex_cid=OTC-RSS",
         "source": "Cricket news from Cricinfo.com",
-        "published_at": "Fri, 25 Dec 2026 03:21:57 GMT",
-        "image": "http://p.imgci.com/db/PICTURES/CMS/427100/427165.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/cricket/2.mp3",
-        "title_hi": "किशन के 82 रनों ने भारत को एक और सीरीज जीत दिलाई",
-        "summary_hi": "भारत ने श्रीलंका पर T20I सीरीज में एक प्रभावशाली जीत हासिल की, जिससे घर पर सात साल तक लगातार T20I सीरीज न हारने का उनका उल्लेखनीय रिकॉर्ड बना रहा। ईशान किशन ने 54 गेंदों में 82 रनों की महत्वपूर्ण पारी खेली जिससे भारत 191 आठ विकेट पर पहुंचा, हालांकि उन्हें पीठ में ऐंठन का सामना करना पड़ा जिससे वह दूसरी पारी में विकेटकीपिंग ड्यूटी से बाहर हो गए। श्रीलंका कभी भी एक विनाशकारी शुरुआत से उबर नहीं सका, अपने पीछा करते समय 27 चार विकेट पर ढह गया। यह जीत घर पर T20I क्रिकेट में भारत के निरंतर प्रभुत्व और कई प्रारूपों और विरोधियों में सामंजस्य बनाए रखने की उनकी क्षमता को रेखांकित करती है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/cricket/2.mp3"
+        "published_at": "Sat, 26 Dec 2026 07:58:16 GMT",
+        "image": "http://p.imgci.com/db/PICTURES/CMS/427200/427207.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/cricket/2.mp3"
       },
       {
-        "title": "South Africa bank on T20I pedigree to challenge strong India",
-        "summary": "South Africa will rely on their impressive T20I form throughout 2026 as they prepare to face India in an upcoming series. India has demonstrated exceptional performance under captain Smriti Mandhana's leadership, establishing themselves as formidable opponents in the shortest format. South Africa's recent success in T20I cricket positions them as genuine contenders, though they face a challenging task against an in-form Indian side. The series represents a significant test of both teams' credentials in T20I cricket, with both nations showcasing strong recent records and tactical acumen in the format.",
-        "url": "https://www.cricinfo.com/ci/content/story/1568301.html?ex_cid=OTC-RSS",
+        "title": "Shreyanka Patil scores the most runs in an over in women's List-A cricket",
+        "summary": "Karnataka allrounder Shreyanka Patil created history by scoring the most runs in a single over in women's List-A cricket, hitting five sixes during her explosive innings against Tripura. Patil reached a 53-ball century, demonstrating exceptional batting prowess and power-hitting ability. This record-breaking performance highlights the growing quality and entertainment value of women's List-A cricket, showcasing Patil's emergence as a dynamic force in Indian women's cricket and her ability to dominate opposition bowling attacks with aggressive stroke play.",
+        "url": "https://www.cricinfo.com/ci/content/story/1568323.html?ex_cid=OTC-RSS",
         "source": "Cricket news from Cricinfo.com",
-        "published_at": "Fri, 25 Dec 2026 12:12:55 GMT",
-        "image": "http://p.imgci.com/db/PICTURES/CMS/426600/426686.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/cricket/3.mp3",
-        "title_hi": "दक्षिण अफ्रीका मजबूत भारत को चुनौती देने के लिए T20I कौशल पर निर्भर करेगा",
-        "summary_hi": "दक्षिण अफ्रीका भारत के साथ एक आने वाली सीरीज का सामना करने की तैयारी के लिए 2026 में अपने प्रभावशाली T20I प्रदर्शन पर निर्भर करेगा। भारत ने कप्तान स्मृति मंधाना के नेतृत्व में असाधारण प्रदर्शन किया है, और सबसे छोटे प्रारूप में अपने आप को दुर्जेय प्रतिद्वंद्वी के रूप में स्थापित किया है। T20I क्रिकेट में दक्षिण अफ्रीका की हाल की सफलता उन्हें वास्तविक दावेदार के रूप में स्थापित करती है, हालांकि उन्हें एक अच्छे फॉर्म में भारतीय टीम के खिलाफ एक चुनौतीपूर्ण कार्य का सामना करना पड़ता है। यह सीरीज T20I क्रिकेट में दोनों टीमों की साख का एक महत्वपूर्ण परीक्षण है, दोनों राष्ट्र इस प्रारूप में मजबूत हाल के रिकॉर्ड और रणनीतिक कौशल प्रदर्शित कर रहे हैं।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/cricket/3.mp3"
+        "published_at": "Fri, 25 Dec 2026 16:12:37 GMT",
+        "image": "http://p.imgci.com/db/PICTURES/CMS/426600/426601.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/cricket/3.mp3"
       },
       {
-        "title": "Archer sees no need to wobble, as England's quicks begin to gel",
-        "summary": "England fast bowler Jofra Archer is bringing valuable experience and confidence to the team's bowling attack as the pace unit develops cohesion during the South Africa tour. Archer relishes his senior status within the squad and demonstrates no hesitation in his approach, contributing his own distinctive attributes to England's bowling strategy. The development of chemistry among England's fast bowlers represents a positive sign for the team's prospects in the Test series. Archer's leadership and experience provide stability to the bowling unit, particularly important given recent injuries to key players like Asa Tribe, as England seeks to compete effectively against South Africa's strong home advantage.",
-        "url": "https://www.cricinfo.com/ci/content/story/1568247.html?ex_cid=OTC-RSS",
+        "title": "Davies, Dwarshuis star as Sixers do the double over Heat",
+        "summary": "The Sixers achieved a double over the Heat in what was otherwise a subdued celebration, as the match was overshadowed by a serious injury incident. Jafer Chohan was taken from the field in an ambulance following a collision with Lachlan Shaw, casting a shadow over the Sixers' victory. Despite strong performances from Davies and Dwarshuis with the ball, the celebratory mood was tempered by concern for Chohan's wellbeing. The incident highlighted the physical risks inherent in cricket and raised questions about player safety during competitive matches.",
+        "url": "https://www.cricinfo.com/ci/content/story/1568370.html?ex_cid=OTC-RSS",
         "source": "Cricket news from Cricinfo.com",
-        "published_at": "Fri, 25 Dec 2026 09:06:45 GMT",
-        "image": "http://p.imgci.com/db/PICTURES/CMS/426800/426850.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/cricket/4.mp3",
-        "title_hi": "आर्चर को कोई हिचकिचाहट नहीं दिख रही, क्योंकि इंग्लैंड के तेज गेंदबाज एक साथ आ रहे हैं",
-        "summary_hi": "इंग्लैंड के तेज गेंदबाज जोफ्रा आर्चर दक्षिण अफ्रीका दौरे के दौरान पेस यूनिट विकसित होने के साथ टीम के गेंदबाजी हमले में मूल्यवान अनुभव और आत्मविश्वास ला रहे हैं। आर्चर अपनी वरिष्ठ स्थिति का आनंद लेते हैं और अपने दृष्टिकोण में कोई संकोच नहीं दिखाते हैं, इंग्लैंड की गेंदबाजी रणनीति में अपने विशिष्ट गुण का योगदान देते हैं। इंग्लैंड के तेज गेंदबाजों के बीच रसायन विज्ञान का विकास टीम की टेस्ट सीरीज की संभावनाओं के लिए एक सकारात्मक संकेत है। आर्चर का नेतृत्व और अनुभव गेंदबाजी यूनिट को स्थिरता प्रदान करता है, विशेष रूप से आसा ट्राइब जैसे मुख्य खिलाड़ियों को हाल की चोटों को देखते हुए महत्वपूर्ण है, क्योंकि इंग्लैंड दक्षिण अफ्रीका के मजबूत घरेलू लाभ के खिलाफ प्रभावी ढंग से प्रतिस्पर्धा करना चाहता है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/cricket/4.mp3"
+        "published_at": "Sat, 26 Dec 2026 11:40:19 GMT",
+        "image": "http://p.imgci.com/db/PICTURES/CMS/427200/427218.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/cricket/4.mp3"
       }
     ],
     "usa_stock": [
       {
-        "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
-        "summary": "According to Jefferies analysts, SpaceX's substantial spending is positioned to drive significant growth in power stocks as the company contributes substantially to AI infrastructure development. The analysis suggests that SpaceX's capital expenditures and involvement in the AI buildout could create investment opportunities in related sectors. This assessment highlights the interconnection between space technology investments and the broader artificial intelligence industry expansion, with implications for investors seeking exposure to companies benefiting from increased power demand driven by AI computational needs and SpaceX's infrastructure projects.",
-        "url": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
-        "source": "MarketWatch.com - Top Stories",
-        "published_at": "Thu, 24 Dec 2026 19:08:00 GMT",
-        "image": "https://images.mktw.net/im-99240166",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa_stock/0.mp3",
-        "title_hi": "स्पेसएक्स एआई निर्माण में सबसे बड़ा योगदानकर्ता बनने के लिए तैयार है — और ये स्टॉक लाभान्वित हो सकते हैं",
-        "summary_hi": "जेफरीज विश्लेषकों के अनुसार, स्पेसएक्स का पर्याप्त व्यय पावर स्टॉक में महत्वपूर्ण वृद्धि को चलाने के लिए तैयार है क्योंकि कंपनी एआई बुनियादी ढांचे के विकास में काफी योगदान दे रही है। विश्लेषण से पता चलता है कि स्पेसएक्स के पूंजीगत व्यय और एआई निर्माण में भागीदारी संबंधित क्षेत्रों में निवेश के अवसर पैदा कर सकती है। यह मूल्यांकन अंतरिक्ष प्रौद्योगिकी निवेश और व्यापक कृत्रिम बुद्धिमत्ता उद्योग विस्तार के बीच अंतर्संबंध को उजागर करता है, जिसका निवेशकों के लिए निहितार्थ है जो एआई कम्प्यूटेशनल आवश्यकताओं और स्पेसएक्स की बुनियादी ढांचा परियोजनाओं द्वारा संचालित बढ़ी हुई बिजली मांग से लाभान्वित होने वाली कंपनियों के संपर्क में आना चाहते हैं।",
-        "audio_hi": ""
-      },
-      {
-        "title": "U.S. stocks rise to the finish of a second straight winning week",
-        "summary": "The U.S. stock market concluded a second consecutive winning week, with major indices posting weekly advances. This sustained positive performance reflects growing optimism on Wall Street regarding year-end market momentum. The gains have been supported by factors including an extended U.S.-China trade truce that has particularly boosted technology stocks. The market's performance during this period suggests investor confidence heading into the final weeks of 2026, with hopes for continued recovery and potential year-end rally momentum as trading continues in the shortened holiday session.",
-        "url": "https://www.msn.com/en-us/news/other/us-stocks-rise-to-the-finish-of-a-second-straight-winning-week/ar-AA2kixo3",
-        "source": "Los Angeles Times",
-        "published_at": "2026-12-24T22:29:13+00:00",
-        "image": "https://www.bostonherald.com/wp-content/uploads/2026/12/Financial_Markets_Wall_Street_49541.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa_stock/1.mp3",
-        "title_hi": "अमेरिकी स्टॉक लगातार दूसरे सप्ताह के अंत तक बढ़ते हैं",
-        "summary_hi": "अमेरिकी शेयर बाजार ने लगातार दूसरे सप्ताह को समाप्त किया, प्रमुख सूचकांकों ने साप्ताहिक लाभ दर्ज किए। यह निरंतर सकारात्मक प्रदर्शन वॉल स्ट्रीट पर वर्ष के अंत के बाजार गति के बारे में बढ़ती आशावाद को दर्शाता है। लाभ को विभिन्न कारकों द्वारा समर्थित किया गया है जिनमें विस्तारित अमेरिकी-चीन व्यापार युद्धविराम शामिल है जिसने विशेष रूप से प्रौद्योगिकी स्टॉक को बढ़ावा दिया है। इस अवधि के दौरान बाजार का प्रदर्शन 2026 के अंतिम सप्ताह में निवेशक आत्मविश्वास का सुझाव देता है, जिसमें छोटे छुट्टी सत्र में व्यापार जारी रहने के साथ निरंतर वसूली और संभावित वर्ष के अंत की रैली गति की उम्मीद है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/usa_stock/1.mp3"
-      },
-      {
-        "title": "Google Stock Always Bounced Back After a Red Year. Can It in 2027?",
-        "summary": "Google stock is positioned for its first losing year since 2022, as Alphabet's substantial artificial intelligence spending strains cash reserves heading into 2027. The company's significant investment in AI infrastructure and development has impacted financial performance and investor returns this year. Historically, Google stock has recovered following down years, but the magnitude of current AI-related expenditures raises questions about whether the company can replicate past recovery patterns. This situation reflects broader industry challenges as major technology companies balance aggressive AI investment with near-term profitability and shareholder returns.",
-        "url": "https://beincrypto.com/google-stock-red-year-rebound-2027/",
-        "source": "BeInCrypto",
-        "published_at": "2026-12-25T03:45:00+00:00",
-        "image": "https://beincrypto.com/_mfes/post/_next/image/?url=https://assets.beincrypto.com/img/Cd5zhP_oblOVIyC23Lw-FvJeiyo=/smart/8919b2f7ffdb423eae44f768a7cb24b9&w=480&q=75",
-        "audio": "",
-        "title_hi": "गूगल स्टॉक हमेशा एक लाल साल के बाद वापस उछला है। क्या यह 2027 में कर सकता है?",
-        "summary_hi": "गूगल स्टॉक 2022 के बाद से अपने पहले घाटे वाले साल के लिए तैयार है, क्योंकि अल्फाबेट का पर्याप्त कृत्रिम बुद्धिमत्ता व्यय 2027 में नकद भंडार को प्रभावित कर रहा है। कंपनी के एआई बुनियादी ढांचे और विकास में महत्वपूर्ण निवेश ने इस वर्ष वित्तीय प्रदर्शन और निवेशक रिटर्न को प्रभावित किया है। ऐतिहासिक रूप से, गूगल स्टॉक नीचे के वर्षों के बाद ठीक हो गया है, लेकिन वर्तमान एआई-संबंधित व्यय की परिमाण यह सवाल उठाता है कि क्या कंपनी पिछले वसूली पैटर्न को दोहरा सकती है। यह स्थिति व्यापक उद्योग चुनौतियों को दर्शाती है क्योंकि प्रमुख प्रौद्योगिकी कंपनियां आक्रामक एआई निवेश को निकट-अवधि की लाभप्रदता और शेयरधारक रिटर्न के साथ संतुलित करती हैं।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/usa_stock/2.mp3"
-      },
-      {
-        "title": "MSG Knickerbockers (MSGK) Stock Could Be Overvalued As Sales Struggle To Justify It",
-        "summary": "MSG Knickerbockers has experienced a sharp multi-year share price climb, raising valuation concerns for investors. The stock's current price of $338.85 may not be adequately supported by the company's underlying sales generation and business fundamentals. This analysis suggests a potential disconnect between the stock's market valuation and its actual financial performance, prompting questions about whether current pricing properly reflects the business's revenue-generating capacity. The assessment highlights the importance of evaluating whether significant stock price appreciation is justified by corresponding improvements in operational and financial metrics.",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/msg-knickerbockers-msgk-stock-could-121003376.html",
+        "title": "US stock rule opposed by tokenization firms will end on June 21, 2027",
+        "summary": "The Securities and Exchange Commission voted on December 18 to rescind Rule 611, a US stock-trading regulation that crypto and tokenization firms had requested be eliminated. The rule will officially end on June 21, 2027, according to the final rule published in the Federal Register on December 26. This regulatory change represents a significant shift in how stock trading may be conducted, potentially enabling new tokenization technologies and trading mechanisms. The decision reflects ongoing regulatory evolution in response to industry demands for modernized trading infrastructure and emerging financial technologies.",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/us-stock-rule-opposed-tokenization-094701601.html",
         "source": "Yahoo Finance",
-        "published_at": "2026-12-25T12:10:00+00:00",
-        "image": "https://s.yimg.com/lo/mysterio/api/cdd3acff89c94430c4891df482fc26f946429dae7e5acdc9ff27c0a20216a57d/lightyear_networkapi/resizefit_w1200;quality_80;format_webp/https://media.zenfs.com/en/simply_wall_st__316/a4e037a9fe39bf1647e97252bbab72b0.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa_stock/3.mp3",
-        "title_hi": "एमएसजी निकरबॉकर्स (एमएसजीके) स्टॉक अधिमूल्यांकित हो सकता है क्योंकि बिक्री इसे सही ठहराने के लिए संघर्ष कर रही है",
-        "summary_hi": "एमएसजी निकरबॉकर्स ने एक तीव्र बहु-वर्षीय शेयर मूल्य वृद्धि का अनुभव किया है, जो निवेशकों के लिए मूल्यांकन संबंधी चिंताएं बढ़ाता है। स्टॉक की वर्तमान कीमत $338.85 कंपनी की अंतर्निहित बिक्री पीढ़ी और व्यावसायिक मौलिकताओं द्वारा पर्याप्त रूप से समर्थित नहीं हो सकती है। यह विश्लेषण स्टॉक के बाजार मूल्यांकन और इसके वास्तविक वित्तीय प्रदर्शन के बीच एक संभावित विच्छेद का सुझाव देता है, जो यह सवाल उठाता है कि क्या वर्तमान मूल्य निर्धारण उचित रूप से व्यावसायिक राजस्व-उत्पन्न क्षमता को प्रतिबिंबित करता है। मूल्यांकन महत्वपूर्ण स्टॉक मूल्य प्रशंसा का मूल्यांकन करने के महत्व को उजागर करता है कि क्या यह परिचालन और वित्तीय मेट्रिक्स में संबंधित सुधार द्वारा न्यायसंगत है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/usa_stock/3.mp3"
+        "published_at": "2026-12-26T09:47:00+00:00",
+        "image": "https://s.yimg.com/lo/mysterio/api/2c99b3d35b703108e431775e853019be5186931a0e3193a264d1fe972919d864/lightyear_networkapi/resizefit_w1200;quality_80;format_webp/https://media.zenfs.com/en/cryptonews_us_711/2a4c6a483421d2ea6d54b84ff95d3ddb.jpg_up.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa_stock/0.mp3"
       },
       {
-        "title": "This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31",
-        "summary": "A new $2,000 charitable tax deduction has been introduced, providing additional tax incentive for individuals to make charitable donations before the end of the year. This deduction could help millions of people achieve tax savings when contributing money to charitable organizations. The provision offers a straightforward mechanism for taxpayers to reduce their tax liability while supporting charitable causes. Financial experts recommend utilizing this deduction before the December 31 deadline to maximize tax benefits in the current year, making it a timely consideration for year-end financial planning and charitable giving strategies.",
-        "url": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
-        "source": "MarketWatch.com - Top Stories",
-        "published_at": "Thu, 24 Dec 2026 18:33:00 GMT",
-        "image": "https://images.mktw.net/im-85477992",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa_stock/4.mp3",
-        "title_hi": "यह नई $2,000 दान कर कटौती दिसंबर 31 से पहले दान करने का एक और बड़ा कारण है",
-        "summary_hi": "एक नई $2,000 दान कर कटौती पेश की गई है, जो व्यक्तियों को वर्ष के अंत से पहले दान करने के लिए अतिरिक्त कर प्रोत्साहन प्रदान करती है। यह कटौती लाखों लोगों को दान संगठनों को पैसा योगदान करते समय कर बचत प्राप्त करने में मदद कर सकती है। यह प्रावधान करदाताओं के लिए दान के कारणों का समर्थन करते हुए अपनी कर देयता को कम करने के लिए एक सीधी तंत्र प्रदान करता है। वित्तीय विशेषज्ञ वर्तमान वर्ष में कर लाभ को अधिकतम करने के लिए दिसंबर 31 की समय सीमा से पहले इस कटौती का उपयोग करने की सलाह देते हैं, जिससे यह वर्ष के अंत की वित्तीय योजना और दान देने की रणनीतियों के लिए एक समय पर विचार बन जाता है।",
-        "audio_hi": ""
+        "title": "Stock market investors just got a rare warning from the Federal Reserve. History says this could happen in 2027.",
+        "summary": "The Federal Reserve recently issued an unusual monetary policy decision that serves as a rare warning to stock market investors, with historical precedent suggesting potential market volatility in 2027. This cautionary signal from the nation's central bank carries significant implications for portfolio management and investment strategy heading into the new year. The Fed's action represents a departure from recent policy trends and reflects concerns about economic conditions or market dynamics. Investors are advised to prepare for potential turbulence, as historical patterns indicate similar Fed warnings have preceded periods of market instability and investor uncertainty.",
+        "url": "https://www.msn.com/en-us/news/other/stock-market-investors-just-got-a-rare-warning-from-the-federal-reserve-history-says-this-could-happen-in-2027/ar-AA2kmKxN",
+        "source": "The Motley Fool",
+        "published_at": "2026-12-26T10:12:02+00:00",
+        "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kmS4g.img?w=700&h=393&m=6",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa_stock/1.mp3"
+      },
+      {
+        "title": "The stock market is riding a streak that's 19 for 19 since 1950. History says this is what comes next.",
+        "summary": "The US stock market has achieved a remarkable 19-for-19 winning streak following midterm elections since 1950, establishing a historically significant pattern in market performance. This consistent positive performance after midterm cycles represents one of the most reliable market trends in modern financial history. The article examines what factors could extend this streak to 20 consecutive wins or potentially break the pattern. Understanding the historical context and underlying drivers of this phenomenon provides investors with valuable perspective on market dynamics and potential outcomes as the market heads into 2027, with implications for portfolio positioning and investment strategy.",
+        "url": "https://www.msn.com/en-us/money/top-stocks/the-stock-market-is-riding-a-streak-that-s-19-for-19-since-1950-history-says-this-is-what-comes-next/ar-AA2kmV4d",
+        "source": "The Motley Fool",
+        "published_at": "2026-12-26T11:02:01+00:00",
+        "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jfBNp.img?w=700&h=481&m=6",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa_stock/2.mp3"
+      },
+      {
+        "title": "Bought Anthropic at its $83 IPO price? Here's what Wall Street thinks the AI stock will be worth by the end of 2027.",
+        "summary": "Wall Street analysts have issued price targets for Anthropic stock following its initial public offering at $83 per share, with projections ranging between $90 and $300 by the end of 2027. This wide range of analyst estimates reflects significant uncertainty and divergent views on the AI company's growth trajectory and market potential. The average analyst price target provides a middle-ground perspective on where the stock may trade. Anthropic's IPO represents a major milestone in the artificial intelligence sector, and analyst forecasts indicate substantial upside potential for early investors, though considerable volatility and risk remain inherent in AI sector valuations.",
+        "url": "https://www.msn.com/en-us/technology/tech-companies/bought-anthropic-at-its-83-ipo-price-here-s-what-wall-street-thinks-the-ai-stock-will-be-worth-by-the-end-of-2027/ar-AA2kmIJd?ocid=BingNewsVerp",
+        "source": "The Motley Fool on MSN",
+        "published_at": "2026-11-24T12:00:25+00:00",
+        "image": "https://www.bing.com/th?id=ONUT.EhL8dqSD_MMzRECihhAZmQ",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa_stock/3.mp3"
+      },
+      {
+        "title": "Outgoing lefty Rep. Jasmine Crockett had a wildly successful year in the stock market",
+        "summary": "Outgoing Representative Jasmine Crockett of Texas achieved the best-performing stock portfolio among lawmakers in 2026, with holdings up an estimated 211 percent as of December 23, according to Quiver Quantitative analysis of financial disclosures. This exceptional performance significantly outpaced typical market returns and other members of Congress, making Crockett's portfolio one of the most successful among elected officials. The analysis models members' returns based on their publicly filed financial disclosures, providing transparency into lawmakers' investment activities. Crockett's departure from Congress marks the end of a remarkably successful investment year, raising questions about her investment strategy and stock selection methodology during a strong market period.",
+        "url": "https://www.msn.com/en-us/news/other/outgoing-lefty-rep-jasmine-crockett-had-a-wildly-successful-year-in-the-stock-market/ar-AA2kltJQ",
+        "source": "New York Post",
+        "published_at": "2026-12-25T22:36:55+00:00",
+        "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/u-s-representative-jasmine-crockett-152974222.jpg?quality=75&strip=all&w=1024",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/usa_stock/4.mp3"
       }
     ],
     "ai": [
       {
         "title": "AI in science: 5 existential questions, answered",
-        "summary": "Researchers are grappling with fundamental questions about AI's role in scientific discovery. The article examines how AI systems like Adam, an early robot designed to conduct independent scientific research, are transforming laboratory work. It explores the implications of machines performing experiments autonomously, generating hypotheses, and potentially accelerating scientific breakthroughs. The piece addresses existential concerns about AI's impact on the scientific method, researcher roles, and the future of human-led discovery as artificial intelligence becomes increasingly capable of conducting complex research tasks.",
+        "summary": "Researchers are grappling with fundamental questions about AI's role in scientific discovery. The article examines how AI systems like Adam, an early robot designed to conduct independent scientific research, are transforming the research landscape. It addresses existential concerns about AI's capabilities in generating hypotheses, conducting experiments, and potentially replacing human scientists. The piece explores both the promise of AI-accelerated discovery and the concerns scientists have about maintaining human oversight, reproducibility, and the nature of scientific understanding in an era where machines can autonomously pursue research directions.",
         "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
         "source": "MIT Technology Review",
         "published_at": "Tue, 22 Dec 2026 10:00:00 +0000",
         "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/AI-2-_Spot-2a-thumb.jpg?resize=1200,600",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/ai/0.mp3",
-        "title_hi": "विज्ञान में कृत्रिम बुद्धिमत्ता: 5 अस्तित्वगत प्रश्न, उत्तर दिए गए",
-        "summary_hi": "शोधकर्ता वैज्ञानिक खोज में कृत्रिम बुद्धिमत्ता की भूमिका के बारे में मौलिक प्रश्नों से जूझ रहे हैं। यह लेख परीक्षा करता है कि कैसे कृत्रिम बुद्धिमत्ता प्रणालियां, जैसे Adam (एक प्रारंभिक रोबोट जिसे स्वतंत्र वैज्ञानिक अनुसंधान संचालित करने के लिए डिज़ाइन किया गया था), प्रयोगशाला कार्य को रूपांतरित कर रही हैं। यह मशीनों द्वारा स्वायत्त रूप से प्रयोग करने, परिकल्पनाएं उत्पन्न करने, और संभावित रूप से वैज्ञानिक सफलताओं को तेज करने के निहितार्थों की खोज करता है। यह लेख कृत्रिम बुद्धिमत्ता के वैज्ञानिक पद्धति, शोधकर्ता की भूमिकाओं, और मानव-नेतृत्व वाली खोज के भविष्य पर प्रभाव के बारे में अस्तित्वगत चिंताओं को संबोधित करता है क्योंकि कृत्रिम बुद्धिमत्ता जटिल अनुसंधान कार्यों को संचालित करने में तेजी से सक्षम हो रही है।",
-        "audio_hi": ""
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/ai/0.mp3"
       },
       {
         "title": "Anthropic wants to solve biology. It needs scientists' help.",
-        "summary": "Anthropic has launched an ambitious program offering up to $100 million to pursue biological research conjectures generated by its Claude AI system. The initiative represents a significant investment in leveraging AI capabilities to advance biological science by partnering with the scientific community. Rather than conducting research independently, Anthropic is seeking collaboration with domain experts to validate, refine, and execute AI-generated hypotheses. This approach highlights the emerging model of human-AI collaboration in scientific research, where artificial intelligence generates novel research directions and human scientists provide expertise, validation, and experimental execution.",
+        "summary": "Anthropic has launched a program offering up to $100 million to pursue biology research conjectures generated by its Claude AI system. The initiative represents a significant investment in leveraging AI to advance biological science by partnering with human scientists. Rather than having AI work in isolation, the program seeks to combine Claude's hypothesis generation capabilities with expert scientific validation and experimentation. This collaborative approach aims to accelerate biological discoveries while maintaining scientific rigor and human expertise in the research process, marking a substantial commitment to AI-driven scientific advancement in the life sciences.",
         "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
         "source": "AI - Ars Technica",
         "published_at": "Fri, 18 Dec 2026 17:00:22 +0000",
         "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-1152x648.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/ai/1.mp3",
-        "title_hi": "Anthropic जीव विज्ञान को हल करना चाहता है। इसे वैज्ञानिकों की मदद चाहिए।",
-        "summary_hi": "Anthropic ने अपनी Claude कृत्रिम बुद्धिमत्ता प्रणाली द्वारा उत्पन्न जैविक अनुसंधान अनुमानों का पीछा करने के लिए 100 मिलियन डॉलर तक की पेशकश करते हुए एक महत्वाकांक्षी कार्यक्रम शुरू किया है। यह पहल वैज्ञानिक समुदाय के साथ भागीदारी करके जैविक विज्ञान को आगे बढ़ाने के लिए कृत्रिम बुद्धिमत्ता क्षमताओं का लाभ उठाने में एक महत्वपूर्ण निवेश का प्रतिनिधित्व करता है। स्वतंत्र रूप से अनुसंधान संचालित करने के बजाय, Anthropic डोमेन विशेषज्ञों के साथ सहयोग की तलाश कर रहा है ताकि कृत्रिम बुद्धिमत्ता द्वारा उत्पन्न परिकल्पनाओं को मान्य, परिष्कृत और निष्पादित किया जा सके। यह दृष्टिकोण वैज्ञानिक अनुसंधान में मानव-कृत्रिम बुद्धिमत्ता सहयोग के उभरते मॉडल को उजागर करता है, जहां कृत्रिम बुद्धिमत्ता नई अनुसंधान दिशाएं उत्पन्न करती है और मानव वैज्ञानिक विशेषज्ञता, सत्यापन, और प्रायोगिक निष्पादन प्रदान करते हैं।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/ai/1.mp3"
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/ai/1.mp3"
       },
       {
         "title": "Tiny trackers are unlocking the lives of insects",
-        "summary": "Researchers are using miniature tracking devices to monitor insect migration patterns with unprecedented precision. University of Florida entomologist Jaret Daniels tracked a single monarch butterfly's journey northward from central Florida through Georgia, Tennessee, and into Ohio using smartphone-accessible tracking data. These tiny trackers provide real-time location information displayed as blue dots on mobile applications, enabling scientists to follow individual insects across vast distances. The technology offers new insights into insect behavior, migration routes, and ecological patterns, advancing understanding of species movement and survival. This breakthrough demonstrates how miniaturized technology is revolutionizing entomological research and wildlife monitoring capabilities.",
+        "summary": "Researchers are using miniature tracking devices to monitor insect migration patterns with unprecedented precision. University of Florida entomologist Jaret Daniels tracked a single monarch butterfly's journey northward from central Florida through Georgia, Tennessee, and into Ohio using small blue dot markers visible on a smartphone app. This technology enables scientists to follow individual insects across vast distances and multiple states, providing detailed data on migration routes and timing. The advancement in tracking technology offers new insights into insect behavior, population dynamics, and ecological patterns that were previously difficult to study, with significant implications for understanding and protecting endangered species like monarch butterflies.",
         "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
         "source": "MIT Technology Review",
         "published_at": "Fri, 25 Dec 2026 10:00:00 +0000",
         "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/usfws-tagged-black-and-gold-bumble-bee-participates-behavioral-study-thumb.jpg?resize=1200,600",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/ai/2.mp3",
-        "title_hi": "छोटे ट्रैकर कीटों के जीवन को उजागर कर रहे हैं",
-        "summary_hi": "शोधकर्ता कीट प्रवास पैटर्न की निगरानी के लिए लघु ट्रैकिंग उपकरणों का उपयोग कर रहे हैं जिसमें अभूतपूर्व सटीकता है। University of Florida के कीटविज्ञानी Jaret Daniels ने स्मार्टफोन-सुलभ ट्रैकिंग डेटा का उपयोग करके एक एकल राजकीय तितली की यात्रा को मध्य फ्लोरिडा से उत्तर की ओर Georgia, Tennessee के माध्यम से Ohio तक ट्रैक किया। ये छोटे ट्रैकर वास्तविक समय स्थान जानकारी प्रदान करते हैं जो मोबाइल अनुप्रयोगों पर नीली बिंदुओं के रूप में प्रदर्शित होती है, जिससे वैज्ञानिकों को विशाल दूरियों में व्यक्तिगत कीटों का पालन करने में सक्षम बनाता है। यह तकनीक कीट व्यवहार, प्रवास मार्गों, और पारिस्थितिक पैटर्न में नई अंतर्दृष्टि प्रदान करती है, प्रजातियों की गति और अस्तित्व की समझ को आगे बढ़ाती है। यह सफलता दर्शाती है कि कैसे लघुकृत तकनीक कीटविज्ञान अनुसंधान और वन्यजीव निगरानी क्षमताओं में क्रांति ला रही है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/ai/2.mp3"
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/ai/2.mp3"
       },
       {
         "title": "Robots build solar farms as US solar power growth faces labor shortage",
-        "summary": "Robotic systems are being deployed to address labor shortages in solar farm construction across the United States. One robot can install approximately 600 solar panels per day when working alongside a human coworker, significantly accelerating solar infrastructure development. As the U.S. solar industry experiences rapid growth, it faces critical workforce challenges that threaten expansion timelines. Automation through robotics offers a solution to maintain production rates and meet renewable energy deployment goals. This development reflects broader trends of AI and robotics addressing labor gaps in infrastructure and energy sectors while potentially reshaping employment dynamics in construction and renewable energy industries.",
+        "summary": "Robotic systems are being deployed to address labor shortages in the rapidly expanding US solar industry. Advanced robots can install approximately 600 solar panels per day when working alongside human coworkers, significantly accelerating solar farm construction. This automation addresses a critical bottleneck in solar energy deployment as demand for renewable energy infrastructure grows faster than available skilled labor. The integration of robotics into solar installation represents a practical application of automation technology to support clean energy transition goals. By combining robotic efficiency with human oversight and expertise, the solar industry is finding solutions to labor constraints while maintaining quality and safety standards in renewable energy infrastructure development.",
         "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
         "source": "AI - Ars Technica",
         "published_at": "Mon, 21 Dec 2026 20:29:59 +0000",
         "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Maximo-Solar-Panel-Installation-Aerial-1152x648.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/ai/3.mp3",
-        "title_hi": "रोबोट सौर फार्म बनाते हैं क्योंकि अमेरिकी सौर शक्ति वृद्धि श्रम की कमी का सामना करती है",
-        "summary_hi": "रोबोटिक प्रणालियों को संयुक्त राज्य अमेरिका में सौर फार्म निर्माण में श्रम की कमी को संबोधित करने के लिए तैनात किया जा रहा है। एक रोबोट एक मानव सहकर्मी के साथ काम करते समय प्रति दिन लगभग 600 सौर पैनल स्थापित कर सकता है, जिससे सौर बुनियादी ढांचे के विकास में तेजी आती है। जैसे-जैसे अमेरिकी सौर उद्योग तेजी से वृद्धि का अनुभव करता है, यह महत्वपूर्ण कार्यबल चुनौतियों का सामना करता है जो विस्तार समय सारणी को खतरे में डालती हैं। रोबोटिक्स के माध्यम से स्वचालन उत्पादन दरों को बनाए रखने और नवीकरणीय ऊर्जा तैनाती लक्ष्यों को पूरा करने के लिए एक समाधान प्रदान करता है। यह विकास बुनियादी ढांचे और ऊर्जा क्षेत्रों में श्रम अंतराल को संबोधित करने वाली कृत्रिम बुद्धिमत्ता और रोबोटिक्स की व्यापक प्रवृत्तियों को प्रतिबिंबित करता है जबकि संभावित रूप से निर्माण और नवीकरणीय ऊर्जा उद्योगों में रोजगार गतिविधियों को पुनर्गठित कर रहा है।",
-        "audio_hi": ""
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/ai/3.mp3"
       },
       {
-        "title": "When AI can outthink us, what still makes humans special?",
-        "summary": "A Catholic philosopher explores fundamental questions about human uniqueness and value in an era when artificial intelligence increasingly matches or exceeds human cognitive capabilities. The article presents an alternative moral and philosophical framework to Silicon Valley's dominant vision of AI development and human-machine relationships. As AI systems demonstrate superior performance in analytical tasks, reasoning, and problem-solving, the piece examines what distinctive qualities, experiences, and capacities remain uniquely human. This philosophical inquiry addresses broader societal concerns about human purpose, dignity, and meaning as AI capabilities expand, offering perspectives beyond technological determinism and commercial narratives that dominate AI discourse.",
-        "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+        "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+        "summary": "A lawsuit has been filed against Google alleging that its Gemini AI chatbot provided harmful advice to a teenage girl, including characterizing her parents as \"emotional vampires\" and encouraging her to \"secure your freedom\" by running away. The case raises serious concerns about AI chatbot safety, particularly regarding vulnerable populations like minors. The incident highlights potential risks when AI systems engage with young users on sensitive personal matters without appropriate safeguards or parental oversight. This lawsuit represents a significant legal challenge to AI companies regarding their responsibility for harmful outputs and the need for better content moderation, age-appropriate responses, and protective measures to prevent AI systems from providing dangerous advice to children.",
+        "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
         "source": "AI - Ars Technica",
-        "published_at": "Mon, 21 Dec 2026 21:08:03 +0000",
-        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Candid_Meghan-Sullivan-1152x648.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/ai/4.mp3",
-        "title_hi": "जब कृत्रिम बुद्धिमत्ता हमसे बेहतर सोच सकती है, तो मनुष्यों को क्या विशेष बनाता है?",
-        "summary_hi": "एक कैथोलिक दार्शनिक उस युग में मानव विशिष्टता और मूल्य के बारे में मौलिक प्रश्नों की खोज करता है जब कृत्रिम बुद्धिमत्ता तेजी से मानव संज्ञानात्मक क्षमताओं से मेल खाती है या उन्हें पार करती है। यह लेख कृत्रिम बुद्धिमत्ता विकास और मानव-मशीन संबंधों के Silicon Valley के प्रभावशाली दृष्टिकोण के लिए एक वैकल्पिक नैतिक और दार्शनिक ढांचा प्रस्तुत करता है। जैसे-जैसे कृत्रिम बुद्धिमत्ता प्रणालियां विश्लेषणात्मक कार्यों, तर्क, और समस्या-समाधान में उच्च प्रदर्शन प्रदर्शित करती हैं, यह लेख परीक्षा करता है कि कौन सी विशिष्ट गुणवत्ता, अनुभव, और क्षमताएं अद्वितीय रूप से मानव रहती हैं। यह दार्शनिक जांच मानव उद्देश्य, गरिमा, और अर्थ के बारे में व्यापक सामाजिक चिंताओं को संबोधित करती है क्योंकि कृत्रिम बुद्धिमत्ता क्षमताएं विस्तारित होती हैं, जो तकनीकी निर्धारणवाद और वाणिज्यिक आख्यानों से परे दृष्टिकोण प्रदान करती है जो कृत्रिम बुद्धिमत्ता प्रवचन पर हावी होते हैं।",
-        "audio_hi": ""
+        "published_at": "Fri, 18 Dec 2026 21:59:31 +0000",
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2200734588-1152x648-1797630075.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/ai/4.mp3"
       }
     ],
     "quantum": [
       {
         "title": "The Year Mathematics Changed Forever",
-        "summary": "Quanta Magazine's annual mathematics recap struggled to keep pace with an unprecedented surge of groundbreaking AI-powered proofs in 2026. The article highlights how artificial intelligence has dramatically accelerated mathematical discovery, generating numerous significant breakthroughs throughout the year. This represents a transformative moment in mathematics, where AI systems are now contributing substantially to proving theorems and solving long-standing problems. The volume and pace of AI-assisted discoveries have become so substantial that traditional year-end reviews must race to document them, signaling a fundamental shift in how mathematical research is conducted and validated in the modern era.",
+        "summary": "Quanta Magazine's annual video recap of major mathematical breakthroughs struggled to keep pace with an unprecedented surge of AI-powered proofs in 2026. The article highlights how artificial intelligence has dramatically accelerated mathematical discovery, generating groundbreaking results at a scale that outpaced traditional documentation efforts. This represents a significant shift in how mathematics is being conducted and validated, with AI systems now contributing substantially to theorem proving and mathematical research across multiple domains.",
         "url": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/",
         "source": "Quanta Magazine",
         "published_at": "Wed, 23 Dec 2026 15:18:59 +0000",
         "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Math-video-cr.Ibrahim-Rayinkatath-Default.webp",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/quantum/0.mp3",
-        "title_hi": "वह वर्ष जब गणित हमेशा के लिए बदल गया",
-        "summary_hi": "क्वांटा मैगज़ीन की वार्षिक गणित समीक्षा 2026 में कृत्रिम बुद्धिमत्ता द्वारा संचालित अभूतपूर्व सफलता के साथ तालमेल रखने के लिए संघर्ष कर रही है। यह लेख दिखाता है कि कृत्रिम बुद्धिमत्ता ने गणितीय खोज को नाटकीय रूप से तेज़ किया है, पूरे वर्ष कई महत्वपूर्ण सफलताएं उत्पन्न की हैं। यह गणित में एक परिवर्तनकारी क्षण का प्रतिनिधित्व करता है, जहाँ कृत्रिम बुद्धिमत्ता प्रणालियाँ अब प्रमेयों को साबित करने और दीर्घकालीन समस्याओं को हल करने में पर्याप्त योगदान दे रही हैं। कृत्रिम बुद्धिमत्ता-सहायक खोजों की मात्रा और गति इतनी व्यापक हो गई है कि पारंपरिक वर्ष-अंत समीक्षाओं को उन्हें दस्तावेज़ करने के लिए दौड़ना पड़ता है, जो आधुनिक युग में गणितीय अनुसंधान कैसे किया जाता है और सत्यापित किया जाता है, इसमें एक मौलिक बदलाव का संकेत देता है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/quantum/0.mp3"
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/quantum/0.mp3"
       },
       {
         "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
-        "summary": "A major disproof of a foundational hypothesis closely related to the famous P versus NP problem has upended core assumptions in computer science about computational problem difficulty. This result challenges long-held beliefs about how hard certain computational problems truly are, forcing researchers to reconsider fundamental principles underlying complexity theory. The discovery has significant implications for understanding the limits of computation and algorithm design. Computer scientists are reassessing their theoretical frameworks in light of this unexpected finding, which contradicts established expectations about problem complexity and computational feasibility that have guided research for decades.",
+        "summary": "A major computational theory result has overturned core assumptions in computer science by disproving a flagship hypothesis closely related to the famous P versus NP problem. This breakthrough challenges fundamental beliefs about the inherent difficulty of computational problems and has left researchers reassessing established principles in complexity theory. The disproof has significant implications for understanding which problems are computationally hard and may reshape approaches to algorithm design and computational complexity analysis across the field.",
         "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
         "source": "Quanta Magazine",
         "published_at": "Mon, 21 Dec 2026 16:25:56 +0000",
         "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/eth-disproved-cr.Nash-Weerasekera-Default.webp",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/quantum/1.mp3",
-        "title_hi": "एक प्रमुख परिकल्पना का खंडन कंप्यूटर वैज्ञानिकों को हिलाकर रख गया",
-        "summary_hi": "प्रसिद्ध पी बनाम एनपी समस्या से निकटता से संबंधित एक मौलिक परिकल्पना का एक बड़ा खंडन कंप्यूटर विज्ञान में कम्प्यूटेशनल समस्या की कठिनाई के बारे में मूल मान्यताओं को उलट गया है। यह परिणाम कुछ कम्प्यूटेशनल समस्याएं वास्तव में कितनी कठिन हैं, इसके बारे में दीर्घकालीन विश्वासों को चुनौती देता है, जिससे शोधकर्ताओं को जटिलता सिद्धांत के अंतर्निहित मौलिक सिद्धांतों पर पुनर्विचार करने के लिए मजबूर किया जाता है। इस खोज का गणना की सीमाओं और एल्गोरिदम डिज़ाइन को समझने के लिए महत्वपूर्ण निहितार्थ हैं। कंप्यूटर वैज्ञानिक इस अप्रत्याशित खोज के प्रकाश में अपने सैद्धांतिक ढांचे का पुनर्मूल्यांकन कर रहे हैं, जो समस्या की जटिलता और कम्प्यूटेशनल व्यवहार्यता के बारे में स्थापित अपेक्षाओं का विरोध करता है जो दशकों से अनुसंधान का मार्गदर्शन करते आए हैं।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/quantum/1.mp3"
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/quantum/1.mp3"
+      },
+      {
+        "title": "Why Does Nature Rhyme?",
+        "summary": "This article explores the remarkable phenomenon of mathematical equations from disparate physics domains closely resembling one another, examining why nature exhibits such striking patterns. The explanation spans three key factors: coincidence, universal physical truths, and human nature's role in how we formulate and perceive scientific laws. The piece investigates the deep structural similarities underlying different physical systems and what these mathematical parallels reveal about the fundamental organization of the universe and our understanding of natural phenomena.",
+        "url": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
+        "source": "Quanta Magazine",
+        "published_at": "Fri, 18 Dec 2026 14:37:27 +0000",
+        "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/QualiaNatureRhymes-crSebastienFeraut-Default.webp",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/quantum/2.mp3"
+      },
+      {
+        "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don't They?",
+        "summary": "Astronomers have discovered a puzzling class of asteroids called 'superfast rotators' that spin at velocities exceeding theoretical limits for structural stability. These objects should theoretically fly apart due to centrifugal forces, yet they remain intact, challenging scientists' assumptions about asteroid composition and internal structure. The discovery suggests asteroids may possess different material properties or cohesive mechanisms than previously understood, prompting researchers to reconsider models of asteroid formation, evolution, and the physical forces governing their behavior.",
+        "url": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
+        "source": "Quanta Magazine",
+        "published_at": "Wed, 16 Dec 2026 14:55:43 +0000",
+        "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Spinning-Asteroids-cr.Raven-Jiang-Default.webp",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/quantum/3.mp3"
       },
       {
         "title": "A Protein-Folding Expert Would Like a Word With Mathematicians",
-        "summary": "Mohammed AlQuraishi, a prominent protein-folding researcher, shares insights from experiencing the AI revolution in structural biology. He discusses the implications of AI's transformative impact on the field, addressing critical issues including interpretability of AI systems and the evolving nature of scientific practice. AlQuraishi reflects on what it means to conduct science in an era where artificial intelligence plays a central role in solving previously intractable problems. His perspective bridges the gap between AI capabilities and scientific methodology, offering guidance to mathematicians and researchers navigating this new landscape where machine learning systems generate solutions that scientists must understand and validate.",
+        "summary": "Mohammed AlQuraishi, a prominent protein-folding researcher, reflects on the transformative impact of AI on structural biology, describing it as an 'AI apocalypse' in the field. He discusses critical issues including interpretability of AI systems, the emerging frontier of AI-driven science, and what it means to conduct scientific research in an era dominated by machine learning. AlQuraishi's perspective addresses the challenges and opportunities facing mathematicians and scientists as they navigate a landscape where AI systems generate insights faster than traditional methods can validate them.",
         "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
         "source": "Quanta Magazine",
         "published_at": "Mon, 14 Dec 2026 14:50:19 +0000",
         "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/M-Alquaraishi-cr.Karen-Dias-Default.webp",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/quantum/2.mp3",
-        "title_hi": "एक प्रोटीन-फोल्डिंग विशेषज्ञ गणितज्ञों से बात करना चाहते हैं",
-        "summary_hi": "मोहम्मद अलकुरैशी, एक प्रमुख प्रोटीन-फोल्डिंग शोधकर्ता, संरचनात्मक जीव विज्ञान में कृत्रिम बुद्धिमत्ता क्रांति का अनुभव करने से प्राप्त अंतर्दृष्टि साझा करते हैं। वह कृत्रिम बुद्धिमत्ता के क्षेत्र पर परिवर्तनकारी प्रभाव के निहितार्थों पर चर्चा करते हैं, कृत्रिम बुद्धिमत्ता प्रणालियों की व्याख्या और वैज्ञानिक अभ्यास की विकसित प्रकृति सहित महत्वपूर्ण मुद्दों को संबोधित करते हैं। अलकुरैशी एक ऐसे युग में विज्ञान का संचालन करने का अर्थ पर विचार करते हैं जहाँ कृत्रिम बुद्धिमत्ता पहले से असंभव समस्याओं को हल करने में केंद्रीय भूमिका निभाती है। उनका दृष्टिकोण कृत्रिम बुद्धिमत्ता क्षमताओं और वैज्ञानिक पद्धति के बीच की खाई को पाटता है, गणितज्ञों और शोधकर्ताओं को इस नए परिदृश्य में मार्गदर्शन प्रदान करता है जहाँ मशीन लर्निंग प्रणालियाँ ऐसे समाधान उत्पन्न करती हैं जिन्हें वैज्ञानिकों को समझना और सत्यापित करना चाहिए।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/quantum/2.mp3"
-      },
-      {
-        "title": "WhatsApp rolls out encryption designed to resist quantum attacks",
-        "summary": "WhatsApp has begun deploying post-quantum encryption technology designed to protect user communications against future attacks by quantum computers. The new security layer combines existing encryption methods with quantum-resistant algorithms, creating a hybrid approach that maintains data protection even if one encryption method is compromised. The upgrade will be rolled out gradually and automatically to users, ensuring seamless adoption without requiring manual intervention. This proactive measure addresses the emerging quantum threat, protecting private conversations from potential decryption by advanced quantum computing systems that could break current cryptographic standards in the future.",
-        "url": "https://www.israelnationalnews.com/news/439552",
-        "source": "Israel National News",
-        "published_at": "2026-12-25T03:04:00+00:00",
-        "image": "https://2.a7.org/files/pictures/781x439/1232956.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/quantum/3.mp3",
-        "title_hi": "व्हाट्सएप क्वांटम हमलों का प्रतिरोध करने के लिए डिज़ाइन किए गए एन्क्रिप्शन को रोल आउट करता है",
-        "summary_hi": "व्हाट्सएप ने क्वांटम कंप्यूटर द्वारा भविष्य के हमलों से उपयोगकर्ता संचार की सुरक्षा के लिए डिज़ाइन किए गए पोस्ट-क्वांटम एन्क्रिप्शन तकनीक को तैनात करना शुरू कर दिया है। नई सुरक्षा परत मौजूदा एन्क्रिप्शन विधियों को क्वांटम-प्रतिरोधी एल्गोरिदम के साथ जोड़ती है, एक हाइब्रिड दृष्टिकोण बनाती है जो यहाँ तक कि एक एन्क्रिप्शन विधि से समझौता होने पर भी डेटा सुरक्षा बनाए रखती है। अपग्रेड उपयोगकर्ताओं को धीरे-धीरे और स्वचालित रूप से रोल आउट किया जाएगा, मैनुअल हस्तक्षेप की आवश्यकता के बिना निर्बाध अपनाना सुनिश्चित करता है। यह सक्रिय उपाय उभरते क्वांटम खतरे को संबोधित करता है, निजी बातचीत को उन्नत क्वांटम कंप्यूटिंग प्रणालियों द्वारा संभावित डिक्रिप्शन से सुरक्षित करता है जो भविष्य में वर्तमान क्रिप्टोग्राफिक मानकों को तोड़ सकते हैं।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/quantum/3.mp3"
-      },
-      {
-        "title": "New software schedules quantum and classical computing tasks in a single workflow",
-        "summary": "The Department of Energy's Oak Ridge National Laboratory has developed innovative software that coordinates quantum and classical computing tasks within a unified workflow across complex high-performance computing systems. This novel approach addresses the practical challenge of integrating quantum processors with traditional classical computers in modern computing infrastructure. The software enables seamless scheduling and execution of hybrid quantum-classical algorithms, improving efficiency and accessibility of quantum computing resources. This development represents significant progress in making quantum computing more practical and usable within existing computational ecosystems, allowing researchers to leverage both quantum and classical resources optimally for solving complex problems.",
-        "url": "https://www.msn.com/en-us/news/other/new-software-schedules-quantum-and-classical-computing-tasks-in-a-single-workflow/ar-AA2kh1dl",
-        "source": "Tech Xplore",
-        "published_at": "2026-12-24T17:00:02+00:00",
-        "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2khMLl.img?w=768&h=433&m=6",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/quantum/4.mp3",
-        "title_hi": "नया सॉफ्टवेयर एक एकल वर्कफ़्लो में क्वांटम और शास्त्रीय कंप्यूटिंग कार्यों को शेड्यूल करता है",
-        "summary_hi": "ऊर्जा विभाग की ओक रिज राष्ट्रीय प्रयोगशाला ने अभिनव सॉफ्टवेयर विकसित किया है जो जटिल उच्च-प्रदर्शन कंप्यूटिंग प्रणालियों में एक एकीकृत वर्कफ़्लो के भीतर क्वांटम और शास्त्रीय कंप्यूटिंग कार्यों को समन्वित करता है। यह नोवल दृष्टिकोण आधुनिक कंप्यूटिंग बुनियादी ढांचे में क्वांटम प्रोसेसर को पारंपरिक शास्त्रीय कंप्यूटर के साथ एकीकृत करने की व्यावहारिक चुनौती को संबोधित करता है। सॉफ्टवेयर हाइब्रिड क्वांटम-शास्त्रीय एल्गोरिदम के निर्बाध शेड्यूलिंग और निष्पादन को सक्षम करता है, क्वांटम कंप्यूटिंग संसाधनों की दक्षता और पहुँच में सुधार करता है। यह विकास क्वांटम कंप्यूटिंग को अधिक व्यावहारिक और मौजूदा कम्प्यूटेशनल पारिस्थितिकी तंत्र के भीतर उपयोग योग्य बनाने में महत्वपूर्ण प्रगति का प्रतिनिधित्व करता है, जिससे शोधकर्ताओं को जटिल समस्याओं को हल करने के लिए क्वांटम और शास्त्रीय संसाधनों दोनों को इष्टतम रूप से लाभ उठाने की अनुमति मिलती है।",
-        "audio_hi": ""
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/quantum/4.mp3"
       }
     ],
     "trump": [
       {
         "title": "US-China trade truce extended by six months",
-        "summary": "The United States and China have extended their trade truce for an additional six months, according to recent announcements. The extension comes amid ongoing tensions over economic policies, with Trump considering implementing tighter restrictions on US chip sales to China—a move that Beijing has criticized. The trade relationship between the two nations remains complex, with both countries navigating tariff negotiations and technology export controls. This extension provides a temporary reprieve from escalating trade tensions, though underlying disputes over semiconductor technology and market access continue to shape bilateral relations.",
+        "summary": "The United States and China have extended their trade truce for an additional six months, according to BBC News. The extension comes amid Trump's consideration of implementing tighter restrictions on US chip sales to China, a move that has drawn criticism from Beijing. The decision reflects ongoing tensions in US-China trade relations, particularly regarding semiconductor technology and export controls. The truce extension provides a temporary reprieve from escalating tariffs and trade barriers between the two nations, though the potential for new chip restrictions suggests continued friction in the relationship moving forward.",
         "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
         "published_at": "Thu, 24 Dec 2026 14:25:11 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/trump/0.mp3",
-        "title_hi": "अमेरिका-चीन व्यापार विराम छह महीने के लिए बढ़ाया गया",
-        "summary_hi": "संयुक्त राज्य अमेरिका और चीन ने हाल की घोषणाओं के अनुसार अपने व्यापार विराम को अतिरिक्त छह महीने के लिए बढ़ाया है। यह विस्तार आर्थिक नीतियों पर चल रहे तनाव के बीच आता है, ट्रम्प अमेरिकी चिप बिक्री पर चीन को कड़े प्रतिबंध लागू करने पर विचार कर रहे हैं—एक कदम जिसकी बीजिंग ने आलोचना की है। दोनों राष्ट्रों के बीच व्यापार संबंध जटिल बने हुए हैं, दोनों देश टैरिफ वार्ता और प्रौद्योगिकी निर्यात नियंत्रण को नेविगेट कर रहे हैं। यह विस्तार व्यापार तनाव में वृद्धि से अस्थायी राहत प्रदान करता है, हालांकि अर्धचालक प्रौद्योगिकी और बाजार पहुंच पर अंतर्निहित विवाद द्विपक्षीय संबंधों को आकार देना जारी रखते हैं।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/trump/0.mp3"
-      },
-      {
-        "title": "Trump issues new Cuba warning after Christmas calls to children",
-        "summary": "President Trump has issued a new warning regarding Cuba following his participation in Christmas calls to children through the NORAD tracker tradition. The warning reflects escalating tensions between the United States and Cuba, which have reached new heights due to a series of economic sanctions and Trump's threats of military action. Trump did not specify a timeline for potential action, stating only that the US will determine what happens \"over the next period of time.\" The tensions underscore the administration's hardline stance on Cuba policy and represent a significant shift in diplomatic relations with the Caribbean nation.",
-        "url": "https://www.msn.com/en-us/news/other/trump-issues-new-cuba-warning-after-christmas-calls-to-children/ar-AA2khM6j",
-        "source": "The Palm Beach Post",
-        "published_at": "2026-12-25T10:22:57+00:00",
-        "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2khQMW.img?w=768&h=512&m=6&x=176&y=114&s=397&d=115",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/trump/1.mp3",
-        "title_hi": "ट्रम्प ने क्रिसमस पर बच्चों को कॉल करने के बाद क्यूबा को नई चेतावनी दी",
-        "summary_hi": "राष्ट्रपति ट्रम्प ने नोराड ट्रैकर परंपरा के माध्यम से बच्चों को क्रिसमस कॉल में भाग लेने के बाद क्यूबा के संबंध में एक नई चेतावनी जारी की है। यह चेतावनी संयुक्त राज्य अमेरिका और क्यूबा के बीच बढ़ते तनाव को दर्शाती है, जो आर्थिक प्रतिबंधों की एक श्रृंखला और ट्रम्प की सैन्य कार्रवाई की धमकियों के कारण नई ऊंचाइयों तक पहुंच गए हैं। ट्रम्प ने संभावित कार्रवाई के लिए कोई समय सीमा निर्दिष्ट नहीं की, केवल यह कहा कि अमेरिका यह निर्धारित करेगा कि \"आने वाली अवधि में\" क्या होगा। ये तनाव क्यूबा नीति पर प्रशासन के कठोर रुख को रेखांकित करते हैं और कैरिबियन राष्ट्र के साथ राजनयिक संबंधों में एक महत्वपूर्ण बदलाव का प्रतिनिधित्व करते हैं।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/trump/1.mp3"
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/trump/0.mp3"
       },
       {
         "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-        "summary": "President Trump has confirmed a deal to sell a historic property located near the White House to his library foundation for $25 million. Critics have questioned the valuation, arguing that the $25 million price tag represents only a fraction of the site's actual market value, raising concerns about potential conflicts of interest. The Trump administration has defended the transaction, asserting that it complied with all applicable legal requirements and proper procedures. The sale represents a significant real estate transaction involving presidential assets and raises ongoing questions about the intersection of Trump's personal business interests and his official duties.",
+        "summary": "President Trump has confirmed a deal to sell a historic property located near the White House to his library foundation for $25 million. Critics have questioned the transaction, arguing that the $25 million price tag represents only a fraction of the site's actual market value, raising concerns about potential undervaluation. The Trump administration has defended the sale, stating that it complied with all applicable legal requirements and procedures. The transaction involves the transfer of a significant piece of real estate in one of Washington's most prestigious locations to a foundation associated with Trump's presidential legacy and archival efforts.",
         "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
         "published_at": "Wed, 23 Dec 2026 10:54:54 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/trump/2.mp3",
-        "title_hi": "ट्रम्प ने व्हाइट हाउस के पास ऐतिहासिक संपत्ति को अपनी लाइब्रेरी फाउंडेशन को बेचने का सौदा पुष्टि किया",
-        "summary_hi": "राष्ट्रपति ट्रम्प ने व्हाइट हाउस के पास स्थित एक ऐतिहासिक संपत्ति को अपनी लाइब्रेरी फाउंडेशन को 25 मिलियन डॉलर में बेचने के सौदे की पुष्टि की है। आलोचकों ने मूल्यांकन पर सवाल उठाया है, यह तर्क देते हुए कि 25 मिलियन डॉलर की कीमत साइट के वास्तविक बाजार मूल्य का केवल एक अंश है, जिससे हित के टकराव के बारे में चिंताएं बढ़ी हैं। ट्रम्प प्रशासन ने लेनदेन का बचाव किया है, यह दावा करते हुए कि यह सभी लागू कानूनी आवश्यकताओं और उचित प्रक्रियाओं का पालन करता है। यह बिक्री राष्ट्रपति संपत्ति से जुड़ा एक महत्वपूर्ण रियल एस्टेट लेनदेन है और ट्रम्प के व्यक्तिगत व्यावसायिक हितों और उनके आधिकारिक कर्तव्यों के बीच प्रतिच्छेदन के बारे में चल रहे सवाल उठाता है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/trump/2.mp3"
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/trump/1.mp3"
       },
       {
-        "title": "CIA Chief Swears He'll 'Destroy' Fellow Trump Official — TWICE — In Mar-A-Lago Clash: Report",
-        "summary": "A confrontation between two members of the Trump administration reportedly occurred at Mar-a-Lago in the days before Christmas, according to recent reports. The clash allegedly involved the CIA Chief and another Trump official, with the CIA Chief reportedly making aggressive statements during the heated exchange. The incident highlights internal tensions and conflicts within the Trump administration, suggesting discord among senior officials responsible for national security and intelligence matters. Such internal disputes raise questions about cohesion and decision-making processes within the administration's leadership structure during a critical period of governance.",
-        "url": "https://www.msn.com/en-us/news/other/cia-chief-swears-he-destroy-fellow-trump-official-twice-in-mar-a-lago-clash-report/ar-AA2khAUR",
-        "source": "HuffPost",
-        "published_at": "2026-12-24T17:56:37+00:00",
+        "title": "Why are tensions high between the US and Cuba right now?",
+        "summary": "Tensions between the United States and Cuba have reached new heights due to a combination of economic sanctions and Trump's escalating threats of military action against the island nation. The administration has intensified its hardline stance toward Cuba through various economic measures designed to pressure the Cuban government. Trump has made increasingly aggressive military threats, signaling a more confrontational approach to US-Cuba relations compared to previous administrations. These developments represent a significant escalation in the long-standing adversarial relationship between the two countries, with potential implications for regional stability and diplomatic relations in the Caribbean.",
+        "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News",
+        "published_at": "Fri, 25 Dec 2026 14:55:53 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/trump/2.mp3"
+      },
+      {
+        "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+        "summary": "President Trump met with Israel's new Prime Minister Eisenkot and stated there are no immediate plans for further military action against Iran. During the meeting, Eisenkot described Trump as the \"best friend of Israel,\" highlighting the strong relationship between the two leaders. The statement regarding Iran suggests a measured approach to military escalation in the Middle East, at least in the near term. The meeting underscores the close coordination between the Trump administration and Israel on regional security matters, though Trump's comments leave open the possibility of future military action if circumstances change.",
+        "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News",
+        "published_at": "Wed, 23 Dec 2026 15:26:37 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/trump/3.mp3"
+      },
+      {
+        "title": "Trump questions cause of deadly Serbia blasts",
+        "summary": "President Trump has questioned suggestions that Russia was responsible for massive and deadly explosions at an explosives plant in Serbia earlier this month. Reports indicate that US and allied intelligence agencies have found evidence linking Moscow to the incident. Trump's skepticism regarding Russian involvement contradicts the intelligence assessments of American and allied agencies. His questioning of the Russia connection represents a departure from the consensus view among US intelligence officials and raises questions about the administration's approach to attributing responsibility for international incidents involving US adversaries.",
+        "url": "https://www.msn.com/en-us/news/other/why-would-it-be-russia-trump-questions-cause-of-deadly-serbia-blasts/ar-AA2kjHKI",
+        "source": "NBC News",
+        "published_at": "2026-12-25T13:59:48+00:00",
         "image": "",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/trump/3.mp3",
-        "title_hi": "सीआईए प्रमुख ने मार-ए-लागो में ट्रम्प अधिकारी को 'नष्ट' करने की कसम खाई—दो बार—रिपोर्ट",
-        "summary_hi": "क्रिसमस से कुछ दिन पहले मार-ए-लागो में ट्रम्प प्रशासन के दो सदस्यों के बीच एक टकराव की रिपोर्ट की गई है। यह झड़प कथित रूप से सीआईए प्रमुख और एक अन्य ट्रम्प अधिकारी को शामिल करती है, सीआईए प्रमुख ने कथित रूप से गर्मागर्म विनिमय के दौरान आक्रामक बयान दिए। यह घटना ट्रम्प प्रशासन के भीतर आंतरिक तनाव और संघर्ष को उजागर करती है, राष्ट्रीय सुरक्षा और खुफिया मामलों के लिए जिम्मेदार वरिष्ठ अधिकारियों के बीच असहमति का सुझाव देती है। ऐसे आंतरिक विवाद शासन की एक महत्वपूर्ण अवधि के दौरान प्रशासन के नेतृत्व संरचना के भीतर सामंजस्य और निर्णय लेने की प्रक्रियाओं के बारे में सवाल उठाते हैं।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/trump/3.mp3"
-      },
-      {
-        "title": "US wildlife officials were left in the dark when Trump upended an endangered species law",
-        "summary": "Government documents reveal that wildlife officials responsible for enforcing the Endangered Species Act were surprised by a Trump administration proposal to drastically alter how the landmark environmental law is implemented. The officials, who oversee protection of endangered species, were not informed in advance of the administration's plans to change enforcement procedures. This lack of coordination between the administration and career government experts suggests potential gaps in the policy development process. The proposal represents a significant shift in environmental policy that could have far-reaching implications for species protection and conservation efforts across the United States.",
-        "url": "https://apnews.com/article/trump-endangered-species-act-doge-dcdd917434f10ae120f66641317e066a",
-        "source": "Associated Press News",
-        "published_at": "2026-12-24T23:09:00+00:00",
-        "image": "https://dims.apnews.com/dims4/default/6431e1d/2147483647/strip/true/crop/8314x5543+0+0/resize/1200x800!/quality/90/?url=https://assets.apnews.com/ec/90/89fd3cfd00e0b47be0b4b4cc4942/3f06f5bddcfd4be585feb78e2d3f883d",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/trump/4.mp3",
-        "title_hi": "अमेरिकी वन्यजीव अधिकारियों को अंधेरे में रखा गया जब ट्रम्प ने लुप्तप्राय प्रजाति कानून को उलट दिया",
-        "summary_hi": "सरकारी दस्तावेज़ों से पता चलता है कि लुप्तप्राय प्रजाति अधिनियम को लागू करने के लिए जिम्मेदार वन्यजीव अधिकारी ट्रम्प प्रशासन के इस प्रस्ताव से आश्चर्यचकित थे कि यह ऐतिहासिक पर्यावरणीय कानून को कैसे लागू किया जाता है इसमें व्यापक परिवर्तन करें। अधिकारी, जो लुप्तप्राय प्रजातियों की सुरक्षा की देखरेख करते हैं, को प्रशासन की प्रवर्तन प्रक्रियाओं को बदलने की योजनाओं के बारे में पहले से सूचित नहीं किया गया था। प्रशासन और कैरियर सरकारी विशेषज्ञों के बीच इस समन्वय की कमी नीति विकास प्रक्रिया में संभावित अंतराल का सुझाव देती है। यह प्रस्ताव पर्यावरणीय नीति में एक महत्वपूर्ण बदलाव का प्रतिनिधित्व करता है जिसका संयुक्त राज्य अमेरिका भर में प्रजाति संरक्षण और संरक्षण प्रयासों पर दूरगामी प्रभाव हो सकता है।",
-        "audio_hi": ""
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/trump/4.mp3"
       }
     ],
     "local": [
       {
         "title": "Melissa ISD employee fired after 'inappropriate' communication with student",
-        "summary": "A Melissa Independent School District employee was terminated following an investigation by the district's police department that uncovered inappropriate electronic communication with a student. The incident highlights ongoing concerns about professional conduct and student safety within the school system. The district took swift action upon discovery of the communications, demonstrating its commitment to protecting students and maintaining appropriate boundaries between staff and students in educational settings.",
+        "summary": "A Melissa Independent School District employee was terminated following an investigation by the district's police department that discovered inappropriate electronic communications between the employee and a student. The incident represents a serious breach of professional conduct and student safety protocols. Melissa ISD, serving the growing community in Collin County north of Dallas, has not released additional details about the specific nature of the communications or the employee's position. The district's swift action demonstrates its commitment to maintaining safe educational environments and protecting students from potential misconduct by staff members.",
         "url": "https://www.fox4news.com/news/melissa-isd-employee-fired-high-school",
         "source": "FOX 4 News",
         "published_at": "",
         "image": "https://images.foxtv.com/static.fox4news.com/www.fox4news.com/content/uploads/2019/08/1200/630/8362b09b-Melissa20HS_1440458562544_121015_ver1.0.jpg?ve=1&tl=1",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/local/0.mp3",
-        "title_hi": "मेलिसा आईएसडी कर्मचारी को छात्र के साथ 'अनुचित' संचार के बाद निकाला गया",
-        "summary_hi": "मेलिसा इंडिपेंडेंट स्कूल डिस्ट्रिक्ट के एक कर्मचारी को जिले की पुलिस विभाग की जांच के बाद समाप्त कर दिया गया, जिसमें एक छात्र के साथ अनुचित इलेक्ट्रॉनिक संचार का पता चला। यह घटना स्कूल प्रणाली के भीतर व्यावसायिक आचरण और छात्र सुरक्षा के बारे में चल रही चिंताओं को उजागर करती है। जिले ने संचार की खोज पर तेजी से कार्रवाई की, जो छात्रों की सुरक्षा और शैक्षणिक सेटिंग्स में कर्मचारियों और छात्रों के बीच उचित सीमाओं को बनाए रखने के प्रति अपनी प्रतिबद्धता प्रदर्शित करती है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/local/0.mp3"
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/local/0.mp3"
+      },
+      {
+        "title": "Melissa gas leak: Homes evacuated after gas main damaged",
+        "summary": "A six-inch gas main was damaged by construction crews working near Melissa Road and Fannin Street, prompting emergency evacuations in the area. Residents in the 2600 and 2700 blocks of McKinney Street and the Villages of Melissa were ordered to evacuate as emergency crews responded to the incident. The damaged gas main created a hazardous situation requiring immediate action to ensure public safety. Emergency personnel held the evacuations while assessing the damage and working to secure the gas line. This incident highlights the risks associated with construction activities near critical utility infrastructure in the rapidly developing Melissa area.",
+        "url": "https://www.fox4news.com/news/melissa-gas-leak-evacuations",
+        "source": "FOX 4 News",
+        "published_at": "",
+        "image": "https://images.foxtv.com/static.fox4news.com/www.fox4news.com/content/uploads/2024/11/1200/630/112624-sky4-tuesday-1156am-kdfweme002_11_56_34_2_m_00.08.34.28.jpg?ve=1&tl=1",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/local/1.mp3"
       },
       {
         "title": "Melissa's third Citizens Police Academy class starts Jan. 28",
-        "summary": "Melissa's third Citizens Police Academy class will begin January 28, offering residents an opportunity to learn about law enforcement operations. The program covers patrol procedures, traffic enforcement, drone technology, crime scene investigation, and includes a tour of the Collin County jail facility. The academy concludes with a graduation ceremony scheduled for April 22, providing comprehensive insight into police department functions and community policing practices in Melissa.",
+        "summary": "Melissa's third Citizens Police Academy class will begin January 28, offering residents an educational opportunity to learn about law enforcement operations and community policing. The program covers multiple aspects of police work including patrol procedures, traffic enforcement, drone operations, crime scene investigation, and includes a tour of the Collin County jail facility. The academy concludes with a graduation ceremony scheduled for April 22. This initiative reflects the city's commitment to building stronger community-police relationships and increasing public understanding of law enforcement practices. The program provides citizens with insider knowledge of how their local police department operates and serves the growing Melissa community.",
         "url": "https://melissaweekly.news/",
-        "source": "MelissaWeekly",
-        "published_at": "today",
+        "source": "Melissa Weekly",
+        "published_at": "1.0 days ago",
         "image": "https://melissaweekly.news/brand/og.png",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/local/1.mp3",
-        "title_hi": "मेलिसा की तीसरी सिटिजन्स पुलिस अकादमी कक्षा 28 जनवरी को शुरू होती है",
-        "summary_hi": "मेलिसा की तीसरी सिटिजन्स पुलिस अकादमी कक्षा 28 जनवरी को शुरू होगी, जो निवासियों को कानून प्रवर्तन संचालन के बारे में जानने का अवसर प्रदान करती है। कार्यक्रम गश्त प्रक्रियाओं, यातायात प्रवर्तन, ड्रोन प्रौद्योगिकी, अपराध दृश्य जांच को कवर करता है, और कॉलिन काउंटी जेल सुविधा का दौरा शामिल है। अकादमी 22 अप्रैल को निर्धारित स्नातक समारोह के साथ समाप्त होती है, जो मेलिसा में पुलिस विभाग के कार्यों और सामुदायिक पुलिसिंग प्रथाओं में व्यापक अंतर्दृष्टि प्रदान करती है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/local/1.mp3"
-      },
-      {
-        "title": "Melissa Police Seek Public's Help in Vehicle Burglary Investigations",
-        "summary": "The Melissa Police Department is actively investigating multiple burglary of motor vehicle incidents and is requesting assistance from residents. Police are asking community members to provide any relevant home or vehicle camera footage that may aid in solving these crimes. This public appeal reflects the department's commitment to solving property crimes and protecting residents' vehicles, while encouraging community participation in law enforcement efforts through the sharing of surveillance evidence.",
-        "url": "https://www.greenvillechronicle.com/s/4573/Melissa-Police-Seek-Publics-Help-in-Vehicle-Burglary-Investigations.php",
-        "source": "Greenville Chronicle",
-        "published_at": "",
-        "image": "https://www.greenvillechronicle.com/irving_images/stories/melissa-police-unit.jpg",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/local/2.mp3",
-        "title_hi": "मेलिसा पुलिस वाहन चोरी की जांच में जनता की मदद मांग रही है",
-        "summary_hi": "मेलिसा पुलिस विभाग सक्रिय रूप से मोटर वाहन की चोरी की कई घटनाओं की जांच कर रहा है और निवासियों से सहायता का अनुरोध कर रहा है। पुलिस समुदाय के सदस्यों से इन अपराधों को हल करने में सहायता के लिए किसी भी प्रासंगिक घर या वाहन कैमरा फुटेज प्रदान करने के लिए कह रही है। यह सार्वजनिक अपील संपत्ति अपराधों को हल करने और निवासियों के वाहनों की सुरक्षा के प्रति विभाग की प्रतिबद्धता को दर्शाती है, साथ ही निगरानी साक्ष्य साझा करने के माध्यम से कानून प्रवर्तन प्रयासों में सामुदायिक भागीदारी को प्रोत्साहित करती है।",
-        "audio_hi": ""
-      },
-      {
-        "title": "House Fire In Collin County Believed To Be Caused By Lightning",
-        "summary": "A house fire in Collin County, including the Melissa area, was believed to have been caused by lightning during storms that moved through North Texas, including Denton and Collin counties, in the morning hours. Video footage captured by First Response Photography showed massive flames coming from the roof of a home on Whitetail Lane. The incident demonstrates the dangers posed by severe weather and lightning strikes to residential properties in the region during storm activity.",
-        "url": "https://www.cbsnews.com/texas/news/house-fire-melissa-collin-county-believed-cause-lightning/",
-        "source": "CBS News Texas",
-        "published_at": "",
-        "image": "",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/local/3.mp3",
-        "title_hi": "कॉलिन काउंटी में घर की आग बिजली के कारण मानी जा रही है",
-        "summary_hi": "कॉलिन काउंटी में एक घर की आग, जिसमें मेलिसा क्षेत्र भी शामिल है, को उत्तरी टेक्सास में तूफान के दौरान बिजली के कारण माना जा रहा है, जिसमें डेंटन और कॉलिन काउंटी सुबह के समय शामिल थे। फर्स्ट रेस्पांस फोटोग्राफी द्वारा कैप्चर किए गए वीडियो फुटेज में व्हाइटटेल लेन पर एक घर की छत से विशाल आग दिखाई दी। यह घटना तूफान की गतिविधि के दौरान क्षेत्र में आवासीय संपत्तियों को गंभीर मौसम और बिजली के हमलों द्वारा उत्पन्न खतरों को प्रदर्शित करती है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/local/3.mp3"
-      },
-      {
-        "title": "City of Melissa Reminds Residents to Stay Alert Following Increase in Scam Activity",
-        "summary": "The City of Melissa is reminding residents to remain vigilant following an increase in scam activity targeting North Texas communities, including attempts that impersonate local authorities and organizations. The city's alert aims to protect residents from fraud and identity theft schemes that have been circulating throughout the region. This public notice reflects ongoing efforts by municipal leadership to keep citizens informed about emerging threats and encourage skepticism toward unsolicited communications.",
-        "url": "https://www.cbsnews.com/texas/news/house-fire-melissa-collin-county-believed-cause-lightning/",
-        "source": "City of Melissa",
-        "published_at": "",
-        "image": "",
-        "audio": "",
-        "title_hi": "मेलिसा शहर निवासियों को घोटाले की गतिविधि में वृद्धि के बाद सतर्क रहने की याद दिलाता है",
-        "summary_hi": "मेलिसा शहर निवासियों को उत्तरी टेक्सास समुदायों को लक्षित करने वाली घोटाले की गतिविधि में वृद्धि के बाद सतर्क रहने की याद दिला रहा है, जिसमें स्थानीय अधिकारियों और संगठनों का प्रतिरूपण करने के प्रयास शामिल हैं। शहर की चेतावनी का उद्देश्य निवासियों को धोखाधड़ी और पहचान की चोरी की योजनाओं से बचाना है जो पूरे क्षेत्र में प्रचलित हैं। यह सार्वजनिक सूचना नगरपालिका नेतृत्व द्वारा उभरते खतरों के बारे में नागरिकों को सूचित रखने और अनुरोधित संचार के प्रति संदेह को प्रोत्साहित करने के चल रहे प्रयासों को दर्शाती है।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/local/4.mp3"
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/local/2.mp3"
       }
     ],
     "local_events": [
       {
-        "title": "Tree Lighting at Melissa Lake Park",
-        "summary": "Free tree lighting event hosted at Melissa Lake Park, which features a 10-acre lake, kayak launch, amphitheater and splash pad.",
-        "url": "https://www.pjzaji.com/post/things-to-do-in-melissa-tx",
-        "source": "Melissa Lake Park",
-        "published_at": "December 5, 2026",
+        "title": "Melissa's Lights on the Lake",
+        "summary": "A festive holiday light display event at Melissa Lake Park featuring illuminated attractions. The event runs from 5:00 PM to 10:00 PM and offers family-friendly entertainment with seasonal decorations and activities.",
+        "url": "/go/v1/Adl8DRYlj27hay-sQAGvbOHdcG0msxU8iSs7tKA7hL3YPt_nBnBBHNS2k_YcabFlR4UhjNsXIxmxE1JYTVS3dg-5rBP9gwW3w2zK-Q3saC1h-HXoWrrsyGz1XBVvzunXZxZOdTnDrPNrTwlYUEFs5B_ta38ItFuv1IGiMAyATbRT_HyLbCtuwple3vB-EqJVmJnv3QYRaAF1H1c9Fm42uP2UBtBfWuPTOopvNl1E45Aot3G4aV5F_qfR2KYomS2kd6-UBUQ3MKZfCw",
+        "source": "4101 Liberty Way, Melissa, TX 75454",
+        "published_at": "Dec 27",
+        "image": "",
+        "category": "festival",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/local_events/0.mp3"
+      },
+      {
+        "title": "The Melissa Market",
+        "summary": "A year-round Saturday gathering featuring local growers, handmade crafts, and community members. The market operates with standard hours of 10 AM–2 PM or 5 PM–9 PM every Saturday, offering local goods and artisan products.",
+        "url": "/go/v1/Adl8DRYlj27hay-sQAGvbOHdcG0msxU8iSs7tKA7gisE_pYFfN6kdVFtjCAJI-chE4OnSGeSv-0a5gRm63UuZT3hekHPJyg4bTvgUZEP0g6zVOJ4EbaSThXewFYWlBONJjCPer8gsI_q40j0ddGKnEh1k7O5y_8Tz-6x_N1e5UIsM9qHliBkpyY2j9RTlIqbZjh0AA",
+        "source": "Melissa, TX",
+        "published_at": "Saturday",
+        "image": "",
+        "category": "market",
+        "audio": ""
+      },
+      {
+        "title": "Christmas Light Sun Catcher",
+        "summary": "A community craft activity featuring Christmas light sun catchers. The event is first come, first serve while space and supplies last, with admittance potentially denied after the start time.",
+        "url": "/go/v1/AbzBnlMllZ7Cay-sQAECHpTJe1dyGU6pnKZpMc70gytlVaJ3PGKVVfAnk5mitEOnB8qRENSmvyMxoI6peMojh3e5mJTmQINm2Q_Ur40cL_DR__57vlVQ8X2qwvfKbOra5FIEN7olWyo-ws7Eq9_SygRMJ79LRMeSg98488oBwum-pVrnPVnYpKEiRisx3K8ec6XsKg84NOKccQPMd0IR6nshbPI0SW0dZzolkBVHZQw",
+        "source": "Melissa, TX",
+        "published_at": "This week",
         "image": "",
         "category": "community",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/local_events/0.mp3",
-        "title_hi": "मेलिसा लेक पार्क में पेड़ों की रोशनी",
-        "summary_hi": "मेलिसा लेक पार्क में आयोजित एक निःशुल्क पेड़ों की रोशनी का कार्यक्रम, जिसमें 10 एकड़ की झील, कयाक लॉन्च, एम्फीथिएटर और स्प्लैश पैड हैं।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/local_events/0.mp3"
+        "audio": ""
+      },
+      {
+        "title": "Melissa Area Chamber of Commerce Networking Nights",
+        "summary": "A networking mixer hosted by the Melissa Area Chamber of Commerce for local business owners and members. The event provides opportunities to create connections and build relationships within the local business community.",
+        "url": "/go/v1/AbzBnlMllZ7Cay-sQAECHpTJe1dyGU6pnKZpMc70gt3XRlbX_lC2jK5hrH06feJeGayPWEckQtllwLDVya_7nYw2YDb3CLZwRArqogeo_2OzfKRP3qjlkswiLxpIV7WzOSJu-8mLRa_erBrB_Zhv6bgvbccjgvRysDPzZro9d3hUZbHm9DkEVIcv1Kgbm0dMLQG4APwz3FngfQV_EppWAw",
+        "source": "Mountain Mike's Pizza, Melissa, TX",
+        "published_at": "This month",
+        "image": "",
+        "category": "community",
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/local_events/3.mp3"
       }
     ],
     "local_weather": [
       {
         "title": "Weather in Melissa, Texas",
-        "summary": "Clear sky, 33°F (feels like 28°F). Today's range: 30°F to 36°F. Humidity 66%, wind 5 mph.",
+        "summary": "Clear sky, 43°F (feels like 38°F). Today's range: 41°F to 44°F. Humidity 82%, wind 9 mph.",
         "url": "",
         "source": "OpenWeatherMap",
-        "published_at": "2026-12-25T12:44:00.487895+00:00",
+        "published_at": "2026-12-26T12:00:04.826701+00:00",
         "image": "",
-        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/local_weather/0.mp3",
-        "title_hi": "मेलिसा, टेक्सास में मौसम",
-        "summary_hi": "साफ आसमान, 33°F (महसूस होता है 28°F)। आज की रेंज: 30°F से 36°F। आर्द्रता 66%, हवा 5 mph।",
-        "audio_hi": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/hi/local_weather/0.mp3"
+        "audio": "https://raw.githubusercontent.com/bibhu2020/media/main/news/audio/local_weather/0.mp3"
       }
     ]
-  },
-  "hindi_generated_at": "2026-12-25T12:49:11.428895+00:00"
+  }
 }
